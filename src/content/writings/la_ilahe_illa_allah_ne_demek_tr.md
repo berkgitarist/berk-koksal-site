@@ -176,6 +176,29 @@ Bu yazıda tevhidin dil, bilgi, şahitlik, ibadet, dini otorite, ahlak, insan il
 </div>
 </details>
 
+<div style="margin: 36px 0 44px; padding: 24px; background: #f3faf6; border-radius: 18px; color: #166b46;">
+  <p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em;">
+    SPOTIFY · RESMÎ ALBÜM DİNLEME ALANI
+  </p>
+
+  <iframe
+    title="La İlahe İlla ALLAH - Berk Köksal - Spotify"
+    src="https://open.spotify.com/embed/album/2uhGQ0tLMBfQnkJxGpycpP"
+    width="100%"
+    height="352"
+    style="display: block; border: 0; border-radius: 12px;"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy"
+    allowfullscreen
+  ></iframe>
+
+  <p style="margin: 14px 0 0; font-size: 14px;">
+    <a href="https://open.spotify.com/album/2uhGQ0tLMBfQnkJxGpycpP" target="_blank" rel="noopener noreferrer">
+      Spotify'da dinle
+    </a>
+  </p>
+</div>
+
 ## 1. Bir Söze Değil, Bildiğim Bir Hakikate Şahit Olmak
 
 ### Ayet

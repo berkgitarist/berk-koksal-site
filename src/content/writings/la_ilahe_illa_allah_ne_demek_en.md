@@ -183,7 +183,7 @@ I want to consider the declaration through language, knowledge, testimony, worsh
 
   <iframe
     title="La İlahe İlla ALLAH - Berk Köksal - Spotify"
-    src="https://open.spotify.com/intl-tr/album/2uhGQ0tLMBfQnkJxGpycpP"
+    src="https://open.spotify.com/embed/album/2uhGQ0tLMBfQnkJxGpycpP"
     width="100%"
     height="352"
     style="display: block; border: 0; border-radius: 12px;"
@@ -193,7 +193,7 @@ I want to consider the declaration through language, knowledge, testimony, worsh
   ></iframe>
 
   <p style="margin: 14px 0 0; font-size: 14px;">
-    <a href="https://open.spotify.com/intl-tr/album/2uhGQ0tLMBfQnkJxGpycpP" target="_blank" rel="noopener noreferrer">
+    <a href="https://open.spotify.com/album/2uhGQ0tLMBfQnkJxGpycpP" target="_blank" rel="noopener noreferrer">
       Listen on Spotify
     </a>
   </p>
