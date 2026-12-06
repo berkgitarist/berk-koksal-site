@@ -72,6 +72,30 @@ Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferr
 
 > **4:146** — Sadece tövbe edenler, kendilerini düzeltenler, TANRI’ya sımsıkı tutunanlar ve dinlerini mutlak şekilde yalnızca TANRI’ya adayanlar, inananlarla beraber sayılacaklardır. TANRI inananları büyük bir mükâfatla nimetlendirecektir.
 
+<div style="margin: 36px 0 44px; padding: 24px; background: #f3faf6; border-radius: 18px; color: #166b46;">
+  <p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em;">
+    SPOTIFY · RESMÎ ALBÜM DİNLEME ALANI
+  </p>
+
+  <iframe
+    title="La İlahe İlla ALLAH - Berk Köksal - Spotify"
+    src="https://open.spotify.com/intl-tr/album/2uhGQ0tLMBfQnkJxGpycpP"
+    width="100%"
+    height="352"
+    style="display: block; border: 0; border-radius: 12px;"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy"
+    allowfullscreen
+  ></iframe>
+
+  <p style="margin: 14px 0 0; font-size: 14px;">
+    <a href="https://open.spotify.com/intl-tr/album/2uhGQ0tLMBfQnkJxGpycpP" target="_blank" rel="noopener noreferrer">
+      Spotify'da dinle
+    </a>
+  </p>
+</div>
+
+
 ## 1. İnanıyorum Demek, İnanıyor Olmak mıdır?
 
 ### Ayet

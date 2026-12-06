@@ -176,6 +176,30 @@ I want to consider the declaration through language, knowledge, testimony, worsh
 </div>
 </details>
 
+<div style="margin: 36px 0 44px; padding: 24px; background: #f3faf6; border-radius: 18px; color: #166b46;">
+  <p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em;">
+    SPOTIFY · OFFICIAL ALBUM LISTENING AREA
+  </p>
+
+  <iframe
+    title="La İlahe İlla ALLAH - Berk Köksal - Spotify"
+    src="https://open.spotify.com/intl-tr/album/2uhGQ0tLMBfQnkJxGpycpP"
+    width="100%"
+    height="352"
+    style="display: block; border: 0; border-radius: 12px;"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy"
+    allowfullscreen
+  ></iframe>
+
+  <p style="margin: 14px 0 0; font-size: 14px;">
+    <a href="https://open.spotify.com/intl-tr/album/2uhGQ0tLMBfQnkJxGpycpP" target="_blank" rel="noopener noreferrer">
+      Listen on Spotify
+    </a>
+  </p>
+</div>
+
+
 ## 1. More Than a Phrase: A Truth I Am Asked to Know
 
 ### Verse

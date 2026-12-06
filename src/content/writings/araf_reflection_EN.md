@@ -64,7 +64,7 @@ I will not pretend to know the duration of this scene, the identities left unnam
 
 <div style="margin: 36px 0 44px; padding: 24px; background: #f3faf6; border-radius: 18px; color: #166b46;">
   <p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em;">
-    SPOTIFY · RESMÎ ALBÜM DİNLEME ALANI
+    SPOTIFY · OFFICIAL ALBUM LISTENING AREA
   </p>
 
   <iframe
