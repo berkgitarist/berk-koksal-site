@@ -10,9 +10,10 @@ const { lang = 'en' } = Astro.props;
 const isTurkish = lang === 'tr';
 
 const albumDescriptionTr: Record<string, string> = {
+  "zikr-progressive": "Berk Köksal’ın ZIKR PROGRESSIVE albümü: 19 özgün beste, neoklasik progresif rock, duygulu vokaller ve TEK TANRI’yı anma.",
   helll: 'Cehennem, hesap, pişmanlık, susuzluk, hapsedilme ve geri dönüşü olmayan sonuçlara ilişkin KURAN merkezli uyarıları tavizsiz tek bir müzikal inişe dönüştüren 19 parçalık konsept albüm.',
   heavenn: "Cennet'in huzur, güven, yorgunluktan uzaklık, tükenmeyen güzellik ve sonu olmayan yakınlık temalarını ele alan KURAN merkezli 19 eserlik konsept albüm.",
-  araf: 'KURAN 7:46–49 çevresinde tanıma, dua, korku, umut ve rahmeti ele alan; geliştirme sürecindeki 19 eserlik üçüncü QURANIC CONCEPTS konsept albümü.',
+  araf: 'KURAN 7:46–49 çevresinde tanıma, dua, korku, umut ve rahmeti ele alan; 19 eserlik üçüncü QURANIC CONCEPTS konsept albümü.',
   'zikr-symphonic-metal': "Tek bir kutsal ifade olan HÛ'nun nefes ve sessizlikten yükselerek anıtsal korolara, senfonik orkestraya, borulu orga ve progresif neoklasik metale dönüştüğü 19 bölümlük bir Neo-Sacred Zikr döngüsü.",
   'zikr-jazz': "Spiritüel cazın, sıcak akustik enstrümantasyonun ve TANRI'nın güzel isimlerinin sessiz bir zikirde buluştuğu samimi bir Neo-Sacred Zikr albümü.",
   'zikr-i-batin': "Kalbin sessiz zikrine, içsel tefekküre ve TANRI'nın güzel isimlerine odaklanan son derece kişisel bir Neo-Sacred Zikr albümü.",
@@ -27,6 +28,7 @@ const albumDescriptionTr: Record<string, string> = {
 };
 
 const genreTr: Record<string, string> = {
+  "Neoclassical Progressive Rock": "Neoklasik Progresif Rock",
   'Symphonic Rock': 'Senfonik Rock',
   'Progressive Metal': 'Progresif Metal',
   'Symphonic Extreme Metal': 'Senfonik Ekstrem Metal',
@@ -72,7 +74,7 @@ const conceptFallbacks = [
   {
     slug: 'araf',
     title: 'ARAF',
-    description: 'The third world of QURANIC CONCEPTS: a nineteen-work album in development exploring recognition, prayer, fear, hope and mercy around Quran 7:46–49.',
+    description: 'The third world of QURANIC CONCEPTS: a nineteen-work album exploring recognition, prayer, fear, hope and mercy around Quran 7:46–49.',
     year: '2026',
     cover: '/albums/araf.webp',
     genre: 'Concept Album / Quranic Music',

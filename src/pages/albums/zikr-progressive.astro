@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/nav.astro';
+import ZikrProgressivePage from '../../components/concepts/ZikrProgressivePage.astro';
+import content from '../../data/zikr-progressive-content.json';
+---
+<Layout title="ZIKR PROGRESSIVE | Berk KÖKSAL | Neo-Sacred Zikr" description={content.en.seo} canonical="/albums/zikr-progressive/" lang="en" ogImage={content.cover} ogType="music.album" twitterCard="summary_large_image" disableAmbient={true}>
+  <Nav />
+  <ZikrProgressivePage lang="en" />
+</Layout>

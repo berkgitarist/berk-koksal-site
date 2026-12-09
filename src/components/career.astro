@@ -1,6 +1,15 @@
 ---
+import albumsData from "../data/albums.json";
 import QuranResearch from "./quran-research.astro";
 import WritingsPreview from "./writings-preview.astro";
+
+// Match the discography's fallback worlds; count top-level album tracks only.
+const albumTrackCounts = new Map<string, number>(albumsData.map(album => [album.slug, Number(album.tracksCount)] as const));
+for (const slug of ['helll', 'heavenn', 'araf']) {
+  if (!albumTrackCounts.has(slug)) albumTrackCounts.set(slug, 19);
+}
+const albumCount = String(albumTrackCounts.size);
+const trackCount = String([...albumTrackCounts.values()].reduce((sum, count) => sum + count, 0));
 
 interface Props {
   lang?: 'en' | 'tr';
@@ -24,9 +33,9 @@ const copy = isTurkish
       readFullBiography: 'Tam Biyografiyi Oku',
       fullBiographyAria: "Berk Köksal'ın tam biyografisini oku",
       stats: [
-        { value: '15', label: 'Albüm Projesi' },
+        { value: albumCount, label: 'Albüm Projesi' },
         { value: '2', label: 'Müzikal Evren' },
-        { value: '266 +', label: 'Zikir Parçası' },
+        { value: '285+', label: 'Albüm Parçası' },
         { value: 'Tek Kişilik', label: 'Prodüksiyon Vizyonu' },
       ],
       bannerLabel: 'Kutsal Müzik Evreni',
@@ -49,9 +58,9 @@ const copy = isTurkish
       readFullBiography: 'Read Full Biography',
       fullBiographyAria: "Read Berk Köksal's full biography",
       stats: [
-        { value: '15', label: 'Album' },
+        { value: albumCount, label: 'Albums' },
         { value: '2', label: 'Creative Universes' },
-        { value: '266 +', label: 'Zikr Songs' },
+        { value: '285+', label: 'Album Tracks' },
         { value: 'One-Man', label: 'Production Vision' },
       ],
       bannerLabel: 'Sacred Music Universe',

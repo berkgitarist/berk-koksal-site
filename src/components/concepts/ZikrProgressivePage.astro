@@ -1,0 +1,97 @@
+---
+import '../../styles/zikr-progressive.css';
+import album from '../../data/zikr-progressive-content.json';
+import tracks from '../../data/zikr-progressive-lyrics.json';
+interface Props { lang?: 'en' | 'tr' }
+const { lang = 'en' } = Astro.props;
+const tr = lang === 'tr';
+const content = album[lang];
+const prefix = tr ? '/tr' : '';
+const ui = tr ? {
+  cover: 'ZIKR PROGRESSIVE albüm kapağı: altın ve turkuaz ışık halkaları arasında elif',
+  tracks: '19 ÖZGÜN ESER', genre: 'NEOKLASİK PROGRESİF ROCK', motto: 'BİRÇOK İSİM. TEK TANRI.',
+  center: 'Müzik gelişir. Merkez değişmez.', stream: 'Spotify’da dinle', external: 'Spotify’da aç',
+  lyrics: 'Şarkı sözleri', manifesto: 'Manifesto', about: 'Albüm hakkında',
+  streamTitle: 'Spotify · Albüm dinleme alanı', lyricsTitle: 'On dokuz eser, tek yöneliş.',
+  lyricsIntro: 'Özgün zikir sözleri, Latin harfli seslendirme yazımıyla ve tekrarları korunarak sunulmaktadır. Bir esere tıklayarak sözlerini açabilirsiniz.',
+  arrangement: 'Albümün ana müzikal dili neoklasik progresif rock’tır. 4. eserin çalışma düzenlemesinde org ve koro, 15. eserde ise piyano, tef, koro ve senfonik gelişimden hard rock finaline geçiş öne çıkar.',
+  back: 'Neo-Sacred Zikr evrenine dön', manifestTitle: 'Sanatçı manifestosu', close: 'Bütün övgüler TANRI’ya aittir.',
+  player: 'ZIKR PROGRESSIVE Spotify albüm oynatıcısı',
+} : {
+  cover: 'ZIKR PROGRESSIVE album cover: a golden alif surrounded by rings of gold and turquoise light',
+  tracks: '19 ORIGINAL COMPOSITIONS', genre: 'NEOCLASSICAL PROGRESSIVE ROCK', motto: 'MANY NAMES. ONE GOD.',
+  center: 'Music develops. The center remains.', stream: 'Listen on Spotify', external: 'Open on Spotify',
+  lyrics: 'Lyrics', manifesto: 'Manifesto', about: 'About the album',
+  streamTitle: 'Spotify · Album stream', lyricsTitle: 'Nineteen works, one direction.',
+  lyricsIntro: 'The original zikr lyrics are presented in their Latin-letter vocal transcription, preserving repetitions. Select a track to read its words.',
+  arrangement: 'The album’s principal musical language is neoclassical progressive rock. The working arrangement of track 4 features organ and choir, while track 15 moves from piano, frame drum, choir and symphonic development to a hard rock finale.',
+  back: 'Back to Neo-Sacred Zikr', manifestTitle: 'Artist manifesto', close: 'All praise belongs to GOD.',
+  player: 'ZIKR PROGRESSIVE Spotify album player',
+};
+---
+<article class="zp-page" aria-labelledby="zp-title">
+  <header class="zp-hero">
+    <div class="zp-hero-inner">
+      <a href={album.cover} class="zp-cover" target="_blank" rel="noopener noreferrer">
+        <img src={album.cover} alt={ui.cover} width="2048" height="2048" fetchpriority="high" decoding="async" />
+      </a>
+      <div class="zp-hero-copy">
+        <p class="zp-kicker">BERK KÖKSAL · NEO-SACRED ZIKR · {album.year}</p>
+        <p class="zp-meta">XIX · {ui.tracks} · {ui.genre}</p>
+        <h1 id="zp-title">ZIKR <span>PROGRESSIVE</span></h1>
+        <p class="zp-motto">MANY NAMES. ONE GOD.</p>
+        {tr && <p class="zp-meta">{ui.motto}</p>}
+        <p class="zp-center">{ui.center}</p>
+        <p class="zp-intro">{content.about.intro}</p>
+        <nav class="zp-actions" aria-label={tr ? 'Albüm bölümleri' : 'Album sections'}>
+          <a class="zp-button zp-spotify" href="#zp-stream">{ui.stream} <span aria-hidden="true">↓</span></a>
+          <a class="zp-button" href="#zp-lyrics">{ui.lyrics}</a>
+          <a class="zp-button" href="#zp-manifesto">{ui.manifesto}</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <section id="zp-stream" class="zp-section zp-stream" aria-labelledby="zp-stream-title">
+    <div class="zp-section-head">
+      <div><p class="zp-kicker">01 / SPOTIFY</p><h2 id="zp-stream-title">{ui.streamTitle}</h2></div>
+      <a class="zp-button zp-spotify" href={album.spotify} target="_blank" rel="noopener noreferrer">{ui.external} ↗</a>
+    </div>
+    <iframe src={`https://open.spotify.com/embed/album/${album.id}?utm_source=generator`} title={ui.player} width="100%" height="552" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" class="zp-player"></iframe>
+  </section>
+  <section id="zp-about" class="zp-section" aria-labelledby="zp-about-title">
+    <p class="zp-kicker">02 / {ui.about}</p>
+    <h2 id="zp-about-title">{content.about.lead}</h2>
+    <div class="zp-about-grid">
+      {content.about.sections.map(section => <section class="zp-about-item"><h3>{section.title}</h3>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>)}
+    </div>
+    <p class="zp-note">{ui.arrangement}</p>
+    <p class="zp-note">{content.about.source}</p>
+  </section>
+  <section id="zp-lyrics" class="zp-section" aria-labelledby="zp-lyrics-title">
+    <p class="zp-kicker">03 / {ui.lyrics} · XIX</p>
+    <h2 id="zp-lyrics-title">{ui.lyricsTitle}</h2>
+    <p class="zp-section-intro">{ui.lyricsIntro}</p>
+    <div class="zp-tracks">
+      {tracks.map(track => (
+        <details class="zp-track" id={`zp-track-${String(track.number).padStart(2, '0')}`}>
+          <summary><span class="zp-track-no">{String(track.number).padStart(2, '0')}</span><span class="zp-track-title">{track.title}</span><span class="zp-plus" aria-hidden="true">+</span></summary>
+          <div class="zp-words" lang="tr">
+            {track.stanzas.map(stanza => <p class="zp-stanza">{stanza.join('\n')}</p>)}
+          </div>
+        </details>
+      ))}
+    </div>
+  </section>
+  <section id="zp-manifesto" class="zp-section zp-manifesto" aria-labelledby="zp-manifesto-title">
+    <p class="zp-kicker">04 / {ui.manifestTitle}</p>
+    <h2 id="zp-manifesto-title">{content.manifesto.lead}</h2>
+    <blockquote class="zp-quote">{content.manifesto.opening}</blockquote>
+    <div class="zp-manifesto-copy">
+      {content.manifesto.sections.map(section => <section><h3>{section.title}</h3>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>)}
+    </div>
+    <blockquote class="zp-quote zp-final-quote">{content.manifesto.closing}</blockquote>
+    <p class="zp-praise">{content.manifesto.praise}</p>
+    <p class="zp-motto">MANY NAMES. ONE GOD.</p>
+  </section>
+  <footer class="zp-footer"><a class="zp-button" href={`${prefix}/neo-sacred-zikr/`}>← {ui.back}</a><a class="zp-button" href={`${prefix}/#projects`}>{tr ? 'Diskografi' : 'Discography'}</a></footer>
+</article>

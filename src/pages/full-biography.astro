@@ -1,4 +1,5 @@
 ---
+import ZikrProgressiveFeature from "../components/zikr-progressive-feature.astro";
 import ArtistArchiveDownloads from '../components/ArtistArchiveDownloads.astro';
 import Layout from "../layouts/Layout.astro";
 import Nav from "../components/nav.astro";
@@ -73,8 +74,9 @@ const albums = [
   {
     year: "2026",
     title: "La İlahe İlla ALLAH",
-    description: "A 19-composition Neo-Sacred Zikr album using one unchanged declaration. Submitted for digital distribution on 8 November 2026; not yet confirmed as live on streaming platforms."
-  }
+    description: "A 19-composition Neo-Sacred Zikr album using one unchanged declaration. Released on 8 November 2026 and available on Spotify."
+  },
+  {"year": "2026", "title": "ZIKR PROGRESSIVE", "description": "ZIKR PROGRESSIVE brings 19 original zikr compositions into the neoclassical progressive rock language of Berk Köksal’s Neo-Sacred Zikr universe. Powerful electric guitars, emotional vocals and deep male zikr bring many names together at one spiritual center."},
 ];
 
 const productionSkills = [
@@ -1143,6 +1145,7 @@ const archiveLinks = [
           ))}
         </div>
 
+        <ZikrProgressiveFeature lang="en" />
         <!-- 2026 · LA ILAHE ILLA ALLAH: new entry, not a replacement for earlier works -->
         <article class="mt-9 overflow-hidden rounded-[2rem] border border-[#42dfe0]/30 bg-gradient-to-br from-[#0a1246] via-[#131c58] to-[#17265e] p-6 md:p-9" aria-labelledby="fullbio-xix-title">
           <div class="grid items-center gap-8 md:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
@@ -1246,9 +1249,9 @@ const archiveLinks = [
                 <img src="/albums/araf.webp" alt="ARAF album cover by Berk KÖKSAL" width="320" height="320" loading="lazy" decoding="async" class="aspect-square w-full rounded-xl border border-[#e7bc7a]/35 object-cover" />
               </a>
               <div>
-                <p class="text-xs font-bold uppercase tracking-[0.3em] text-[#e7bc7a]">Third QURANIC CONCEPTS Album · 2026 · In Development</p>
+                <p class="text-xs font-bold uppercase tracking-[0.3em] text-[#e7bc7a]">Third QURANIC CONCEPTS Album · 21 November 2026 · Released</p>
                 <h3 class="mt-2 text-3xl font-heading font-bold text-white">ARAF</h3>
-                <p class="mt-3 text-base leading-7 text-white/70">After HELLL and HEAVENN, ARAF explores recognition, greeting, prayer, fear, hope and mercy around Quran 7:46–49. Its planned nineteen works follow their own musical laws.</p>
+                <p class="mt-3 text-base leading-7 text-white/70">After HELLL and HEAVENN, ARAF explores recognition, greeting, prayer, fear, hope and mercy around Quran 7:46–49. Its nineteen works follow their own musical laws.</p>
                 <a href="/albums/araf/" class="mt-5 inline-flex rounded-full border border-[#e7bc7a]/45 bg-[#d6a354]/10 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#d6a354]/20">Explore ARAF →</a>
               </div>
             </div>

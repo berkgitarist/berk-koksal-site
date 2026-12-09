@@ -1,4 +1,5 @@
 ---
+import ZikrProgressiveFeature from "../../components/zikr-progressive-feature.astro";
 import Layout from "../../layouts/Layout.astro";
 import Nav from "../../components/nav.astro";
 
@@ -12,10 +13,11 @@ const principles = [
 ];
 
 const albums = [
+  ["ZIKR PROGRESSIVE", "Neo-Sacred Zikr / Neoklasik Progresif Rock", "ZIKR PROGRESSIVE, Berk Köksal’ın Neo-Sacred Zikr evreninde 19 özgün zikir bestesini neoklasik progresif rock ile buluşturuyor. Güçlü elektro gitarlar, duygulu vokaller ve derin erkek zikirleri; birçok ismi tek bir manevi merkezde bir araya getiriyor."],
   [
     "La İlahe İlla ALLAH",
     "Neo-Sacred Zikr / Neoklasik Kutsal Rock / Koro",
-    "Değişmeyen La İlahe İlla ALLAH ifadesi etrafında kurulan 19 bağımsız özgün beste. Bir eserin 19 remiksi değil; her bestenin kendi müzikal kimliği bulunuyor. 8 Kasım 2026'da dijital dağıtıma yüklendi."
+    "Değişmeyen La İlahe İlla ALLAH ifadesi etrafında kurulan 19 bağımsız özgün beste. Bir eserin 19 remiksi değil; her bestenin kendi müzikal kimliği bulunuyor. 8 Kasım 2026'da yayımlandı."
   ],
   [
     "ZIKR SYMPHONIC METAL",
@@ -132,6 +134,7 @@ const singles = [
         </div>
       </header>
 
+      <ZikrProgressiveFeature lang="tr" />
       <!-- LA ILAHE ILLA ALLAH: 2026 ALBUM FEATURE -->
       <section class="overflow-hidden rounded-[2rem] border border-[#43e2dc]/40 bg-gradient-to-br from-[#071246] via-[#121956] to-[#172765] p-6 shadow-xl md:p-10" aria-labelledby="neo-xix-title">
         <div class="grid items-center gap-9 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">

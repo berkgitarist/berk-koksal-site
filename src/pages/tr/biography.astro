@@ -1,4 +1,5 @@
 ---
+import ZikrProgressiveFeature from "../../components/zikr-progressive-feature.astro";
 import Layout from "../../layouts/Layout.astro";
 import Nav from "../../components/nav.astro";
 
@@ -15,7 +16,8 @@ const milestones = [
   ["2026", "QURANIC CONCEPTS ve HELLL", "KURAN'da anlatılan belirli temalara, sahnelere, seslere ve gerçekliklere girmek için ayrı bir konsept albüm çerçevesi olarak QURANIC CONCEPTS'i oluşturdu. HELLL, bu evrenin 19 parçalık ilk dünyası oldu."],
   ["2026", "HEAVENN", "KURAN merkezli 19 eserlik HEAVENN albümünü Spotify'da yayımladı. QURANIC CONCEPTS serisinin HELLL'den sonraki ikinci dünyası, Cennet'i huzur, tükenmeyen güzellik ve sonu olmayan yakınlık temalarıyla müzikal olarak ele alır."],
   ["2026", "La İlahe İlla ALLAH", "8 Kasım 2026'da aynı tevhid ifadesi üzerine kurulan 19 bağımsız besteden oluşan Neo-Sacred Zikr albümü La İlahe İlla ALLAH'ı dijital dağıtıma yükledi."],
-  ["2026", "ARAF — QURANIC CONCEPTS'in üçüncü dünyası", "HELLL ve HEAVENN'den sonra, KURAN 7:46–49 ayetlerinde yer alan tanıma, dua, korku, umut ve merhamet temalarını ele alan 19 eserlik ARAF konsept albümü üzerinde çalışmaya başladı. QURANIC CONCEPTS'in üçüncü dünyası geliştirme aşamasındadır."],
+  ["2026", "ARAF — QURANIC CONCEPTS'in üçüncü dünyası", "HELLL ve HEAVENN'den sonra, KURAN 7:46–49 ayetleri çevresinde tanıma, dua, korku, umut ve merhamet temalarını ele alan 19 eserlik ARAF konsept albümünü 21 Kasım 2026'da yayımladı."],
+  ["2026", "ZIKR PROGRESSIVE", "ZIKR PROGRESSIVE, Berk Köksal’ın Neo-Sacred Zikr evreninde 19 özgün zikir bestesini neoklasik progresif rock ile buluşturuyor. Güçlü elektro gitarlar, duygulu vokaller ve derin erkek zikirleri; birçok ismi tek bir manevi merkezde bir araya getiriyor."],
 ];
 
 const albums = [
@@ -30,7 +32,8 @@ const albums = [
   ["2026", "Zikr-i Batın", "İçsel anma, ilahî isimler ve KURAN'ın başlangıç harfleri olan Huruf-u Mukattaa'dan kurulan final bestesine odaklanan son derece kişisel 19 parçalık çalışma."],
   ["2026", "ZIKR JAZZ", "Daha sıcak ve sakin bir tınıyla genişletilmiş ve modal armoniyi kullanan 19 parçalık kutsal caz projesi."],
   ["2026", "ZIKR SYMPHONIC METAL", "Neredeyse bütünüyle HÛ etrafında kurulan; yer yer Hay / Al-Hayy kullanımını kutsal koro, orkestra, org ve progresif neoklasik metal ile birleştiren 19 bölümlük konsept albüm."],
-  ["2026", "La İlahe İlla ALLAH", "Tek tevhid ifadesi etrafında kurulmuş 19 bağımsız özgün beste. 8 Kasım 2026 tarihinde dijital dağıtıma yüklendi."],
+  ["2026", "La İlahe İlla ALLAH", "Tek tevhid ifadesi etrafında kurulmuş 19 bağımsız özgün beste. 8 Kasım 2026 tarihinde yayımlandı."],
+  ["2026", "ZIKR PROGRESSIVE", "ZIKR PROGRESSIVE, Berk Köksal’ın Neo-Sacred Zikr evreninde 19 özgün zikir bestesini neoklasik progresif rock ile buluşturuyor. Güçlü elektro gitarlar, duygulu vokaller ve derin erkek zikirleri; birçok ismi tek bir manevi merkezde bir araya getiriyor."],
 ];
 ---
 
@@ -475,6 +478,7 @@ const albums = [
           </div>
         </section>
 
+        <ZikrProgressiveFeature lang="tr" />
         <!-- LA ILAHE ILLA ALLAH · NEO-SACRED ZIKR 2026 -->
         <section class="overflow-hidden rounded-[2rem] border border-[#47dadb]/35 bg-gradient-to-br from-[#081143] via-[#121c59] to-[#192565] p-6 md:p-10" aria-labelledby="bio-xix-title">
           <div class="grid items-center gap-8 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)]">
@@ -556,13 +560,13 @@ const albums = [
                 </div>
               </div>
 
-              <!-- ARAF: QURANIC CONCEPTS'in üçüncü dünyası (geliştirme aşamasında) -->
+              <!-- ARAF: QURANIC CONCEPTS'in üçüncü dünyası (yayımlandı) -->
               <div class="grid gap-6 rounded-[1.75rem] border border-[#e7bc7a]/30 bg-[#d6a354]/[0.07] p-5 md:grid-cols-[160px_1fr] md:items-center md:p-6">
                 <a href="/tr/albums/araf/" aria-label="ARAF albümünü keşfet">
                   <img src="/albums/araf.webp" alt="Berk KÖKSAL — ARAF albüm kapağı" width="320" height="320" loading="lazy" decoding="async" class="aspect-square w-full rounded-xl border border-[#e7bc7a]/35 object-cover" />
                 </a>
                 <div>
-                  <p class="text-xs font-bold uppercase tracking-[0.3em] text-[#e7bc7a]">Üçüncü Dünya · 2026 · Geliştirme Aşamasında</p>
+                  <p class="text-xs font-bold uppercase tracking-[0.3em] text-[#e7bc7a]">Üçüncü Dünya · 21 Kasım 2026 · Yayımlandı</p>
                   <h3 class="mt-2 text-3xl font-heading font-bold text-white">ARAF</h3>
                   <p class="mt-3 text-base leading-7 text-white/70">KURAN 7:46–49 ayetleri etrafında tanıma, korku, umut, dua ve merhamet temalarını ele alan, 19 eserlik KURAN merkezli konsept albüm.</p>
                   <a href="/tr/albums/araf/" class="mt-5 inline-flex rounded-full border border-[#e7bc7a]/45 bg-[#d6a354]/10 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#d6a354]/20">ARAF'ı ve manifestosunu keşfet →</a>
