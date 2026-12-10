@@ -39,6 +39,13 @@ const navItems: NavItem[] = [
     icon: 'mdi:home',
   },
   {
+  label: { en: 'Studio', tr: 'Stüdyo' },
+  mobileLabel: { en: 'Studio', tr: 'Stüdyo' },
+  path: '/studio/ai-mastering/',
+  icon: 'mdi:music-circle',
+  matchPrefix: '/studio',
+  },
+  {
     label: { en: 'Biography', tr: 'Biyografi' },
     path: '/biography/',
     icon: 'mdi:account-music',
@@ -194,7 +201,7 @@ const turkishHref = getLanguageSwitchHref(currentUrl, 'tr');
       class="container mx-auto flex justify-center items-center p-2 md:p-3 reveal-content"
       style="animation-delay: 700ms;"
     >
-      <ul class="grid grid-cols-8 w-full items-center md:flex md:w-auto md:justify-center md:gap-6 lg:gap-9">
+      <ul class="grid grid-cols-9 w-full items-center md:flex md:w-auto md:justify-center md:gap-6 lg:gap-9">
         {
           navItems.map((item) => {
             const isActive = isItemActive(item);
