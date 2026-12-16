@@ -29,7 +29,7 @@ author: "Berk KÖKSAL"
 **Tarih:** 16 Aralık 2026  
 **Yer:** Mersin
 
-Selam,
+Esenlikler. Esenlik üzerinize olsun.
 
 Tevbe üzerine daha önce de düşündüm ve yazdım. Bu defa kendime biraz daha somut bir soru sormak istiyorum: Yaşadığım hayatı KURAN'ın ışığında yeniden gözden geçirmek isteseydim, nereden başlamalı ve hangi sözlerle TANRI'ya yönelmeliydim?
 

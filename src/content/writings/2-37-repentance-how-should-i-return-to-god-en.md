@@ -29,7 +29,7 @@ author: "Berk KÖKSAL"
 **Date:** December 16, 2026  
 **Place:** Mersin
 
-Greetings,
+Peace to you.
 
 I have reflected and written about repentance before. This time, I want to ask myself a more practical question: if I wished to reexamine the life I have lived in the light of the Quran, where would I begin, and with what words would I turn to GOD?
 
