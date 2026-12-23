@@ -24,6 +24,44 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "43-60-melekler-cogalir-mi"
+primaryVerses:
+  - "43:60"
+relatedVerses:
+  - "2:30"
+  - "2:31"
+  - "2:32"
+  - "2:34"
+  - "3:18"
+  - "3:80"
+  - "6:9"
+  - "7:12"
+  - "16:2"
+  - "16:49"
+  - "16:50"
+  - "19:17"
+  - "21:19"
+  - "21:20"
+  - "21:27"
+  - "22:75"
+  - "35:1"
+  - "37:164"
+  - "37:165"
+  - "37:166"
+  - "41:30"
+  - "42:5"
+  - "43:59"
+  - "53:26"
+  - "74:31"
+  - "78:38"
+  - "82:10"
+  - "82:11"
+  - "82:12"
+topics:
+  - "creation"
+  - "knowledge"
+  - "guidance"
+  - "submission"
 ---
 
 # [43:60] Melekler Çoğalır mı? Yeryüzünde Başka Bir Yaratılış Mümkün mü?

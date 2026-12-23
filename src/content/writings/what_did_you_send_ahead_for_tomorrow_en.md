@@ -20,6 +20,43 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "yarin-icin-ne-gonderdin"
+primaryVerses:
+  - "59:18"
+relatedVerses:
+  - "2:32"
+  - "2:110"
+  - "3:30"
+  - "4:40"
+  - "6:164"
+  - "17:13"
+  - "17:14"
+  - "18:49"
+  - "31:34"
+  - "36:12"
+  - "45:28"
+  - "45:29"
+  - "50:18"
+  - "53:39"
+  - "53:40"
+  - "53:41"
+  - "59:19"
+  - "61:2"
+  - "61:3"
+  - "75:13"
+  - "75:14"
+  - "75:15"
+  - "82:5"
+  - "82:10"
+  - "82:11"
+  - "82:12"
+  - "99:7"
+  - "99:8"
+topics:
+  - "hereafter"
+  - "ethics"
+  - "justice"
+  - "humanity"
 ---
 
 # What Did You Send Ahead for Tomorrow? How Does a Human Being Build the Future Today?

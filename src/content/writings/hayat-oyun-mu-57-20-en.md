@@ -22,6 +22,43 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "hayat-oyun-mu-57-20"
+primaryVerses:
+  - "57:20"
+relatedVerses:
+  - "2:32"
+  - "2:201"
+  - "3:185"
+  - "6:32"
+  - "7:31"
+  - "7:32"
+  - "18:45"
+  - "18:46"
+  - "21:16"
+  - "23:115"
+  - "24:37"
+  - "28:77"
+  - "29:64"
+  - "30:7"
+  - "57:18"
+  - "57:21"
+  - "57:22"
+  - "57:23"
+  - "57:24"
+  - "63:9"
+  - "64:15"
+  - "67:2"
+  - "76:8"
+  - "76:9"
+  - "89:15"
+  - "89:16"
+  - "102:1"
+  - "102:2"
+topics:
+  - "hereafter"
+  - "humanity"
+  - "ethics"
+  - "gratitude"
 ---
 
 # [57:20] Is Life a Game? Nineteen Reflections on the Temporary World, Boasting, Accumulation, and True Value

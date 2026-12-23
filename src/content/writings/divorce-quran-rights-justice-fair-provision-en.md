@@ -34,6 +34,45 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "kuran-bosanma-hak-adalet-paylasim"
+primaryVerses:
+  - "2:226"
+relatedVerses:
+  - "2:32"
+  - "2:227"
+  - "2:228"
+  - "2:229"
+  - "2:230"
+  - "2:231"
+  - "2:232"
+  - "2:233"
+  - "2:234"
+  - "2:235"
+  - "2:236"
+  - "2:237"
+  - "2:241"
+  - "3:18"
+  - "4:19"
+  - "4:20"
+  - "4:21"
+  - "4:35"
+  - "4:128"
+  - "4:130"
+  - "4:135"
+  - "5:8"
+  - "33:49"
+  - "65:1"
+  - "65:2"
+  - "65:3"
+  - "65:4"
+  - "65:5"
+  - "65:6"
+  - "65:7"
+topics:
+  - "justice"
+  - "ethics"
+  - "truthfulness"
+  - "mercy"
 ---
 
 # [2:226] Divorce in the Quran: 19 Reflections on Rights, Justice, and Fair Provision

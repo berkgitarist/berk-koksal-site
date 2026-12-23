@@ -22,6 +22,43 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanrinin-vahiylerine-uygun-nasil-hukmedebilirim"
+primaryVerses:
+  - "5:48"
+relatedVerses:
+  - "2:32"
+  - "2:42"
+  - "2:188"
+  - "3:18"
+  - "4:58"
+  - "4:59"
+  - "4:105"
+  - "4:135"
+  - "5:8"
+  - "5:44"
+  - "5:45"
+  - "5:46"
+  - "5:47"
+  - "5:49"
+  - "6:114"
+  - "6:115"
+  - "6:152"
+  - "9:31"
+  - "16:90"
+  - "17:36"
+  - "21:112"
+  - "33:70"
+  - "39:18"
+  - "42:15"
+  - "42:40"
+  - "49:1"
+  - "49:6"
+topics:
+  - "guidance"
+  - "justice"
+  - "knowledge"
+  - "truthfulness"
+  - "ethics"
 ---
 
 # [5:48] TANRI’nın Vahiylerine Uygun Nasıl Hükmedebilirim? Adalet, Bilgi ve Sorumluluk Üzerine 19 Tefekkür

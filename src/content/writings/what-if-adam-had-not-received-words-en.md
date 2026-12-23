@@ -21,6 +21,41 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "adem-rabbinden-kelimeler-almasaydi"
+primaryVerses:
+  - "2:37"
+relatedVerses:
+  - "2:31"
+  - "2:32"
+  - "2:34"
+  - "2:35"
+  - "2:36"
+  - "2:38"
+  - "3:18"
+  - "3:135"
+  - "7:12"
+  - "7:19"
+  - "7:20"
+  - "7:21"
+  - "7:22"
+  - "7:23"
+  - "7:24"
+  - "7:25"
+  - "7:29"
+  - "20:115"
+  - "20:117"
+  - "20:120"
+  - "20:121"
+  - "20:122"
+  - "20:123"
+  - "39:53"
+  - "39:54"
+topics:
+  - "repentance"
+  - "mercy"
+  - "guidance"
+  - "knowledge"
+  - "submission"
 ---
 # [2:37] What If Adam Had Not Received Words from His Lord? Redemption, Mercy, and Guidance
 

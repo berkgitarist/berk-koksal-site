@@ -22,6 +22,34 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "kotuluge-en-guzel-karsilik"
+primaryVerses:
+  - "41:34"
+relatedVerses:
+  - "2:32"
+  - "2:263"
+  - "3:134"
+  - "4:148"
+  - "5:8"
+  - "7:199"
+  - "16:125"
+  - "16:126"
+  - "16:127"
+  - "16:128"
+  - "23:96"
+  - "25:63"
+  - "28:55"
+  - "41:35"
+  - "42:40"
+  - "42:41"
+  - "42:42"
+  - "42:43"
+  - "60:8"
+topics:
+  - "mercy"
+  - "justice"
+  - "ethics"
+  - "humanity"
 ---
 
 # Kötülüğe En Güzel Karşılık: Adalet Nerede Biter, Affetmek Nerede Başlar?

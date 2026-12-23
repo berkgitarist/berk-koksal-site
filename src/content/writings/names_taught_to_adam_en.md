@@ -18,6 +18,40 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "names-taught-to-adam"
+primaryVerses:
+  - "2:31"
+  - "2:32"
+  - "2:33"
+relatedVerses:
+  - "2:30"
+  - "2:34"
+  - "2:35"
+  - "2:36"
+  - "2:37"
+  - "3:18"
+  - "4:135"
+  - "7:23"
+  - "7:180"
+  - "16:78"
+  - "17:36"
+  - "18:65"
+  - "18:66"
+  - "20:110"
+  - "20:114"
+  - "20:115"
+  - "53:23"
+  - "55:1"
+  - "55:2"
+  - "55:3"
+  - "55:4"
+  - "96:4"
+  - "96:5"
+topics:
+  - "creation"
+  - "knowledge"
+  - "truthfulness"
+  - "submission"
 ---
 
 # The Names Taught to Adam: What Did the Angels Not Know?

@@ -20,6 +20,42 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "insan-en-tartismaci-yaratik"
+primaryVerses:
+  - "18:54"
+relatedVerses:
+  - "2:32"
+  - "2:169"
+  - "3:66"
+  - "4:135"
+  - "5:8"
+  - "10:36"
+  - "16:125"
+  - "17:36"
+  - "18:29"
+  - "22:3"
+  - "22:4"
+  - "22:5"
+  - "22:6"
+  - "22:7"
+  - "22:8"
+  - "24:15"
+  - "29:46"
+  - "39:18"
+  - "40:35"
+  - "40:56"
+  - "41:34"
+  - "41:35"
+  - "49:6"
+  - "53:32"
+  - "61:2"
+  - "61:3"
+topics:
+  - "humanity"
+  - "knowledge"
+  - "truthfulness"
+  - "ethics"
+  - "justice"
 ---
 
 # İnsan En Tartışmacı Yaratık: Hakikati Aramak ile Haklı Çıkmak Arasındaki Fark

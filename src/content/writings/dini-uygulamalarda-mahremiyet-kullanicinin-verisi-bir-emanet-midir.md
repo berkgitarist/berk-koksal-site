@@ -29,6 +29,25 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "dini-uygulamalarda-mahremiyet-kullanicinin-verisi-bir-emanet-midir"
+primaryVerses:
+  - "24:27"
+  - "24:58"
+  - "49:12"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:224"
+  - "7:33"
+  - "11:5"
+  - "24:28"
+  - "24:29"
+  - "24:59"
+topics:
+  - "privacy"
+  - "technology"
+  - "ethics"
+  - "justice"
 ---
 
 *49:12, 24:27 ve 24:58 Ayetleri Üzerine Bir Tefekkür*

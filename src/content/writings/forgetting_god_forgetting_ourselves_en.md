@@ -20,6 +20,35 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanriyi-unutmak-kendini-unutmak"
+primaryVerses:
+  - "59:19"
+relatedVerses:
+  - "2:32"
+  - "2:152"
+  - "7:51"
+  - "9:67"
+  - "13:28"
+  - "18:24"
+  - "19:64"
+  - "20:14"
+  - "20:52"
+  - "20:115"
+  - "23:110"
+  - "24:37"
+  - "32:14"
+  - "45:34"
+  - "53:32"
+  - "59:18"
+  - "59:21"
+  - "63:9"
+  - "87:6"
+  - "93:3"
+topics:
+  - "remembrance"
+  - "humanity"
+  - "submission"
+  - "repentance"
 ---
 
 # Forgetting GOD, Forgetting Ourselves: The Spiritual Cost of Memory Loss

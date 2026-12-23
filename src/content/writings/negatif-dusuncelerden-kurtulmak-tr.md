@@ -24,6 +24,43 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "negatif-dusuncelerden-kurtulmak"
+primaryVerses:
+  - "1:1"
+relatedVerses:
+  - "1:5"
+  - "2:32"
+  - "2:153"
+  - "3:18"
+  - "3:159"
+  - "3:173"
+  - "7:200"
+  - "9:31"
+  - "12:86"
+  - "13:28"
+  - "16:99"
+  - "17:36"
+  - "23:97"
+  - "23:98"
+  - "39:36"
+  - "39:53"
+  - "41:36"
+  - "42:10"
+  - "65:3"
+  - "73:9"
+  - "94:5"
+  - "94:6"
+  - "114:1"
+  - "114:2"
+  - "114:3"
+  - "114:4"
+  - "114:5"
+  - "114:6"
+topics:
+  - "humanity"
+  - "submission"
+  - "trials"
+  - "remembrance"
 ---
 
 

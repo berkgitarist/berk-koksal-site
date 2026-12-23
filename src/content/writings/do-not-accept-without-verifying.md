@@ -23,6 +23,33 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "teyit-etmeden-kabul-etmemek"
+primaryVerses:
+  - "17:36"
+  - "49:6"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:88"
+  - "2:139"
+  - "2:141"
+  - "2:285"
+  - "6:46"
+  - "7:179"
+  - "8:20"
+  - "11:35"
+  - "16:78"
+  - "17:35"
+  - "17:37"
+  - "23:78"
+  - "24:4"
+  - "32:9"
+  - "67:23"
+topics:
+  - "knowledge"
+  - "truthfulness"
+  - "justice"
+  - "ethics"
 ---
 
 * A Reflection on Verses 17:36 and 49:6 *

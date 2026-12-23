@@ -27,6 +27,46 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "4-116-sapkinlik-ile-uzak-bir-sapkinlik-farki"
+primaryVerses:
+  - "4:116"
+relatedVerses:
+  - "2:16"
+  - "2:32"
+  - "2:170"
+  - "2:256"
+  - "4:60"
+  - "4:115"
+  - "4:135"
+  - "4:136"
+  - "4:167"
+  - "5:8"
+  - "5:77"
+  - "6:153"
+  - "6:164"
+  - "7:60"
+  - "7:61"
+  - "7:146"
+  - "7:149"
+  - "9:31"
+  - "14:3"
+  - "16:125"
+  - "17:36"
+  - "18:104"
+  - "22:12"
+  - "39:18"
+  - "39:53"
+  - "39:54"
+  - "43:36"
+  - "43:37"
+  - "43:38"
+  - "67:29"
+topics:
+  - "monotheism"
+  - "guidance"
+  - "repentance"
+  - "submission"
+  - "humanity"
 ---
 
 # [4:116] What Is the Difference Between Straying and Going Far Astray? Guidance, Monotheism, and the Limits of Distance

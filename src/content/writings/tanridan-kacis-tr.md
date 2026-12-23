@@ -29,6 +29,41 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanridan-kacis"
+primaryVerses:
+  - "39:44"
+  - "51:50"
+  - "72:12"
+relatedVerses:
+  - "2:32"
+  - "2:48"
+  - "2:255"
+  - "3:18"
+  - "4:123"
+  - "6:94"
+  - "6:164"
+  - "9:31"
+  - "10:18"
+  - "16:51"
+  - "17:56"
+  - "19:87"
+  - "20:109"
+  - "21:112"
+  - "25:3"
+  - "34:23"
+  - "35:13"
+  - "35:14"
+  - "36:23"
+  - "39:43"
+  - "46:5"
+  - "46:6"
+  - "53:26"
+  - "74:48"
+topics:
+  - "monotheism"
+  - "submission"
+  - "hereafter"
+  - "guidance"
 ---
 
 

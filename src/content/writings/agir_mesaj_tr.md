@@ -22,6 +22,39 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "agir-mesaj"
+primaryVerses:
+  - "73:5"
+relatedVerses:
+  - "2:32"
+  - "2:121"
+  - "4:82"
+  - "17:78"
+  - "20:114"
+  - "25:30"
+  - "33:72"
+  - "39:23"
+  - "41:41"
+  - "41:42"
+  - "47:24"
+  - "59:21"
+  - "73:2"
+  - "73:3"
+  - "73:4"
+  - "73:6"
+  - "73:7"
+  - "73:8"
+  - "73:20"
+  - "75:16"
+  - "75:17"
+  - "75:18"
+  - "75:19"
+topics:
+  - "guidance"
+  - "knowledge"
+  - "remembrance"
+  - "ethics"
+  - "submission"
 ---
 
 # Ağır Mesaj: Kuran Neden “Ağır” Bir Söz Olarak Verildi?

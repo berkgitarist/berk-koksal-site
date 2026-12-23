@@ -1,0 +1,78 @@
+---
+interface Props { lang: 'tr' | 'en'; articlePath: string }
+const { lang, articlePath } = Astro.props;
+const tr = lang === 'tr';
+---
+<section class="reflection-audio mx-auto mt-8 max-w-6xl rounded-2xl border border-accent/20 bg-background/55 p-4 text-maintext sm:p-6" data-reflection-audio data-language={lang} data-article-path={articlePath} data-pagefind-ignore aria-label={tr ? 'Sesli tefekkür' : 'Listen to reflection'}>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <span class="ra-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 13h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5ZM21 13h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-5Z"/></svg></span>
+      <div><p class="ra-eyebrow">{tr ? 'SESLİ DİNLEME' : 'LISTEN'}</p><h2 class="ra-title">{tr ? 'Tefekkürü sesli dinle' : 'Listen to this reflection'}</h2></div>
+    </div>
+    <span class="ra-note">{tr ? 'Sesli okuma · Ücretsiz' : 'Browser text-to-speech · Free'}</span>
+  </div>
+  <p class="mt-3 text-sm text-subtext">{tr ? 'Bu sayfanın yazısı, cihazındaki sesle anlık olarak okunur. Arapça metinler ve farklı dilde işaretlenmiş çeviriler atlanır; bu özellik KURAN tilaveti değildir.' : 'Listen to the text on this page using your device’s voices. Arabic text and translations marked in other languages are skipped; this is not Quran recitation.'}</p>
+  <div data-ra-controls hidden>
+    <div class="ra-fields mt-4">
+      <label class="ra-field"><span>{tr ? 'Ses' : 'Voice'}</span><select data-ra-voice></select></label>
+      <label class="ra-field"><span>{tr ? 'Okuma hızı' : 'Reading speed'}</span><select data-ra-rate><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="1.9">1.9×</option><option value="2">2×</option><option value="2.5">2.5×</option></select></label>
+    </div>
+    <label class="ra-online mt-2"><input type="checkbox" data-ra-online /> <span>{tr ? 'Tarayıcının sunduğu çevrimiçi sesleri de göster' : 'Also show browser-provided online voices'}</span></label>
+    <p class="ra-note mt-1">{tr ? 'Varsayılan olarak cihazdaki yerel sesler kullanılır. Çevrimiçi seslerde tarayıcı sağlayıcısı metni işleyebilir ve internet gerekebilir.' : 'Local voices are used by default. Online voices may process the text through the browser provider and require internet access.'}</p>
+    {tr && <p data-ra-neural-unsupported class="ra-note mt-2" hidden>Bu tarayıcı deneysel yapay zekâ seslerini desteklemiyor. Cihaz seslerini kullanabilir veya güncel bir tarayıcı deneyebilirsin.</p>}
+    {tr && <div data-ra-neural-info class="ra-ai-info mt-3" hidden>
+      <p class="text-sm font-semibold">Türkçe yapay zekâ sesleri — deneysel</p>
+      <p class="ra-note mt-1">Antalia ve İlkiz kadın sesleri isteğe bağlıdır. İlk dinlemede seçilen yaklaşık 64 MB model ve ses motoru indirilir (toplam yaklaşık 100 MB). Wi-Fi önerilir. Üretim cihazında yapılır; makale metni model sağlayıcısına gönderilmez. HTTPS üzerinden ve tarayıcı izin verirse ses modeli saklanır.</p>
+      <p class="ra-note mt-1">Telefonlarda ilk açılış ve metin parçaları arasındaki bekleme cihaza göre değişebilir. Ekran kilitliyken devam etme garantisi yoktur. Sorun olursa cihaz sesini seç.</p>
+      <div class="ra-actions mt-2"><button type="button" class="ra-btn" data-ra-preview disabled>Örnek sesi dinle</button><button type="button" class="ra-btn" data-ra-clear-models>İndirilen sesleri temizle</button><a class="ra-btn" href="/reflection-voice/VOICE-CREDITS.txt" target="_blank" rel="noopener noreferrer">Ses kaynakları ve lisanslar</a></div>
+      <p data-ra-neural-status role="status" aria-live="polite" class="ra-note mt-2"></p>
+    </div>}
+    <div class="ra-progress mt-4">
+      <div class="flex flex-wrap items-center justify-between gap-2"><span data-ra-status role="status" aria-live="polite" class="text-sm text-subtext"></span><span data-ra-count class="ra-note"></span></div>
+      <label class="sr-only" for="reflection-audio-position">{tr ? 'Okuma konumu' : 'Reading position'}</label>
+      <input id="reflection-audio-position" data-ra-position type="range" min="0" max="1" value="0" step="1" />
+    </div>
+    <div class="ra-actions mt-3">
+      <button type="button" data-ra-play class="ra-btn ra-main" disabled><span aria-hidden="true" data-ra-play-icon>▶</span> <span data-ra-play-label>{tr ? 'Dinle' : 'Listen'}</span></button>
+      <button type="button" data-ra-prev class="ra-btn" disabled><span aria-hidden="true">↶</span> {tr ? 'Önceki bölüm' : 'Previous section'}</button>
+      <button type="button" data-ra-next class="ra-btn" disabled>{tr ? 'Sonraki bölüm' : 'Next section'} <span aria-hidden="true">↷</span></button>
+      <button type="button" data-ra-stop class="ra-btn" disabled><span aria-hidden="true">■</span> {tr ? 'Durdur' : 'Stop'}</button>
+    </div>
+    <div class="ra-sections mt-3">
+      <label class="ra-field"><span>{tr ? 'Bölüm seç' : 'Choose section'}</span><select data-ra-section></select></label>
+      <button type="button" class="ra-btn" data-ra-locate disabled>{tr ? 'Okunan yere git' : 'Go to reading position'}</button>
+    </div>
+    <p class="ra-note mt-3">{tr ? 'Duraklatıp devam ettiğinde son okunan kısa metin parçasının başından sürer. İlerleme bu tarayıcıda saklanır.' : 'Resuming restarts the current short text segment. Your position is saved in this browser.'}</p>
+  </div>
+  <p data-ra-unavailable class="mt-3 text-sm text-subtext">{tr ? 'Sesli dinleme için JavaScript ve desteklenen bir tarayıcı gerekir.' : 'Listening requires JavaScript and a supported browser.'}</p>
+</section>
+
+<script>
+  import { mountReflectionAudio } from '../utils/reflection-audio-client';
+  mountReflectionAudio();
+  document.addEventListener('astro:page-load', mountReflectionAudio);
+</script>
+
+<style>
+  .reflection-audio [hidden] { display: none !important; }
+  .ra-icon { display:grid; place-items:center; flex:0 0 44px; height:44px; color:var(--color-accent); border:1px solid color-mix(in srgb,var(--color-accent) 30%,transparent); border-radius:13px; background:color-mix(in srgb,var(--color-accent) 9%,transparent); }
+  .ra-eyebrow { color:var(--color-accent); font-size:.65rem; font-weight:700; letter-spacing:.16em; }
+  .ra-title { font-size:clamp(1.1rem,2vw,1.45rem); font-weight:700; line-height:1.25; }
+  .ra-note { color:var(--color-subtext); font-size:.75rem; line-height:1.5; }
+  .ra-fields { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:12px; }
+  .ra-field { display:grid; gap:5px; min-width:0; font-size:.8rem; font-weight:600; }
+  .ra-field select { width:100%; min-width:0; min-height:40px; padding:8px 12px; color:var(--color-maintext); background:var(--color-background); border:1px solid color-mix(in srgb,var(--color-accent) 34%,transparent); border-radius:10px; font:inherit; }
+  .ra-online { display:flex; align-items:center; gap:8px; font-size:.8rem; color:var(--color-subtext); cursor:pointer; }
+  .ra-online input, .ra-progress input { accent-color:var(--color-accent); }
+  .ra-progress input { width:100%; display:block; margin-top:8px; min-height:28px; cursor:pointer; }
+  .ra-ai-info { padding:12px; border:1px solid color-mix(in srgb,var(--color-accent) 24%,transparent); border-radius:12px; }
+  .ra-actions { display:flex; flex-wrap:wrap; gap:8px; }
+  .ra-btn { min-height:42px; display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:9px 14px; border:1px solid color-mix(in srgb,var(--color-accent) 32%,transparent); border-radius:10px; color:var(--color-maintext); background:color-mix(in srgb,var(--color-accent) 6%,var(--color-background)); font-size:.8rem; font-weight:650; cursor:pointer; }
+  .ra-main { min-width:124px; background:color-mix(in srgb,var(--color-accent) 24%,var(--color-background)); border-color:var(--color-accent); }
+  .ra-btn:not(:disabled):hover { background:color-mix(in srgb,var(--color-accent) 18%,var(--color-background)); }
+  .ra-btn:disabled { opacity:.45; cursor:not-allowed; }
+  .ra-btn:focus-visible,.ra-field select:focus-visible,.ra-online input:focus-visible,.ra-progress input:focus-visible { outline:2px solid var(--color-accent); outline-offset:3px; }
+  .ra-sections { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:8px; }
+  :global(.writing-prose .ra-reading-block) { outline:1px solid color-mix(in srgb,var(--color-accent) 55%,transparent); outline-offset:4px; border-radius:4px; scroll-margin-top:110px; }
+  @media(max-width:600px) { .ra-fields,.ra-sections { grid-template-columns:1fr; } .ra-actions .ra-btn { flex:1 1 42%; } }
+</style>

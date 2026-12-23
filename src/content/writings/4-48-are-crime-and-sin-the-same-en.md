@@ -28,6 +28,42 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "4-48-suc-ve-gunah-ayni-sey-mi"
+primaryVerses:
+  - "4:48"
+relatedVerses:
+  - "2:32"
+  - "2:173"
+  - "2:188"
+  - "2:256"
+  - "4:17"
+  - "4:18"
+  - "4:31"
+  - "4:49"
+  - "4:50"
+  - "4:110"
+  - "4:111"
+  - "4:112"
+  - "4:116"
+  - "4:135"
+  - "5:8"
+  - "6:164"
+  - "16:116"
+  - "17:31"
+  - "17:32"
+  - "17:36"
+  - "18:49"
+  - "25:70"
+  - "39:53"
+  - "39:54"
+  - "42:25"
+  - "53:32"
+topics:
+  - "ethics"
+  - "justice"
+  - "repentance"
+  - "monotheism"
+  - "truthfulness"
 ---
 
 # [4:48] Are Crime and Sin the Same Thing? Beyond Words: Responsibility, Justice, and Forgiveness

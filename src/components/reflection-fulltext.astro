@@ -1,0 +1,60 @@
+---
+import type { ReflectionLanguage } from '../utils/reflection-metadata';
+interface Props { lang: ReflectionLanguage }
+const { lang } = Astro.props;
+const copy = lang === 'tr' ? {
+  heading: 'Tam metin araması', intro: 'Makalelerin içindeki kelimeleri ve ifadeleri ara. Yukarıdaki arşiv araması ve seçili filtreler bu sonuçları da sınırlar. Sonuçlar metin eşleşmesine göre sıralanır.',
+  label: 'Makale metninde ara', placeholder: 'Örn. müzikal benzetme', search: 'Ara', clear: 'Temizle', prev: 'Önceki', next: 'Sonraki',
+  note: 'Kesin ayet numaraları için yukarıdaki tefekkür aramasını veya sure ve ayet filtrelerini kullan. Normal arşiv listesi aşağıda ayrı olarak kalır.',
+} : {
+  heading: 'Full-text search', intro: 'Search for words and phrases inside the articles. The archive search and selected filters above also narrow these results. Results are ranked by text relevance.',
+  label: 'Search article text', placeholder: 'E.g. musical analogy', search: 'Search', clear: 'Clear', prev: 'Previous', next: 'Next',
+  note: 'For exact verse numbers, use the reflection search above or the surah and verse filters. The regular archive remains separate below.',
+};
+---
+<details class="fulltext-panel" data-fulltext-panel>
+  <summary>{copy.heading}</summary>
+  <p class="fulltext-help">{copy.intro}</p>
+  <form role="search" aria-label={copy.heading} data-fulltext-form>
+    <label for="reflection-fulltext">{copy.label}</label>
+    <div class="fulltext-row">
+      <input type="search" id="reflection-fulltext" data-fulltext-input maxlength="240" autocomplete="off" placeholder={copy.placeholder} aria-describedby="fulltext-hint" />
+      <button type="submit">{copy.search}</button>
+      <button type="button" data-fulltext-clear>{copy.clear}</button>
+    </div>
+    <p id="fulltext-hint" class="fulltext-help">{copy.note}</p>
+  </form>
+  <p data-fulltext-status role="status" aria-live="polite" class="fulltext-status"></p>
+  <ul data-fulltext-list class="fulltext-list"></ul>
+  <div data-fulltext-pages class="fulltext-pages" hidden>
+    <button type="button" data-fulltext-prev>{copy.prev}</button>
+    <span data-fulltext-page aria-live="polite"></span>
+    <button type="button" data-fulltext-next>{copy.next}</button>
+  </div>
+</details>
+<style>
+  .fulltext-panel { margin-top:1.35rem; padding-top:1.15rem; border-top:1px solid color-mix(in srgb,var(--color-accent),transparent 83%); }
+  .fulltext-panel summary { cursor:pointer; color:var(--color-maintext); font:700 1.03rem/1.4 var(--font-heading); }
+  .fulltext-help { margin-top:.55rem; color:var(--color-subtext); font-size:.76rem; line-height:1.55; }
+  form { margin-top:1rem; }
+  label { display:block; font-size:.82rem; font-weight:650; margin-bottom:.45rem; color:var(--color-maintext); }
+  .fulltext-row { display:flex; gap:.6rem; flex-wrap:wrap; }
+  input { flex:1 1 15rem; min-width:0; min-height:3.1rem; padding:.75rem .9rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 60%); border-radius:.9rem; background:color-mix(in srgb,var(--color-background),var(--color-accent) 4%); color:var(--color-maintext); font:inherit; font-size:.94rem; }
+  input::placeholder { color:var(--color-subtext); opacity:.85; }
+  button { min-height:2.7rem; padding:.5rem 1rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 67%); background:color-mix(in srgb,var(--color-background),var(--color-accent) 9%); border-radius:.85rem; color:var(--color-maintext); font-weight:650; font-size:.78rem; cursor:pointer; }
+  button:hover:not(:disabled) { border-color:var(--color-accent); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  input:focus-visible, button:focus-visible, summary:focus-visible, .fulltext-list :global(a:focus-visible) { outline:2px solid var(--color-accent); outline-offset:3px; }
+  .fulltext-status { color:var(--color-subtext); font-size:.84rem; margin-top:.85rem; }
+  .fulltext-status:empty { margin:0; }
+  .fulltext-list { display:grid; gap:.6rem; padding:0; list-style:none; }
+  .fulltext-list:not(:empty) { margin-top:.8rem; }
+  .fulltext-list :global(.fulltext-result) { padding:.9rem 1rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 77%); border-radius:.85rem; background:color-mix(in srgb,var(--color-background),var(--color-accent) 5%); overflow-wrap:anywhere; }
+  .fulltext-list :global(.fulltext-title) { color:var(--color-maintext); font:700 1rem/1.45 var(--font-heading); text-decoration:none; }
+  .fulltext-list :global(.fulltext-title:hover) { text-decoration:underline; }
+  .fulltext-list :global(.fulltext-excerpt) { margin-top:.4rem; color:var(--color-subtext); font-size:.84rem; line-height:1.65; }
+  .fulltext-list :global(mark) { background:color-mix(in srgb,var(--color-background),#d4af37 28%); color:var(--color-maintext); border-bottom:1px solid #d4af37; border-radius:.15rem; padding:0 .12rem; }
+  .fulltext-list :global(.fulltext-read) { display:inline-block; color:var(--color-accent); font-size:.78rem; font-weight:650; margin-top:.5rem; }
+  .fulltext-pages { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.7rem; margin-top:.85rem; color:var(--color-subtext); font-size:.78rem; }
+  .fulltext-pages[hidden] { display:none!important; }
+</style>

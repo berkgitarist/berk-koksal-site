@@ -20,6 +20,34 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "isimlerin-ogretilmesi"
+primaryVerses:
+  - "2:31"
+relatedVerses:
+  - "2:32"
+  - "2:33"
+  - "2:42"
+  - "6:116"
+  - "7:71"
+  - "10:36"
+  - "12:40"
+  - "17:36"
+  - "30:22"
+  - "33:4"
+  - "33:5"
+  - "39:18"
+  - "43:3"
+  - "49:11"
+  - "49:13"
+  - "53:23"
+  - "53:27"
+  - "53:28"
+  - "53:32"
+topics:
+  - "knowledge"
+  - "creation"
+  - "truthfulness"
+  - "humanity"
 ---
 
 # İsimlerin Öğretilmesi: Bir Şeye İsim Vermek Onu Bilmek midir?

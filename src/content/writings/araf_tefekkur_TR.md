@@ -19,6 +19,41 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "araf-tefekkur"
+primaryVerses:
+  - "7:46"
+  - "7:47"
+  - "7:48"
+  - "7:49"
+relatedVerses:
+  - "2:32"
+  - "2:111"
+  - "2:112"
+  - "3:18"
+  - "4:123"
+  - "4:135"
+  - "5:8"
+  - "6:12"
+  - "6:54"
+  - "7:42"
+  - "7:44"
+  - "7:45"
+  - "7:50"
+  - "7:52"
+  - "7:53"
+  - "21:47"
+  - "39:53"
+  - "39:69"
+  - "39:73"
+  - "53:32"
+  - "55:41"
+  - "57:13"
+topics:
+  - "hereafter"
+  - "paradise"
+  - "hell"
+  - "mercy"
+  - "justice"
 ---
 
 # [7:46] Araf: Tanımak, Hüküm Vermek Değildir — Selam, Dua, Merhamet ve Son Söz

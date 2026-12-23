@@ -22,6 +22,42 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "hangi-hadis-45-6"
+primaryVerses:
+  - "45:6"
+relatedVerses:
+  - "2:32"
+  - "2:170"
+  - "3:18"
+  - "4:82"
+  - "6:19"
+  - "6:112"
+  - "6:113"
+  - "6:114"
+  - "6:115"
+  - "7:185"
+  - "9:31"
+  - "12:111"
+  - "17:36"
+  - "29:51"
+  - "31:6"
+  - "39:18"
+  - "39:23"
+  - "39:29"
+  - "42:21"
+  - "45:7"
+  - "45:8"
+  - "45:9"
+  - "49:6"
+  - "52:34"
+  - "68:44"
+  - "77:50"
+topics:
+  - "guidance"
+  - "monotheism"
+  - "knowledge"
+  - "truthfulness"
+  - "submission"
 ---
 
 # [45:6] Which Hadith? Revelation, Monotheism, and Religious Authority — 19 Reflections

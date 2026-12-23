@@ -23,6 +23,35 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "cogunluk-hakli-mi-6-116"
+primaryVerses:
+  - "6:116"
+relatedVerses:
+  - "2:32"
+  - "2:170"
+  - "3:18"
+  - "4:135"
+  - "5:8"
+  - "5:100"
+  - "5:104"
+  - "6:114"
+  - "6:115"
+  - "6:117"
+  - "6:153"
+  - "9:31"
+  - "10:36"
+  - "12:103"
+  - "16:125"
+  - "17:36"
+  - "39:18"
+  - "42:38"
+  - "49:6"
+topics:
+  - "knowledge"
+  - "justice"
+  - "truthfulness"
+  - "guidance"
+  - "monotheism"
 ---
 
 

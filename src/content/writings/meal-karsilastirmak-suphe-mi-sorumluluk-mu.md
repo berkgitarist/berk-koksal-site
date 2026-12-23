@@ -33,6 +33,34 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "meal-karsilastirmak-suphe-mi-sorumluluk-mu"
+primaryVerses:
+  - "17:36"
+  - "39:18"
+  - "47:24"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:272"
+  - "2:285"
+  - "3:7"
+  - "5:100"
+  - "6:115"
+  - "6:155"
+  - "7:3"
+  - "7:33"
+  - "13:11"
+  - "16:78"
+  - "17:35"
+  - "17:53"
+  - "18:27"
+  - "22:77"
+  - "38:29"
+topics:
+  - "knowledge"
+  - "guidance"
+  - "technology"
+  - "ethics"
 ---
 
 # Meal Karşılaştırmak Şüphe mi, Sorumluluk mu?

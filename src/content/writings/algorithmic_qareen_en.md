@@ -26,6 +26,22 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "algorithmic-qareen"
+primaryVerses:
+  - "43:36"
+relatedVerses:
+  - "2:32"
+  - "14:22"
+  - "25:43"
+  - "41:25"
+  - "43:37"
+  - "43:38"
+topics:
+  - "technology"
+  - "humanity"
+  - "knowledge"
+  - "guidance"
+  - "ethics"
 ---
 
 

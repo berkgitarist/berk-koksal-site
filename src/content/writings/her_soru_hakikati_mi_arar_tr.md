@@ -22,6 +22,33 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "her-soru-hakikati-mi-arar"
+primaryVerses:
+  - "5:101"
+relatedVerses:
+  - "2:32"
+  - "2:189"
+  - "2:215"
+  - "2:217"
+  - "2:220"
+  - "2:222"
+  - "5:4"
+  - "5:102"
+  - "7:187"
+  - "16:43"
+  - "16:125"
+  - "17:36"
+  - "17:85"
+  - "18:83"
+  - "20:105"
+  - "39:18"
+  - "49:6"
+  - "79:42"
+topics:
+  - "knowledge"
+  - "ethics"
+  - "guidance"
+  - "humanity"
 ---
 
 # Her Soru Hakikati mi Arar? Kuran'da Soru Sormanın Ahlakı

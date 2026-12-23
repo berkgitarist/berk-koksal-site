@@ -25,6 +25,39 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "kendini-unutmak-nedir-59-19"
+primaryVerses:
+  - "59:19"
+relatedVerses:
+  - "2:32"
+  - "2:44"
+  - "3:135"
+  - "4:135"
+  - "5:8"
+  - "6:162"
+  - "6:163"
+  - "9:67"
+  - "17:36"
+  - "24:37"
+  - "25:43"
+  - "39:18"
+  - "39:53"
+  - "49:12"
+  - "57:23"
+  - "59:18"
+  - "59:20"
+  - "59:21"
+  - "59:22"
+  - "59:23"
+  - "59:24"
+  - "61:2"
+  - "61:3"
+  - "63:9"
+topics:
+  - "remembrance"
+  - "humanity"
+  - "ethics"
+  - "submission"
 ---
 
 # [59:19] What Does It Mean to Forget Yourself? 19 Reflections on Remembrance, Self-Examination, and Moral Responsibility

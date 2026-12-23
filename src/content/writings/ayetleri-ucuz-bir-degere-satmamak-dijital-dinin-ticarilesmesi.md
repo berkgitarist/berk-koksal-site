@@ -30,6 +30,33 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "ayetleri-ucuz-bir-degere-satmamak-dijital-dinin-ticarilesmesi"
+primaryVerses:
+  - "2:41"
+  - "2:79"
+  - "9:9"
+  - "16:95"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:42"
+  - "2:224"
+  - "3:187"
+  - "5:8"
+  - "6:116"
+  - "6:152"
+  - "16:96"
+  - "28:26"
+  - "31:27"
+  - "39:18"
+  - "49:11"
+  - "49:12"
+topics:
+  - "technology"
+  - "ethics"
+  - "truthfulness"
+  - "guidance"
+  - "justice"
 ---
 
 *2:41, 2:79, 9:9 ve 16:95 Ayetleri Üzerine Bir Tefekkür*

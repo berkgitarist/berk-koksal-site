@@ -17,6 +17,45 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "uyarilara-kulak-veren-yegane-insanlar-kimler"
+primaryVerses:
+  - "35:18"
+relatedVerses:
+  - "2:6"
+  - "2:32"
+  - "2:170"
+  - "3:135"
+  - "4:135"
+  - "5:8"
+  - "6:48"
+  - "6:51"
+  - "6:164"
+  - "9:31"
+  - "17:36"
+  - "24:37"
+  - "29:45"
+  - "35:19"
+  - "35:20"
+  - "35:21"
+  - "35:22"
+  - "35:23"
+  - "35:24"
+  - "35:28"
+  - "35:37"
+  - "36:10"
+  - "36:11"
+  - "39:18"
+  - "39:23"
+  - "49:6"
+  - "50:33"
+  - "50:45"
+  - "51:55"
+topics:
+  - "submission"
+  - "remembrance"
+  - "privacy"
+  - "humanity"
+  - "ethics"
 ---
 
 # [35:18] Uyarılara Kulak Veren Yegane İnsanlar Kimler? Derin Saygı, Namaz ve Sorumluluk

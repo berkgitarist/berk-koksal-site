@@ -26,6 +26,22 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "a-thousand-artificial-witnesses-same-lie"
+primaryVerses:
+  - "6:116"
+relatedVerses:
+  - "2:32"
+  - "4:135"
+  - "24:15"
+  - "24:16"
+  - "27:27"
+  - "49:6"
+topics:
+  - "technology"
+  - "knowledge"
+  - "truthfulness"
+  - "justice"
+  - "ethics"
 ---
 
 # If a Thousand Artificial Witnesses Tell the Same Lie, Does Truth Change?

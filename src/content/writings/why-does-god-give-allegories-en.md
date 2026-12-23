@@ -21,6 +21,41 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanri-neden-alegori-veriyor"
+primaryVerses:
+  - "2:26"
+relatedVerses:
+  - "2:17"
+  - "2:19"
+  - "2:20"
+  - "2:25"
+  - "2:27"
+  - "2:32"
+  - "2:265"
+  - "3:7"
+  - "3:18"
+  - "5:8"
+  - "7:58"
+  - "9:31"
+  - "13:17"
+  - "14:24"
+  - "14:25"
+  - "14:26"
+  - "18:45"
+  - "22:73"
+  - "24:35"
+  - "24:39"
+  - "24:40"
+  - "29:41"
+  - "29:43"
+  - "47:15"
+  - "57:20"
+  - "74:31"
+topics:
+  - "guidance"
+  - "knowledge"
+  - "monotheism"
+  - "truthfulness"
 ---
 # [2:26] What Did GOD Mean by Such an Allegory? Why Does GOD Give Allegories?
 

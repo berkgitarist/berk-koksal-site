@@ -24,6 +24,37 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "bize-guvenme-bizzat-teyit-et-17-36"
+primaryVerses:
+  - "17:36"
+relatedVerses:
+  - "2:32"
+  - "2:170"
+  - "3:18"
+  - "4:135"
+  - "5:8"
+  - "5:100"
+  - "6:114"
+  - "6:115"
+  - "6:116"
+  - "9:31"
+  - "10:36"
+  - "16:125"
+  - "17:35"
+  - "17:37"
+  - "17:53"
+  - "24:15"
+  - "24:16"
+  - "33:70"
+  - "39:18"
+  - "42:38"
+  - "49:6"
+topics:
+  - "knowledge"
+  - "truthfulness"
+  - "justice"
+  - "ethics"
+  - "submission"
 ---
 
 # [17:36] Bize Güvenme, Bizzat Teyit Et: Bilgi, Şahitlik ve Teslimiyet Üzerine 19 Tefekkür

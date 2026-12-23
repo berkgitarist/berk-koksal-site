@@ -32,6 +32,44 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "5-54-amansiz-olmak-ne-demek"
+primaryVerses:
+  - "5:54"
+relatedVerses:
+  - "2:32"
+  - "2:190"
+  - "2:193"
+  - "2:256"
+  - "3:18"
+  - "3:159"
+  - "4:135"
+  - "5:8"
+  - "6:108"
+  - "8:61"
+  - "9:4"
+  - "9:6"
+  - "9:31"
+  - "9:73"
+  - "9:123"
+  - "16:125"
+  - "16:126"
+  - "17:36"
+  - "41:34"
+  - "42:40"
+  - "48:29"
+  - "49:11"
+  - "60:8"
+  - "60:9"
+  - "66:6"
+  - "66:7"
+  - "66:8"
+  - "66:9"
+topics:
+  - "mercy"
+  - "justice"
+  - "ethics"
+  - "monotheism"
+  - "submission"
 ---
 
 # [5:54] Amansız Olmak Ne Demek? Sertlik, Merhamet ve Adaletin Sınırı

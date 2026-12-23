@@ -29,6 +29,44 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "quran-time-one-day-a-thousand-years"
+primaryVerses:
+  - "22:47"
+relatedVerses:
+  - "2:32"
+  - "2:259"
+  - "10:5"
+  - "17:12"
+  - "17:36"
+  - "18:19"
+  - "18:25"
+  - "18:26"
+  - "22:48"
+  - "23:112"
+  - "23:113"
+  - "23:114"
+  - "30:55"
+  - "30:56"
+  - "32:4"
+  - "32:5"
+  - "32:6"
+  - "53:39"
+  - "70:1"
+  - "70:2"
+  - "70:3"
+  - "70:4"
+  - "70:5"
+  - "70:6"
+  - "70:7"
+  - "97:3"
+  - "103:1"
+  - "103:2"
+  - "103:3"
+topics:
+  - "knowledge"
+  - "creation"
+  - "hereafter"
+  - "humanity"
 ---
 
 

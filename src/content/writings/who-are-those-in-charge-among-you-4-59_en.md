@@ -21,6 +21,40 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "4-59-aramizdaki-sorumlular-kim"
+primaryVerses:
+  - "4:59"
+relatedVerses:
+  - "2:32"
+  - "3:18"
+  - "3:64"
+  - "4:58"
+  - "4:60"
+  - "4:61"
+  - "4:64"
+  - "4:65"
+  - "4:80"
+  - "4:83"
+  - "4:135"
+  - "5:8"
+  - "9:31"
+  - "24:51"
+  - "24:54"
+  - "33:66"
+  - "33:67"
+  - "33:68"
+  - "34:31"
+  - "34:32"
+  - "34:33"
+  - "42:21"
+  - "49:1"
+topics:
+  - "guidance"
+  - "justice"
+  - "ethics"
+  - "knowledge"
+  - "monotheism"
+  - "submission"
 ---
 
 # Who Are “Those in Charge Among You” in 4:59?

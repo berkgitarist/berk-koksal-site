@@ -21,6 +21,43 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "mantiginizdaki-sorun-nedir"
+primaryVerses:
+  - "68:36"
+relatedVerses:
+  - "2:32"
+  - "2:170"
+  - "3:18"
+  - "4:135"
+  - "5:8"
+  - "6:114"
+  - "6:116"
+  - "7:3"
+  - "9:31"
+  - "16:125"
+  - "17:36"
+  - "39:18"
+  - "49:6"
+  - "53:28"
+  - "68:18"
+  - "68:25"
+  - "68:26"
+  - "68:27"
+  - "68:28"
+  - "68:29"
+  - "68:34"
+  - "68:35"
+  - "68:37"
+  - "68:38"
+  - "68:39"
+  - "68:40"
+  - "68:41"
+topics:
+  - "knowledge"
+  - "justice"
+  - "guidance"
+  - "truthfulness"
+  - "humanity"
 ---
 # [68:36] Mantığınızdaki Sorun Nedir? Haklı Çıkmak ile Doğru Hüküm Vermek Arasındaki Uçurum
 

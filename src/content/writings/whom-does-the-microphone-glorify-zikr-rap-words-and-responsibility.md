@@ -30,6 +30,38 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "mikrofon-kimi-yuceltiyor"
+primaryVerses:
+  - "17:53"
+  - "26:224"
+  - "26:225"
+  - "26:226"
+  - "26:227"
+  - "33:70"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:152"
+  - "2:204"
+  - "5:105"
+  - "7:205"
+  - "8:21"
+  - "16:125"
+  - "17:54"
+  - "25:63"
+  - "36:69"
+  - "42:39"
+  - "42:40"
+  - "42:41"
+  - "61:2"
+  - "61:3"
+  - "69:41"
+topics:
+  - "music"
+  - "remembrance"
+  - "truthfulness"
+  - "ethics"
+  - "monotheism"
 ---
 
 # Whom Does the Microphone Glorify? ZIKR RAP, Words and Responsibility

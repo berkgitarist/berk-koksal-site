@@ -22,6 +22,41 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "samiriyeli-miyiz"
+primaryVerses:
+  - "20:85"
+  - "20:96"
+relatedVerses:
+  - "2:32"
+  - "2:51"
+  - "2:54"
+  - "4:135"
+  - "5:104"
+  - "7:148"
+  - "7:149"
+  - "9:31"
+  - "16:125"
+  - "17:36"
+  - "20:87"
+  - "20:88"
+  - "20:89"
+  - "20:90"
+  - "20:91"
+  - "28:50"
+  - "28:56"
+  - "31:20"
+  - "33:67"
+  - "33:68"
+  - "39:18"
+  - "42:21"
+  - "45:23"
+  - "49:6"
+topics:
+  - "guidance"
+  - "monotheism"
+  - "humanity"
+  - "knowledge"
+  - "ethics"
 ---
 
 # Are We Samarians? Are We Guiding Those Around Us According to Our Own Views?

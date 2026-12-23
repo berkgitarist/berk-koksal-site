@@ -1,0 +1,20 @@
+Berk Koksal - experimental Turkish synthetic voices
+
+Antalia: model by ozgurguler, CC BY 4.0.
+https://huggingface.co/ozgurguler/piper-tr-antalia-medium
+Training corpus: Antalia (Patientdesk.ai), CC BY 4.0; consented recordings of a professional female voice actor.
+https://huggingface.co/datasets/cloud0day3/antalia-voice-corpus
+Base: lj-med_1000 by Bryce Beattie, trained on LJ Speech (Keith Ito & Linda Johnson; public domain).
+https://huggingface.co/rhasspy/piper-checkpoints
+https://creativecommons.org/licenses/by/4.0/
+The website synthesizes article text locally; it does not modify the model weights. No impersonation. Basic verse-reference normalization is applied to the spoken text, not to the original article. The full trnorm Python frontend is not included; pronunciation can differ from the reference implementation.
+
+Ilkiz: ilkeraktuna; model card declares MIT; training corpus is not specified in the card.
+https://huggingface.co/ilkeraktuna/piper-tts-tr-ilkiz-medium
+
+Runtime: Microsoft ONNX Runtime Web 1.22.0 (MIT), diffusionstudio piper-wasm 1.0.0 (package declares MIT; includes eSpeak NG and Piper phonemizer). Runtime package notices are copied where present. Upstream source and build instructions:
+https://github.com/microsoft/onnxruntime/tree/v1.22.0
+https://github.com/diffusionstudio/piper-wasm
+https://github.com/rhasspy/espeak-ng
+https://github.com/wide-video/piper-phonemize
+Review upstream third-party license / source distribution requirements before public deployment.

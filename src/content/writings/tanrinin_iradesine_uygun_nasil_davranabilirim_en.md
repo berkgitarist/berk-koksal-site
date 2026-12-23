@@ -20,6 +20,45 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanrinin-iradesine-uygun-nasil-davranabilirim"
+primaryVerses:
+  - "1:1"
+relatedVerses:
+  - "1:5"
+  - "1:6"
+  - "2:32"
+  - "2:42"
+  - "2:44"
+  - "2:256"
+  - "3:18"
+  - "3:19"
+  - "3:159"
+  - "4:58"
+  - "4:135"
+  - "5:8"
+  - "6:162"
+  - "9:31"
+  - "10:99"
+  - "13:11"
+  - "14:1"
+  - "16:90"
+  - "17:36"
+  - "29:69"
+  - "33:70"
+  - "39:11"
+  - "39:18"
+  - "39:53"
+  - "42:21"
+  - "49:6"
+  - "59:18"
+  - "99:7"
+  - "99:8"
+topics:
+  - "submission"
+  - "monotheism"
+  - "ethics"
+  - "truthfulness"
+  - "justice"
 ---
 
 # [1:1] How Can I Act According to GOD’s Will? Nineteen Reflections on Witnessing and Daily Life

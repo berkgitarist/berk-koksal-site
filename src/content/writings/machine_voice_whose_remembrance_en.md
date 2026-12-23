@@ -28,6 +28,24 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "machine-voice-whose-remembrance"
+primaryVerses:
+  - "17:44"
+relatedVerses:
+  - "2:32"
+  - "21:79"
+  - "24:41"
+  - "26:224"
+  - "26:225"
+  - "26:226"
+  - "26:227"
+  - "53:39"
+topics:
+  - "music"
+  - "remembrance"
+  - "technology"
+  - "ethics"
+  - "monotheism"
 ---
 
 

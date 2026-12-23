@@ -27,6 +27,22 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "digital-immortality"
+primaryVerses:
+  - "21:34"
+  - "36:12"
+relatedVerses:
+  - "2:32"
+  - "17:13"
+  - "17:14"
+  - "21:35"
+  - "23:99"
+  - "23:100"
+topics:
+  - "technology"
+  - "ethics"
+  - "truthfulness"
+  - "hereafter"
 ---
 
 

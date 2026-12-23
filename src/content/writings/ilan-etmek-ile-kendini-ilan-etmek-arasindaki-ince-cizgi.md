@@ -26,6 +26,45 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "ilan-etmek-ile-kendini-ilan-etmek-arasindaki-ince-cizgi"
+primaryVerses:
+  - "3:187"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:44"
+  - "2:159"
+  - "2:160"
+  - "2:224"
+  - "2:225"
+  - "2:264"
+  - "3:18"
+  - "3:64"
+  - "3:79"
+  - "3:80"
+  - "3:95"
+  - "3:188"
+  - "3:189"
+  - "5:8"
+  - "6:91"
+  - "6:116"
+  - "9:31"
+  - "16:51"
+  - "16:53"
+  - "17:36"
+  - "17:111"
+  - "39:18"
+  - "53:32"
+  - "61:2"
+  - "61:3"
+  - "93:11"
+  - "112:1"
+topics:
+  - "truthfulness"
+  - "guidance"
+  - "humanity"
+  - "ethics"
+  - "monotheism"
 ---
 
 # İlan Etmek ile Kendini İlan Etmek Arasındaki İnce Çizgi

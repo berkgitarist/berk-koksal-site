@@ -25,6 +25,37 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "bir-kuran-uygulamasi-hukum-vermeli-mi"
+primaryVerses:
+  - "7:33"
+  - "16:116"
+  - "17:36"
+  - "49:6"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:139"
+  - "3:78"
+  - "4:85"
+  - "5:101"
+  - "6:69"
+  - "6:114"
+  - "6:119"
+  - "6:144"
+  - "6:150"
+  - "6:152"
+  - "7:28"
+  - "7:32"
+  - "10:15"
+  - "10:59"
+  - "16:115"
+  - "17:35"
+topics:
+  - "technology"
+  - "knowledge"
+  - "guidance"
+  - "ethics"
+  - "monotheism"
 ---
 
 # Should a Quran App Issue Rulings? The Boundary Between Tool and Authority

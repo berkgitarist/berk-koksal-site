@@ -27,6 +27,37 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "yalniz-tanriyi-sevmek"
+primaryVerses:
+  - "2:165"
+relatedVerses:
+  - "2:32"
+  - "2:166"
+  - "2:167"
+  - "3:14"
+  - "3:15"
+  - "3:31"
+  - "3:32"
+  - "3:92"
+  - "5:54"
+  - "6:162"
+  - "6:163"
+  - "6:164"
+  - "9:24"
+  - "13:28"
+  - "19:96"
+  - "20:39"
+  - "28:56"
+  - "30:21"
+  - "39:45"
+  - "59:9"
+  - "60:1"
+  - "60:7"
+topics:
+  - "monotheism"
+  - "submission"
+  - "humanity"
+  - "ethics"
 ---
 
 

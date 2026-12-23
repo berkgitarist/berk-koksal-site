@@ -35,6 +35,41 @@ featured: true
 draft: false
 
 author: "Berk KÖKSAL"
+reflectionId: "sukur-gercekten-sukrediyor-muyuz-kendimizi-mi-kandiriyoruz"
+primaryVerses:
+  - "2:152"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "3:18"
+  - "9:31"
+  - "14:7"
+  - "14:34"
+  - "16:18"
+  - "16:53"
+  - "16:54"
+  - "16:78"
+  - "17:36"
+  - "22:36"
+  - "22:37"
+  - "27:19"
+  - "27:40"
+  - "31:12"
+  - "31:20"
+  - "33:70"
+  - "34:13"
+  - "35:3"
+  - "36:35"
+  - "39:66"
+  - "76:3"
+  - "93:11"
+  - "102:8"
+topics:
+  - "gratitude"
+  - "remembrance"
+  - "humanity"
+  - "ethics"
+  - "submission"
 ---
 
 # Gratitude: Are We Truly Grateful, or Are We Deceiving Ourselves?

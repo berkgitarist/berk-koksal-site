@@ -22,6 +22,32 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanri-ne-kadar-yakin"
+primaryVerses:
+  - "2:186"
+relatedVerses:
+  - "1:5"
+  - "2:32"
+  - "2:255"
+  - "7:55"
+  - "7:56"
+  - "9:99"
+  - "11:61"
+  - "18:110"
+  - "34:50"
+  - "39:3"
+  - "39:44"
+  - "40:60"
+  - "50:16"
+  - "56:85"
+  - "57:4"
+  - "58:7"
+  - "72:18"
+topics:
+  - "monotheism"
+  - "submission"
+  - "remembrance"
+  - "guidance"
 ---
 
 # TANRI Ne Kadar Yakın? Aracı Arayan İnsan ile Yakın Olan Rab Arasında

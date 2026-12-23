@@ -32,6 +32,28 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tevhidi-cagin-diliyle-soylemek-mesaj-degismeden-bicim-degisebilir-mi"
+primaryVerses:
+  - "14:4"
+  - "30:22"
+  - "41:44"
+relatedVerses:
+  - "1:1"
+  - "2:42"
+  - "5:99"
+  - "13:37"
+  - "14:3"
+  - "16:125"
+  - "17:36"
+  - "21:25"
+  - "39:18"
+  - "44:58"
+topics:
+  - "monotheism"
+  - "music"
+  - "guidance"
+  - "technology"
+  - "ethics"
 ---
 
 *A Reflection on Verses 14:4, 30:22, and 41:44*

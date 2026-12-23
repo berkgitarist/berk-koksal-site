@@ -23,6 +23,48 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "nereye-gidiyorsunuz-81-26"
+primaryVerses:
+  - "81:26"
+relatedVerses:
+  - "1:6"
+  - "2:32"
+  - "4:135"
+  - "6:153"
+  - "6:162"
+  - "6:163"
+  - "9:31"
+  - "12:108"
+  - "17:36"
+  - "36:60"
+  - "36:61"
+  - "39:18"
+  - "59:18"
+  - "67:2"
+  - "81:1"
+  - "81:2"
+  - "81:3"
+  - "81:4"
+  - "81:5"
+  - "81:6"
+  - "81:7"
+  - "81:8"
+  - "81:9"
+  - "81:10"
+  - "81:11"
+  - "81:12"
+  - "81:13"
+  - "81:14"
+  - "81:25"
+  - "81:27"
+  - "81:28"
+  - "81:29"
+topics:
+  - "guidance"
+  - "submission"
+  - "humanity"
+  - "hereafter"
+  - "monotheism"
 ---
 
 # [81:26] Nereye Gidiyorsunuz? Yön, İrade, Hesap ve TANRI'ya Teslimiyet Üzerine 19 Tefekkür

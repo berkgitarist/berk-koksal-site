@@ -22,6 +22,38 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "olu-topragin-dirilisi"
+primaryVerses:
+  - "30:50"
+relatedVerses:
+  - "2:32"
+  - "2:164"
+  - "7:57"
+  - "16:65"
+  - "22:5"
+  - "25:48"
+  - "25:49"
+  - "29:63"
+  - "30:19"
+  - "30:24"
+  - "30:25"
+  - "30:27"
+  - "35:9"
+  - "36:33"
+  - "39:21"
+  - "41:39"
+  - "50:6"
+  - "50:7"
+  - "50:8"
+  - "50:9"
+  - "50:10"
+  - "50:11"
+  - "57:17"
+topics:
+  - "creation"
+  - "hereafter"
+  - "mercy"
+  - "gratitude"
 ---
 
 # The Resurrection of Dead Land: Is Every Rain a Sign of the Hereafter?

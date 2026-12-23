@@ -25,6 +25,47 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "ilan-et-tefekkur-makalesi"
+primaryVerses:
+  - "2:159"
+  - "2:160"
+relatedVerses:
+  - "2:32"
+  - "3:31"
+  - "3:32"
+  - "3:95"
+  - "3:187"
+  - "5:15"
+  - "5:100"
+  - "5:119"
+  - "6:91"
+  - "11:2"
+  - "11:44"
+  - "11:48"
+  - "15:89"
+  - "16:51"
+  - "17:100"
+  - "17:107"
+  - "17:111"
+  - "18:29"
+  - "21:108"
+  - "22:27"
+  - "27:31"
+  - "42:45"
+  - "43:81"
+  - "43:88"
+  - "44:18"
+  - "45:32"
+  - "45:34"
+  - "71:9"
+  - "79:23"
+  - "93:11"
+  - "112:1"
+topics:
+  - "truthfulness"
+  - "guidance"
+  - "ethics"
+  - "monotheism"
 ---
 
 # Proclaim: Do Not Conceal the Truth, Tie the Word to GOD

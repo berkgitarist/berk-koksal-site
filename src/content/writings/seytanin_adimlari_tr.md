@@ -22,6 +22,36 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "seytanin-adimlari"
+primaryVerses:
+  - "2:168"
+relatedVerses:
+  - "2:32"
+  - "2:169"
+  - "2:170"
+  - "2:171"
+  - "2:208"
+  - "5:90"
+  - "5:91"
+  - "6:142"
+  - "7:28"
+  - "7:200"
+  - "7:201"
+  - "14:22"
+  - "16:116"
+  - "17:36"
+  - "17:53"
+  - "24:21"
+  - "35:6"
+  - "36:60"
+  - "36:61"
+  - "36:62"
+  - "41:36"
+topics:
+  - "humanity"
+  - "guidance"
+  - "knowledge"
+  - "ethics"
 ---
 
 # Şeytanın Adımları: İnsan Büyük Sapmalara Bir Anda mı Düşer?

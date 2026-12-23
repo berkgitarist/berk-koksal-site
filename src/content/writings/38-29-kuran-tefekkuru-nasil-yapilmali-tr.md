@@ -34,6 +34,35 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "38-29-kuran-tefekkuru-nasil-yapilmali"
+primaryVerses:
+  - "38:29"
+relatedVerses:
+  - "2:32"
+  - "2:44"
+  - "3:7"
+  - "3:18"
+  - "3:159"
+  - "4:82"
+  - "4:135"
+  - "9:31"
+  - "16:125"
+  - "17:36"
+  - "18:54"
+  - "25:43"
+  - "39:18"
+  - "47:24"
+  - "49:6"
+  - "49:11"
+  - "49:12"
+  - "59:18"
+  - "61:2"
+  - "61:3"
+topics:
+  - "knowledge"
+  - "guidance"
+  - "ethics"
+  - "justice"
 ---
 
 # [38:29] KURAN Tefekkürü Nasıl Yapılmalı? Zihin, Vicdan, Toplum ve Eylem

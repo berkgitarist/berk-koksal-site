@@ -30,6 +30,21 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis"
+primaryVerses:
+  - "17:36"
+  - "38:29"
+  - "39:18"
+  - "47:24"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "20:114"
+topics:
+  - "technology"
+  - "knowledge"
+  - "guidance"
+  - "ethics"
 ---
 
 # Finding Is One Thing, Understanding Is Another: The Verse in the Age of Search Engines

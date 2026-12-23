@@ -22,6 +22,37 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "kendini-temize-cikarmak"
+primaryVerses:
+  - "53:32"
+relatedVerses:
+  - "2:32"
+  - "2:44"
+  - "3:135"
+  - "4:49"
+  - "4:79"
+  - "4:135"
+  - "12:53"
+  - "24:21"
+  - "33:70"
+  - "33:71"
+  - "39:53"
+  - "49:11"
+  - "49:12"
+  - "59:18"
+  - "61:2"
+  - "61:3"
+  - "75:14"
+  - "75:15"
+  - "91:7"
+  - "91:8"
+  - "91:9"
+  - "91:10"
+topics:
+  - "humanity"
+  - "repentance"
+  - "ethics"
+  - "justice"
 ---
 
 # Exalting Ourselves: Can a Human Being Be the Judge of His Own Righteousness?

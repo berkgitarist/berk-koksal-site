@@ -26,5 +26,10 @@
   },
   "allowScripts": {
     "esbuild@0.28.2": true
+  },
+  "devDependencies": {
+    "@diffusionstudio/piper-wasm": "1.0.0",
+    "onnxruntime-web": "1.22.0",
+    "pagefind": "1.6.0"
   }
 }

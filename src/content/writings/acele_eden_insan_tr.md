@@ -22,6 +22,39 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "acele-eden-insan"
+primaryVerses:
+  - "17:11"
+relatedVerses:
+  - "2:32"
+  - "2:153"
+  - "2:216"
+  - "3:200"
+  - "10:11"
+  - "10:50"
+  - "16:127"
+  - "20:114"
+  - "21:37"
+  - "29:53"
+  - "31:34"
+  - "39:10"
+  - "42:18"
+  - "46:35"
+  - "70:19"
+  - "70:20"
+  - "70:21"
+  - "75:16"
+  - "75:17"
+  - "75:18"
+  - "75:19"
+  - "103:1"
+  - "103:2"
+  - "103:3"
+topics:
+  - "humanity"
+  - "trials"
+  - "submission"
+  - "knowledge"
 ---
 
 # Acele Eden İnsan: İstediğimiz Şey Gerçekten Bizim İçin İyi mi?

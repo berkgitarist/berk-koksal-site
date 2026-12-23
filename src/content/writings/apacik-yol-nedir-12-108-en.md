@@ -22,6 +22,48 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "apacik-yol-nedir-12-108"
+primaryVerses:
+  - "12:108"
+relatedVerses:
+  - "2:32"
+  - "2:256"
+  - "3:18"
+  - "4:82"
+  - "4:135"
+  - "5:8"
+  - "6:114"
+  - "6:115"
+  - "6:125"
+  - "6:126"
+  - "6:153"
+  - "6:161"
+  - "6:162"
+  - "6:163"
+  - "7:30"
+  - "9:31"
+  - "10:35"
+  - "10:36"
+  - "12:105"
+  - "12:106"
+  - "16:125"
+  - "17:9"
+  - "17:36"
+  - "33:70"
+  - "36:60"
+  - "36:61"
+  - "39:18"
+  - "42:52"
+  - "42:53"
+  - "61:2"
+  - "61:3"
+topics:
+  - "guidance"
+  - "knowledge"
+  - "monotheism"
+  - "justice"
+  - "truthfulness"
+  - "submission"
 ---
 
 # [12:108] What Is the Clear Path? Nineteen Reflections on Evidence, Invitation, Oneness, Justice, and Submission

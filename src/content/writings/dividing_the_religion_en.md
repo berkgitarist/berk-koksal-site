@@ -22,6 +22,34 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "dini-parcalara-bolmek"
+primaryVerses:
+  - "6:159"
+relatedVerses:
+  - "2:32"
+  - "2:213"
+  - "3:103"
+  - "3:105"
+  - "4:59"
+  - "5:48"
+  - "10:19"
+  - "16:125"
+  - "21:92"
+  - "21:93"
+  - "23:52"
+  - "23:53"
+  - "30:31"
+  - "30:32"
+  - "39:18"
+  - "42:13"
+  - "42:14"
+  - "49:10"
+topics:
+  - "guidance"
+  - "monotheism"
+  - "submission"
+  - "ethics"
+  - "justice"
 ---
 
 # Dividing the Religion: How Does One Community Turn Into Sects?

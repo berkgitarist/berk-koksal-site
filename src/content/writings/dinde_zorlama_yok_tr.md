@@ -22,6 +22,37 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "dinde-zorlama-yok"
+primaryVerses:
+  - "2:256"
+relatedVerses:
+  - "2:32"
+  - "2:257"
+  - "5:48"
+  - "6:104"
+  - "10:99"
+  - "16:125"
+  - "17:15"
+  - "18:29"
+  - "39:18"
+  - "39:41"
+  - "42:48"
+  - "50:45"
+  - "76:3"
+  - "88:21"
+  - "88:22"
+  - "109:1"
+  - "109:2"
+  - "109:3"
+  - "109:4"
+  - "109:5"
+  - "109:6"
+topics:
+  - "guidance"
+  - "submission"
+  - "ethics"
+  - "justice"
+  - "monotheism"
 ---
 
 # Dinde Zorlama Yok: İman Zorla Üretilebilir mi?

@@ -24,6 +24,47 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "egonu-oldur-ego-nasil-oldurulur"
+primaryVerses:
+  - "2:54"
+relatedVerses:
+  - "2:32"
+  - "3:92"
+  - "3:134"
+  - "3:135"
+  - "4:29"
+  - "4:135"
+  - "12:53"
+  - "16:120"
+  - "16:121"
+  - "25:43"
+  - "25:63"
+  - "25:64"
+  - "39:49"
+  - "39:50"
+  - "39:51"
+  - "39:52"
+  - "39:53"
+  - "39:54"
+  - "39:55"
+  - "42:40"
+  - "45:23"
+  - "53:32"
+  - "59:18"
+  - "59:19"
+  - "61:2"
+  - "61:3"
+  - "79:40"
+  - "79:41"
+  - "91:7"
+  - "91:8"
+  - "91:9"
+  - "91:10"
+topics:
+  - "humanity"
+  - "repentance"
+  - "submission"
+  - "ethics"
 ---
 
 # Egonu Öldür: Ego Nasıl Öldürülür ve Nasıl Bir Kul Olmak Gerekir?

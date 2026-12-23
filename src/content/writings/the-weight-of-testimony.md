@@ -18,6 +18,38 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "sahitligin-agirligi"
+primaryVerses:
+  - "3:18"
+relatedVerses:
+  - "1:1"
+  - "2:32"
+  - "2:107"
+  - "3:2"
+  - "3:6"
+  - "3:7"
+  - "3:17"
+  - "3:19"
+  - "3:62"
+  - "3:126"
+  - "3:150"
+  - "4:45"
+  - "4:166"
+  - "5:119"
+  - "6:19"
+  - "6:152"
+  - "9:31"
+  - "9:119"
+  - "16:49"
+  - "16:50"
+  - "22:54"
+  - "29:49"
+topics:
+  - "truthfulness"
+  - "monotheism"
+  - "knowledge"
+  - "justice"
+  - "submission"
 ---
 
 **A Reflection on Verse 3:18**

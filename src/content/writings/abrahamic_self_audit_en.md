@@ -29,6 +29,26 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "abrahamic-self-audit"
+primaryVerses:
+  - "6:76"
+  - "6:77"
+  - "6:78"
+  - "6:79"
+relatedVerses:
+  - "2:32"
+  - "4:135"
+  - "9:24"
+  - "9:31"
+  - "17:36"
+  - "25:43"
+  - "39:45"
+topics:
+  - "monotheism"
+  - "humanity"
+  - "knowledge"
+  - "submission"
+  - "ethics"
 ---
 
 

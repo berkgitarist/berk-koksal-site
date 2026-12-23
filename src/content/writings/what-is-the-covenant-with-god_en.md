@@ -21,6 +21,48 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "tanriyla-yapilan-antlasma-nedir"
+primaryVerses:
+  - "7:172"
+  - "36:60"
+  - "36:61"
+relatedVerses:
+  - "2:27"
+  - "2:32"
+  - "2:40"
+  - "2:63"
+  - "2:83"
+  - "2:84"
+  - "2:93"
+  - "3:77"
+  - "3:81"
+  - "5:7"
+  - "5:12"
+  - "5:13"
+  - "6:151"
+  - "6:152"
+  - "6:153"
+  - "7:169"
+  - "7:170"
+  - "7:171"
+  - "7:173"
+  - "13:20"
+  - "13:21"
+  - "13:22"
+  - "13:23"
+  - "13:24"
+  - "13:25"
+  - "16:91"
+  - "17:34"
+  - "33:7"
+  - "33:8"
+  - "57:8"
+topics:
+  - "monotheism"
+  - "truthfulness"
+  - "submission"
+  - "ethics"
+  - "knowledge"
 ---
 
 # What Is the Covenant Made with GOD? What Was the Covenant, and When Was It Made?

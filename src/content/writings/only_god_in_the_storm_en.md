@@ -22,6 +22,40 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "firtinada-yalniz-tanri"
+primaryVerses:
+  - "31:32"
+relatedVerses:
+  - "2:32"
+  - "6:60"
+  - "6:63"
+  - "6:64"
+  - "10:12"
+  - "16:53"
+  - "16:54"
+  - "17:67"
+  - "29:57"
+  - "29:58"
+  - "29:59"
+  - "29:60"
+  - "29:65"
+  - "29:66"
+  - "30:33"
+  - "30:34"
+  - "30:40"
+  - "31:31"
+  - "31:33"
+  - "31:34"
+  - "39:8"
+  - "39:38"
+  - "41:51"
+  - "67:2"
+topics:
+  - "monotheism"
+  - "submission"
+  - "gratitude"
+  - "remembrance"
+  - "trials"
 ---
 
 # Only GOD in the Storm, the Old Life on Shore: Why Do We Forget When the Crisis Passes?

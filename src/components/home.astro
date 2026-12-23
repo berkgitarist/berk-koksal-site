@@ -1,5 +1,6 @@
 ---
 import { Icon } from "astro-icon/components";
+import WritingsPreview from "./writings-preview.astro";
 
 import localDataEn from "../data/home.json";
 import localDataTr from "../data/home.tr.json";
@@ -243,6 +244,10 @@ const hourTarget = "2280-09-24T19:33:00Z";
           </a>
         ))
     }
+  </div>
+
+  <div class="w-full min-w-0 max-w-6xl text-left [&>section]:mt-6 md:[&>section]:mt-8">
+    <WritingsPreview lang={lang} />
   </div>
 
   <a

@@ -27,6 +27,46 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "azap-hemen-gelseydi"
+primaryVerses:
+  - "29:53"
+relatedVerses:
+  - "2:32"
+  - "3:18"
+  - "3:178"
+  - "4:40"
+  - "4:135"
+  - "4:147"
+  - "5:8"
+  - "6:12"
+  - "6:54"
+  - "6:57"
+  - "6:58"
+  - "9:31"
+  - "14:42"
+  - "15:49"
+  - "15:50"
+  - "17:36"
+  - "18:58"
+  - "21:47"
+  - "24:14"
+  - "24:15"
+  - "24:21"
+  - "24:22"
+  - "29:51"
+  - "29:52"
+  - "29:54"
+  - "35:45"
+  - "39:53"
+  - "39:54"
+  - "39:55"
+  - "42:41"
+  - "46:15"
+topics:
+  - "mercy"
+  - "repentance"
+  - "justice"
+  - "trials"
 ---
 
 # Had the Retribution Come Immediately: GOD's Mercy and the Time Granted to Us

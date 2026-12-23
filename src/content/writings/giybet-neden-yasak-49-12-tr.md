@@ -23,6 +23,39 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "giybet-neden-yasak-49-12"
+primaryVerses:
+  - "49:12"
+relatedVerses:
+  - "2:32"
+  - "4:135"
+  - "4:148"
+  - "5:8"
+  - "17:36"
+  - "17:53"
+  - "24:11"
+  - "24:12"
+  - "24:13"
+  - "24:14"
+  - "24:15"
+  - "24:16"
+  - "24:19"
+  - "24:22"
+  - "33:70"
+  - "41:34"
+  - "49:6"
+  - "49:10"
+  - "49:11"
+  - "49:13"
+  - "50:18"
+  - "68:11"
+  - "104:1"
+topics:
+  - "justice"
+  - "ethics"
+  - "privacy"
+  - "truthfulness"
+  - "knowledge"
 ---
 
 

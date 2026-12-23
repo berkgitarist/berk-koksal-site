@@ -22,6 +22,43 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "en-derin-niyet-nedir"
+primaryVerses: []
+relatedVerses:
+  - "2:32"
+  - "2:224"
+  - "2:225"
+  - "2:284"
+  - "3:29"
+  - "4:62"
+  - "4:63"
+  - "4:142"
+  - "5:41"
+  - "5:89"
+  - "6:162"
+  - "6:163"
+  - "6:164"
+  - "10:22"
+  - "10:23"
+  - "11:5"
+  - "30:38"
+  - "30:39"
+  - "33:51"
+  - "33:54"
+  - "39:11"
+  - "39:12"
+  - "39:13"
+  - "39:14"
+  - "64:4"
+  - "76:8"
+  - "76:9"
+  - "98:5"
+topics:
+  - "humanity"
+  - "ethics"
+  - "monotheism"
+  - "submission"
+  - "truthfulness"
 ---
 
 # What Is the Deepest Intention? What Are Our Deepest Intentions?

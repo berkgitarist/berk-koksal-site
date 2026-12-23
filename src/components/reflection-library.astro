@@ -1,0 +1,916 @@
+---
+import { getCollection } from "astro:content";
+import WritingCard from "./writing-card.astro";
+import ReflectionFulltext from "./reflection-fulltext.astro";
+import { formatWritingDate } from "../utils/writings";
+import { buildReflectionCatalog, getPublishedReflectionEntries } from "../utils/reflection-catalog";
+import { REFLECTION_TOPICS, REFLECTION_TOPIC_LABELS, type ReflectionLanguage } from "../utils/reflection-metadata";
+import { makeLibrarySearchItem, getReferenceCounts, getArchivePeriods } from "../utils/reflection-library";
+import { REFLECTION_SURAHS } from "../utils/reflection-surahs";
+
+interface Props { lang: ReflectionLanguage }
+const { lang } = Astro.props;
+const tr = lang === "tr";
+const entries = await getCollection("writings");
+const writingEntries = getPublishedReflectionEntries(entries, lang);
+const catalog = buildReflectionCatalog(entries).filter((item) => item.language === lang);
+const byId = new Map(catalog.map((item) => [item.id, item]));
+
+// Preserve every existing archive fragment identifier, including old bookmarks.
+function getArticleAnchor(id: string): string {
+  const normalizedId = id
+    .replace(/\.(md|mdx)$/i, "")
+    .replace(/\/index$/i, "")
+    .replace(/^\/+|\/+$/g, "")
+    .toLocaleLowerCase(tr ? "tr-TR" : "en-US")
+    .replaceAll("ç", "c")
+    .replaceAll("ğ", "g")
+    .replaceAll("ı", "i")
+    .replaceAll("ö", "o")
+    .replaceAll("ş", "s")
+    .replaceAll("ü", "u")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return tr ? `yazi-${normalizedId || "makale"}` : `article-${normalizedId || "writing"}`;
+}
+const articles = writingEntries.map((entry) => ({
+  entry,
+  anchorId: getArticleAnchor(entry.id),
+  title: entry.data.title,
+  date: formatWritingDate(entry.data.publishDate, lang),
+}));
+const searchItems = articles.map((article) => {
+  const item = byId.get(article.entry.id);
+  if (!item) throw new Error(`Missing reflection catalog entry: ${article.entry.id}`);
+  return makeLibrarySearchItem(item, article.anchorId);
+});
+// Escape '<' before embedding JSON so article metadata cannot close the script tag.
+const searchJson = JSON.stringify(searchItems).replace(/</g, "\\u003c");
+const topicCounts = REFLECTION_TOPICS.map((id) => ({
+  id,
+  label: REFLECTION_TOPIC_LABELS[id][lang],
+  count: catalog.filter((item) => item.topics.includes(id)).length,
+})).filter((topic) => topic.count > 0);
+const referenceCounts = getReferenceCounts(searchItems);
+const archivePeriods = getArchivePeriods(searchItems);
+const periodFormat = new Intl.DateTimeFormat(tr ? "tr-TR" : "en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+function periodLabel(period: string) {
+  return period.length === 4 ? period : periodFormat.format(new Date(`${period}-01T00:00:00Z`));
+}
+const pairedCount = catalog.filter((item) => item.translationHref !== null).length;
+const copy = tr ? {
+  badge: "Yazılar", heading: "KURAN Tefekkür Kütüphanesi",
+  intro: "KURAN, zikir, maneviyat, müzik ve çağdaş yaşam üzerine makaleler ve tefekkürler.",
+  languageNote: "Türkçe özgün metinler • İngilizce çeviriler de mevcut",
+  discover: "Kütüphaneyi keşfet", search: "Tefekkür ara", placeholder: "Başlık, konu, kelime veya ayet (49:12)",
+  searchHelp: "Başlık, açıklama, etiket, konu ve kayıtlı ayet referanslarında ara. Örnek: 49:12, 17:23-24 veya sure Hucurat.",
+  articles: "Tefekkür", topics: "Konu", bilingual: "İki dilde eser",
+  filterTitle: "Konulara göre keşfet", topicHint: "Birden fazla konu seçebilirsin; sonuçlar seçilen tüm konuları içerir. Sayılar tüm arşive aittir.",
+  allTopics: "Tüm konular", reset: "Filtreleri temizle", quick: "Hızlı erişim", all: "Tüm Makaleler",
+  menu: "Makale menüsü", menuToggle: "Makale menüsünü aç veya kapat", top: "Sayfanın başına dön",
+  archive: "Arşiv", latest: "Son Yazılar", results: "Arama Sonuçları", count: "yazı", singular: "yazı",
+  none: "Bu aramayla eşleşen tefekkür bulunamadı.", empty: "Yayımlanmış tefekkür yazısı bulunamadı.",
+  advanced: "Gelişmiş araştırma", surah: "Sure", verse: "Ayet", allSurahs: "Tüm sureler", allVerses: "Tüm ayetler",
+  chooseSurah: "Önce sure seç", scope: "Ayet kapsamı", allRefs: "Ana ve ilişkili ayetler", primary: "Yalnızca ana ayetler", related: "Yalnızca ilişkili ayetler",
+  scopeHint: "Kapsam seçimi ayet ve sure aramalarına uygulanır. Sayılar seçili kapsamdaki tüm dil arşivine aittir. Ayet aralığı içindeki en az bir eşleşme yeterlidir.",
+  period: "Yayın tarihi", allPeriods: "Tüm tarihler", sort: "Sıralama", newest: "En yeni önce", oldest: "En eski önce",
+  random: "Rastgele tefekkür oku", randomHint: "Mevcut filtre sonuçlarından bir yazı açar.",
+  matchedPrimary: "Eşleşen ana ayet", matchedRelated: "Eşleşen ilişkili ayet", invalid: "Ayet, sure adı veya aralığı geçersiz. Örnek: 49:12 ya da 17:23-24.",
+  noScript: "Arama ve filtreler için JavaScript gerekir. Tüm yazılar aşağıda erişilebilir.",
+} : {
+  badge: "Writings", heading: "Quran Reflections Library",
+  intro: "Articles and reflections on the Quran, remembrance, spirituality, music and contemporary life.",
+  languageNote: "Originally written in Turkish • Translated into English",
+  discover: "Explore the library", search: "Search reflections", placeholder: "Title, topic, keyword or verse (49:12)",
+  searchHelp: "Search titles, descriptions, tags, topics and indexed verse references. Examples: 49:12, 17:23-24 or surah Al-Hujurat.",
+  articles: "Reflections", topics: "Topics", bilingual: "Bilingual works",
+  filterTitle: "Explore by topic", topicHint: "Choose multiple topics to find reflections matching all selected topics. Counts refer to the full archive.",
+  allTopics: "All topics", reset: "Clear filters", quick: "Quick access", all: "All Articles",
+  menu: "Article menu", menuToggle: "Open or close article menu", top: "Back to top",
+  archive: "Archive", latest: "Latest Writings", results: "Search Results", count: "articles", singular: "article",
+  none: "No reflections match your search.", empty: "No published English writings found.",
+  advanced: "Advanced research", surah: "Surah", verse: "Verse", allSurahs: "All surahs", allVerses: "All verses",
+  chooseSurah: "Select a surah first", scope: "Reference scope", allRefs: "Primary and related verses", primary: "Primary verses only", related: "Related verses only",
+  scopeHint: "Scope applies to verse and surah searches. Counts refer to the full language archive in that scope. A verse range matches at least one verse in the range.",
+  period: "Publication date", allPeriods: "All dates", sort: "Sort by", newest: "Newest first", oldest: "Oldest first",
+  random: "Read a random reflection", randomHint: "Opens an article from the current results.",
+  matchedPrimary: "Matching primary verse", matchedRelated: "Matching related verse", invalid: "Invalid verse, surah name or range. Try 49:12 or 17:23-24.",
+  noScript: "Search and filters require JavaScript. All articles are still accessible below.",
+};
+---
+
+  <div data-reflection-library data-lang={lang} data-count-label={copy.count} data-count-singular={copy.singular} data-latest-label={copy.latest} data-results-label={copy.results} class="relative overflow-x-clip pb-20 md:pb-28">
+    <section
+      aria-labelledby="writings-title"
+      class="section-container relative mx-auto max-w-7xl pt-10 text-center md:pt-16"
+    >
+      <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <span class="absolute left-[22%] top-14 text-2xl text-[#D4AF37]/35">♭</span>
+        <span class="absolute right-[19%] top-24 text-xl text-[#D4AF37]/30">♪</span>
+      </div>
+
+      <div
+        class="mx-auto inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/25 bg-[#D4AF37]/10 px-5 py-2 text-[0.68rem] font-bold uppercase tracking-[0.32em] text-[#D4AF37]"
+      >
+        <span aria-hidden="true">♬</span>
+        <span>{copy.badge}</span>
+      </div>
+
+      <h1
+        id="writings-title"
+        class="pro-gradient-text mx-auto mt-5 max-w-5xl font-heading text-4xl font-bold leading-tight md:text-6xl lg:text-7xl"
+      >
+        {copy.heading}
+      </h1>
+
+      <p class="mx-auto mt-5 max-w-3xl text-base leading-8 text-subtext md:text-lg">
+        {copy.intro}
+      </p>
+
+      <p class="mt-2 text-sm font-medium text-accent">
+        {copy.languageNote}
+      </p>
+    </section>
+
+
+    <section aria-labelledby="library-discover-title" class="writings-content-section library-discover">
+      <div class="library-panel rounded-[1.75rem] border border-accent/20 bg-accent/5 p-5 md:p-8">
+        <div class="library-panel-header">
+          <div>
+            <p class="library-eyebrow">{copy.archive} / {lang.toUpperCase()}</p>
+            <h2 id="library-discover-title" class="mt-2 font-heading text-2xl font-bold text-maintext md:text-3xl">{copy.discover}</h2>
+          </div>
+          <dl class="library-stats">
+            <div><dt>{copy.articles}</dt><dd>{articles.length}</dd></div>
+            <div><dt>{copy.topics}</dt><dd>{topicCounts.length}</dd></div>
+            <div><dt>{copy.bilingual}</dt><dd>{pairedCount}</dd></div>
+          </dl>
+        </div>
+        <div data-library-controls hidden>
+          <form class="library-search-form" role="search" data-library-form>
+            <label for="reflection-search" class="library-label">{copy.search}</label>
+            <div class="library-search-row">
+              <div class="library-input-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+                <input id="reflection-search" data-library-search type="search" maxlength="240" autocomplete="off" placeholder={copy.placeholder} aria-describedby="library-search-help" />
+              </div>
+              <button type="button" data-library-reset class="library-reset">{copy.reset}</button>
+            </div>
+            <p id="library-search-help" class="library-help">{copy.searchHelp}</p>
+            <p data-library-query-error hidden class="library-query-error" role="status">{copy.invalid}</p>
+          </form>
+          <details class="library-topics" data-library-topics open>
+            <summary><span>{copy.filterTitle}</span><span class="library-selected-count" data-library-selected hidden></span></summary>
+            <p class="library-help mt-2">{copy.topicHint}</p>
+            <div class="library-chips" role="group" aria-label={copy.filterTitle}>
+              <button type="button" data-library-topic="" aria-pressed="true" class="library-chip">{copy.allTopics}</button>
+              {topicCounts.map((topic) => (
+                <button type="button" data-library-topic={topic.id} aria-pressed="false" class="library-chip">
+                  {topic.label}<span class="library-chip-count">{topic.count}</span>
+                </button>
+              ))}
+            </div>
+          </details>
+          <details class="library-topics library-research" data-library-research>
+            <summary><span>{copy.advanced}</span><span data-library-research-count class="library-selected-count" hidden></span></summary>
+            <p class="library-help mt-2">{copy.scopeHint}</p>
+            <div class="research-grid mt-4">
+              <label class="research-field">
+                <span class="library-label">{copy.scope}</span>
+                <select data-library-scope>
+                  <option value="all">{copy.allRefs}</option>
+                  <option value="primary">{copy.primary}</option>
+                  <option value="related">{copy.related}</option>
+                </select>
+              </label>
+              <label class="research-field">
+                <span class="library-label">{copy.surah}</span>
+                <select data-library-surah>
+                  <option value="">{copy.allSurahs}</option>
+                  {REFLECTION_SURAHS.map((surah) => (
+                    <option value={String(surah.number)} data-surah-label={`${surah.number}. ${surah[lang]}`}>
+                      {`${surah.number}. ${surah[lang]} (${referenceCounts.surahs.get(surah.number) ?? 0})`}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label class="research-field">
+                <span class="library-label">{copy.verse}</span>
+                <select data-library-verse data-all-label={copy.allVerses} data-disabled-label={copy.chooseSurah} disabled>
+                  <option value="">{copy.chooseSurah}</option>
+                </select>
+              </label>
+              <label class="research-field">
+                <span class="library-label">{copy.period}</span>
+                <select data-library-period>
+                  <option value="">{copy.allPeriods}</option>
+                  {archivePeriods.map(([period, count]) => <option value={period}>{periodLabel(period)} ({count})</option>)}
+                </select>
+              </label>
+              <label class="research-field">
+                <span class="library-label">{copy.sort}</span>
+                <select data-library-sort>
+                  <option value="newest">{copy.newest}</option>
+                  <option value="oldest">{copy.oldest}</option>
+                </select>
+              </label>
+            </div>
+          </details>
+          <div class="research-actions">
+            <button type="button" class="library-reset research-random" data-library-random aria-describedby="library-random-hint">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h2c5 0 9 14 14 14h2m-4-4 4 4-4 4M3 19h2c2 0 4-3 5-5m4-4c1-3 3-5 5-5h2m-4-4 4 4-4 4"/></svg>
+              {copy.random}
+            </button>
+            <p class="library-help" id="library-random-hint">{copy.randomHint}</p>
+          </div>
+          <ReflectionFulltext lang={lang} />
+        </div>
+        <noscript><p class="library-help mt-4">{copy.noScript}</p></noscript>
+      </div>
+      <script type="application/json" is:inline data-library-index set:html={searchJson}></script>
+    </section>
+
+    <section
+  aria-labelledby="latest-writings-title"
+  class="writings-content-section w-full max-w-none px-0 pt-5 md:mx-auto md:max-w-7xl md:px-0 md:pt-8"
+>
+      {
+        articles.length > 0 ? (
+          <>
+            <details class="article-menu-mobile mb-5 w-full rounded-none border-x-0 lg:hidden">
+              <summary>
+                <span class="min-w-0">
+                  <span class="block text-[0.66rem] font-bold uppercase tracking-[0.25em] text-accent">
+                    {copy.quick}
+                  </span>
+                  <span class="mt-1 block font-heading text-lg font-bold text-maintext">
+                    {copy.all}
+                  </span>
+                </span>
+
+                <span class="article-menu-count" data-library-count>
+                  {articles.length} {articles.length === 1 ? copy.singular : copy.count}
+                </span>
+              </summary>
+
+              <nav aria-label={copy.all} class="article-menu-mobile__content">
+                <ol class="space-y-0.5">
+                  {articles.map((article, index) => (
+                    <li data-library-nav={article.anchorId}>
+                      <a
+                        href={`#${article.anchorId}`}
+                        class="article-nav-link"
+                        data-writing-nav-link
+                        aria-current={index === 0 ? "true" : undefined}
+                      >
+                        <span class="article-nav-number">
+                          {String(index + 1).padStart(2, "0")}
+                        </span>
+                        <span class="min-w-0">
+                          <span class="article-nav-title">{article.title}</span>
+                          <span class="article-nav-date">{article.date}</span>
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            </details>
+
+            <div class="writings-layout is-menu-collapsed">
+              <aside class="article-menu-drawer hidden lg:block" aria-label={copy.menu}>
+                <details class="article-menu-panel article-menu-desktop">
+                  <summary class="article-menu-header">
+                    <span class="article-menu-toggle-copy min-w-0">
+                      <span class="block text-[0.62rem] font-bold uppercase tracking-[0.22em] text-accent">
+                        {copy.quick}
+                      </span>
+                      <span class="mt-0.5 block font-heading text-lg font-bold text-maintext">
+                        {copy.all}
+                      </span>
+                    </span>
+
+                    <span class="article-menu-toggle-actions">
+                      <span class="article-menu-count" data-library-count-number>
+                        {articles.length}
+                      </span>
+                      <span class="article-menu-toggle-icon" aria-hidden="true"></span>
+                    </span>
+
+                    <span class="sr-only">{copy.menuToggle}</span>
+                  </summary>
+
+                  <div class="article-menu-body">
+                    <nav aria-label={copy.all} class="article-menu-scroll">
+                      <ol class="space-y-0.5">
+                        {articles.map((article, index) => (
+                          <li data-library-nav={article.anchorId}>
+                            <a
+                              href={`#${article.anchorId}`}
+                              class="article-nav-link"
+                              data-writing-nav-link
+                              aria-current={index === 0 ? "true" : undefined}
+                            >
+                              <span class="article-nav-number">
+                                {String(index + 1).padStart(2, "0")}
+                              </span>
+                              <span class="min-w-0">
+                                <span class="article-nav-title">{article.title}</span>
+                                <span class="article-nav-date">{article.date}</span>
+                              </span>
+                            </a>
+                          </li>
+                        ))}
+                      </ol>
+                    </nav>
+
+                    <a href="#writings-title" class="article-menu-top-link">
+                      <span>{copy.top}</span>
+                      <span aria-hidden="true">↑</span>
+                    </a>
+                  </div>
+                </details>
+              </aside>
+
+              <div class="writing-feed min-w-0">
+                <div class="mb-5 flex items-end justify-between gap-4 border-b border-accent/15 pb-4 md:mb-6">
+                  <div>
+                    <p class="text-[0.68rem] font-bold uppercase tracking-[0.25em] text-accent">
+                      {copy.archive}
+                    </p>
+                    <h2
+                      id="latest-writings-title" data-library-heading
+                      class="mt-1 font-heading text-2xl font-bold text-maintext md:text-3xl"
+                    >
+                      {copy.latest}
+                    </h2>
+                  </div>
+
+                  <span data-library-count role="status" aria-live="polite" class="rounded-full border border-accent/15 bg-accent/5 px-4 py-2 text-xs font-medium text-subtext">
+                    {articles.length} {articles.length === 1 ? copy.singular : copy.count}
+                  </span>
+                </div>
+
+                <div data-library-empty hidden class="library-empty rounded-2xl border border-accent/20 bg-accent/5 p-8 text-center text-subtext">
+                  <p>{copy.none}</p>
+                  <button type="button" data-library-reset class="library-reset mt-4">{copy.reset}</button>
+                </div>
+                <div class="space-y-6 md:space-y-7" data-library-feed>
+                  {articles.map((article, index) => (
+                    <div data-library-card={article.anchorId}>
+                      <div class="research-match" data-library-match hidden>
+                        <span data-library-match-primary data-label={copy.matchedPrimary} hidden></span>
+                        <span data-library-match-related data-label={copy.matchedRelated} hidden></span>
+                      </div>
+                      <WritingCard
+                        entry={article.entry}
+                        priority={index === 0}
+                        anchorId={article.anchorId}
+                      />
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </>
+        ) : (
+          <div class="mx-auto max-w-3xl rounded-[1.75rem] border border-accent/15 bg-accent/5 p-10 text-center text-subtext">
+            {copy.empty}
+          </div>
+        )
+      }
+    </section>
+  </div>
+
+<script>
+  import { initReflectionLibrary } from "../utils/reflection-library-client";
+  document.querySelectorAll<HTMLElement>("[data-reflection-library]").forEach(initReflectionLibrary);
+
+  const navLinks = Array.from(
+    document.querySelectorAll<HTMLAnchorElement>("[data-writing-nav-link]"),
+  );
+  const cards = Array.from(
+    document.querySelectorAll<HTMLElement>("[data-writing-card]"),
+  );
+
+  const setActiveArticle = (id: string) => {
+    navLinks.forEach((link) => {
+      const isActive = link.hash === `#${id}`;
+
+      if (isActive) {
+        link.setAttribute("aria-current", "true");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  };
+
+  if ("IntersectionObserver" in window && cards.length > 0) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleEntry = entries
+          .filter((entry) => entry.isIntersecting && !entry.target.closest("[hidden]"))
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (visibleEntry?.target.id) {
+          setActiveArticle(visibleEntry.target.id);
+        }
+      },
+      {
+        rootMargin: "-22% 0px -62% 0px",
+        threshold: [0.05, 0.2, 0.45],
+      },
+    );
+
+    cards.forEach((card) => observer.observe(card));
+  }
+
+  const desktopMenu = document.querySelector<HTMLDetailsElement>(
+    ".article-menu-desktop",
+  );
+  const writingsLayout = desktopMenu?.closest<HTMLElement>(".writings-layout");
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+
+  const syncDesktopMenuState = () => {
+    writingsLayout?.classList.toggle(
+      "is-menu-collapsed",
+      desktopMenu ? !desktopMenu.open : false,
+    );
+  };
+
+  // Tarayıcı geri dönüşünde bile sayfa her zaman geniş ve menü kapalı başlasın.
+  if (desktopMenu) {
+    desktopMenu.open = false;
+  }
+  syncDesktopMenuState();
+  desktopMenu?.addEventListener("toggle", syncDesktopMenuState);
+
+  window.addEventListener("pageshow", () => {
+    if (desktopMenu) {
+      desktopMenu.open = false;
+    }
+    syncDesktopMenuState();
+  });
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const targetId = link.hash.slice(1);
+      const target = document.getElementById(targetId);
+
+      if (!target || target.closest("[hidden]")) return;
+
+      event.preventDefault();
+      setActiveArticle(targetId);
+
+      const mobileMenu = link.closest(".article-menu-mobile");
+      if (mobileMenu instanceof HTMLDetailsElement) {
+        mobileMenu.open = false;
+      }
+
+      // Menü artık içerik alanını daraltmayan bir katmandır. Önce kapatıp
+      // sonraki karede hedefe kaydırmak geçişteki sıçramayı engeller.
+      if (desktopMenu) {
+        desktopMenu.open = false;
+      }
+
+      const nextHash = `#${targetId}`;
+      if (window.location.hash === nextHash) {
+        history.replaceState(null, "", nextHash);
+      } else {
+        history.pushState(null, "", nextHash);
+      }
+
+      requestAnimationFrame(() => {
+        target.scrollIntoView({
+          behavior: prefersReducedMotion ? "auto" : "smooth",
+          block: "start",
+        });
+      });
+    });
+  });
+</script>
+
+
+<style>
+
+  .research-grid { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:.85rem; }
+  .research-field { display:flex; flex-direction:column; min-width:0; gap:.35rem; }
+  .research-field select { width:100%; min-width:0; min-height:2.75rem; padding:.62rem .7rem; border-radius:.75rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 64%); color:var(--color-maintext); background:color-mix(in srgb,var(--color-background),var(--color-accent) 4%); font:inherit; font-size:.8rem; cursor:pointer; }
+  .research-field select option { color:var(--color-maintext); background:var(--color-background); }
+  .research-field select:disabled, .research-random:disabled { opacity:.5; cursor:not-allowed; }
+  .research-field select:focus-visible, .library-research summary:focus-visible { outline:2px solid var(--color-accent); outline-offset:3px; }
+  .research-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem 1rem; margin-top:1rem; }
+  .research-random { display:inline-flex; align-items:center; gap:.5rem; }
+  .research-match { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .65rem; margin:0 .4rem .5rem; }
+  .research-match span { border:1px solid color-mix(in srgb,var(--color-accent),transparent 65%); border-radius:.7rem; background:color-mix(in srgb,var(--color-background),var(--color-accent) 8%); padding:.35rem .65rem; font-size:.75rem; color:var(--color-maintext); overflow-wrap:anywhere; }
+  .research-match [data-library-match-primary] { border-color:color-mix(in srgb,#d4af37,transparent 45%); }
+  .research-match[hidden], .research-match span[hidden], .library-query-error[hidden] { display:none!important; }
+  .library-query-error { color:var(--color-maintext); font-size:.78rem; margin-top:.45rem; }
+  @media(max-width:900px) { .research-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media(max-width:540px) { .research-grid { grid-template-columns:minmax(0,1fr); } }
+
+
+  [data-library-card][hidden], [data-library-nav][hidden], [data-library-controls][hidden],
+  [data-library-empty][hidden], [data-library-selected][hidden], [data-library-research-count][hidden] { display: none !important; }
+  .library-discover { margin-top: 0.25rem; margin-bottom: 1rem; }
+  .library-panel {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--color-background), var(--color-accent) 8%), color-mix(in srgb, var(--color-background), var(--color-accent) 3%));
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--color-accent), transparent 88%);
+  }
+  .library-panel-header { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+  .library-eyebrow { color: var(--color-accent); font-size: .66rem; font-weight: 750; letter-spacing: .23em; text-transform: uppercase; }
+  .library-stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .55rem; flex: 0 1 24rem; }
+  .library-stats > div { display:flex; flex-direction: column-reverse; gap:.3rem; padding: .7rem .85rem; border-left:1px solid color-mix(in srgb,var(--color-accent),transparent 75%); }
+  .library-stats dt { color: var(--color-subtext); font-size: .7rem; line-height:1.25; }
+  .library-stats dd { font: 700 1.55rem/1.1 var(--font-heading); color: var(--color-maintext); font-variant-numeric: tabular-nums; }
+  .library-search-form { margin-top: 1.5rem; }
+  .library-label { display: block; font-size:.82rem; font-weight:650; margin-bottom:.45rem; color:var(--color-maintext); }
+  .library-search-row { display:flex; gap:.65rem; align-items:stretch; }
+  .library-input-wrap { position:relative; flex:1; min-width:0; }
+  .library-input-wrap svg { position:absolute; left: .9rem; top:50%; transform:translateY(-50%); width:1.15rem; height:1.15rem; color:var(--color-accent); pointer-events:none; }
+  .library-input-wrap input { width:100%; min-height:3.2rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 60%); border-radius: .9rem; background: color-mix(in srgb,var(--color-background),var(--color-accent) 4%); color:var(--color-maintext); padding:.75rem .9rem .75rem 2.7rem; font:inherit; font-size:.94rem; }
+  .library-input-wrap input::placeholder { color:var(--color-subtext); opacity:.85; }
+  .library-reset { min-height: 2.7rem; padding:.5rem 1rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 67%); background:color-mix(in srgb,var(--color-background),var(--color-accent) 9%); border-radius:.85rem; color:var(--color-maintext); font-weight:650; font-size:.78rem; cursor:pointer; }
+  .library-help { margin-top:.55rem; color:var(--color-subtext); font-size:.76rem; line-height:1.55; }
+  .library-topics { margin-top:1.35rem; padding-top:1.15rem; border-top:1px solid color-mix(in srgb,var(--color-accent),transparent 83%); }
+  .library-topics summary { cursor:pointer; color:var(--color-maintext); font:700 1.03rem/1.4 var(--font-heading); }
+  .library-selected-count { margin-left:.5rem; color:var(--color-accent); font-size:.8rem; }
+  .library-chips { display:flex; flex-wrap:wrap; gap:.45rem; margin-top:.8rem; }
+  .library-chip { display:inline-flex; align-items:center; gap:.45rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 78%); border-radius:999px; min-height:2.3rem; padding:.42rem .75rem; color:var(--color-subtext); background:color-mix(in srgb,var(--color-background),var(--color-accent) 3%); cursor:pointer; font-size:.76rem; font-weight:550; text-align:left; }
+  .library-chip-count { color:inherit; opacity:.75; font-size:.69rem; font-variant-numeric:tabular-nums; }
+  .library-chip[aria-pressed="true"] { color:var(--color-maintext); border-color:var(--color-accent); background:color-mix(in srgb,var(--color-background),var(--color-accent) 22%); box-shadow: inset 0 0 0 1px color-mix(in srgb,var(--color-accent),transparent 60%); }
+  .library-chip:hover, .library-reset:hover { border-color:var(--color-accent); color:var(--color-maintext); }
+  .library-chip:focus-visible, .library-reset:focus-visible, .library-input-wrap input:focus-visible, .library-topics summary:focus-visible { outline:2px solid var(--color-accent); outline-offset:3px; }
+  @media(max-width:640px) {
+    .library-panel-header { gap:.8rem; }
+    .library-stats { flex:1 1 100%; }
+    .library-stats > div { padding:.5rem .55rem; }
+    .library-stats dd { font-size:1.35rem; }
+    .library-search-row { flex-direction:column; }
+    .library-search-row .library-reset { align-self:flex-start; }
+    .library-chip { min-height:2.65rem; }
+  }
+
+  :global(html) {
+    scroll-behavior: smooth;
+  }
+
+  .writings-content-section {
+    width: min(calc(100% - 2rem), 110rem);
+    margin-inline: auto;
+  }
+
+  .writings-layout {
+    display: grid;
+    align-items: start;
+    width: 100%;
+  }
+
+  .article-menu-panel,
+  .article-menu-mobile {
+    border: 1px solid color-mix(in srgb, var(--color-accent), transparent 72%);
+    background-color: color-mix(in srgb, var(--color-background), black 24%);
+    background-image: linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--color-background), black 30%),
+      color-mix(in srgb, var(--color-background), var(--color-accent) 7%)
+    );
+    box-shadow:
+      0 22px 58px rgba(0, 0, 0, 0.46),
+      inset 0 1px 0 color-mix(in srgb, var(--color-maintext), transparent 88%);
+    backdrop-filter: blur(24px) saturate(82%);
+    -webkit-backdrop-filter: blur(24px) saturate(82%);
+  }
+
+  .article-menu-panel {
+    overflow: hidden;
+    border-radius: 1.35rem;
+  }
+
+  .article-menu-header {
+    display: flex;
+    min-height: 4.15rem;
+    cursor: pointer;
+    list-style: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    padding: 0.8rem 0.85rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-accent), transparent 84%);
+    user-select: none;
+  }
+
+  .article-menu-header::-webkit-details-marker,
+  .article-menu-mobile > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .article-menu-toggle-actions {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .article-menu-toggle-icon {
+    display: inline-grid;
+    width: 1.9rem;
+    height: 1.9rem;
+    place-items: center;
+    border: 1px solid color-mix(in srgb, var(--color-accent), transparent 76%);
+    border-radius: 0.7rem;
+    background: color-mix(in srgb, var(--color-accent), transparent 93%);
+    color: var(--color-accent);
+  }
+
+  .article-menu-toggle-icon::before {
+    content: "‹";
+    font-size: 1.35rem;
+    line-height: 1;
+    transform: translateY(-1px);
+  }
+
+  .article-menu-count {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.95rem;
+    min-height: 1.95rem;
+    padding: 0.25rem 0.55rem;
+    border: 1px solid color-mix(in srgb, var(--color-accent), transparent 76%);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-accent), transparent 92%);
+    color: var(--color-subtext);
+    font-size: 0.66rem;
+    font-weight: 700;
+  }
+
+  .article-menu-body {
+    overflow: hidden;
+  }
+
+  .article-menu-scroll {
+    max-height: calc(100vh - 16.5rem);
+    overflow-y: auto;
+    padding: 0.45rem;
+    scrollbar-width: thin;
+    scrollbar-color:
+      color-mix(in srgb, var(--color-accent), transparent 48%)
+      transparent;
+  }
+
+  .article-nav-link {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 0.5rem;
+    padding: 0.5rem 0.55rem;
+    border: 1px solid transparent;
+    border-radius: 0.78rem;
+    color: var(--color-subtext);
+    transition:
+      color 0.22s ease,
+      background-color 0.22s ease,
+      border-color 0.22s ease,
+      transform 0.22s ease;
+  }
+
+  .article-nav-link:hover {
+    transform: translateX(2px);
+    border-color: color-mix(in srgb, var(--color-accent), transparent 80%);
+    background: color-mix(in srgb, var(--color-accent), transparent 94%);
+    color: var(--color-maintext);
+  }
+
+  .article-nav-link[aria-current="true"] {
+    border-color: color-mix(in srgb, var(--color-accent), transparent 62%);
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--color-accent), transparent 87%),
+      color-mix(in srgb, #d4af37, transparent 94%)
+    );
+    color: var(--color-maintext);
+  }
+
+  .article-nav-number {
+    padding-top: 0.06rem;
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  .article-nav-title {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    font-weight: 650;
+    line-height: 1.25;
+  }
+
+  .article-nav-date {
+    display: block;
+    margin-top: 0.18rem;
+    color: var(--color-subtext);
+    font-size: 0.6rem;
+    opacity: 0.74;
+  }
+
+  .article-menu-top-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.68rem 0.9rem;
+    border-top: 1px solid color-mix(in srgb, var(--color-accent), transparent 84%);
+    color: var(--color-subtext);
+    font-size: 0.68rem;
+    font-weight: 650;
+    transition:
+      color 0.22s ease,
+      background-color 0.22s ease;
+  }
+
+  .article-menu-top-link:hover {
+    background: color-mix(in srgb, var(--color-accent), transparent 94%);
+    color: var(--color-maintext);
+  }
+
+  .article-menu-mobile {
+    overflow: hidden;
+    border-radius: 1.15rem;
+  }
+
+  .article-menu-mobile > summary {
+    display: flex;
+    min-height: 4.1rem;
+    cursor: pointer;
+    list-style: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.78rem 0.95rem;
+  }
+
+  .article-menu-mobile > summary::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 0.62rem;
+    height: 0.62rem;
+    margin-left: 0.05rem;
+    border-right: 2px solid var(--color-accent);
+    border-bottom: 2px solid var(--color-accent);
+    transform: rotate(45deg) translateY(-2px);
+    transition: transform 0.22s ease;
+  }
+
+  .article-menu-mobile[open] > summary::after {
+    transform: rotate(225deg) translate(-2px, -2px);
+  }
+
+  .article-menu-mobile__content {
+    max-height: min(65vh, 34rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 0.35rem 0.5rem 0.65rem;
+    border-top: 1px solid color-mix(in srgb, var(--color-accent), transparent 84%);
+  }
+
+  @media (max-width: 1023px) {
+    .writings-content-section {
+      width: min(calc(100% - 1rem), 110rem);
+    }
+
+    .article-menu-panel,
+    .article-menu-mobile {
+      backdrop-filter: blur(14px) saturate(80%);
+      -webkit-backdrop-filter: blur(14px) saturate(80%);
+    }
+
+    .article-nav-link {
+      min-height: 2.75rem;
+      padding: 0.62rem 0.6rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .article-menu-mobile > summary {
+      min-height: 3.8rem;
+      padding: 0.72rem 0.8rem;
+    }
+
+    .article-menu-mobile .article-menu-count {
+      min-width: 1.8rem;
+      min-height: 1.8rem;
+      padding-inline: 0.45rem;
+      font-size: 0.62rem;
+    }
+
+    .article-nav-title {
+      font-size: 0.76rem;
+    }
+  }
+
+  @media (hover: none) {
+    .article-nav-link:hover {
+      transform: none;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .writings-layout {
+      position: relative;
+      display: block;
+      min-height: 1px;
+    }
+
+    /*
+     * Masaüstü menüsü normal akıştan çıkarıldı. Böylece açılıp kapanırken
+     * yazı kartlarının genişliği, satır kırılımları ve görsel ölçüleri değişmez.
+     */
+    .article-menu-drawer {
+      position: absolute;
+      inset: 0 auto 0 0;
+      z-index: 40;
+      width: clamp(15rem, 18vw, 18rem);
+      pointer-events: none;
+    }
+
+    .article-menu-desktop {
+      position: sticky;
+      top: 7rem;
+      width: clamp(15rem, 18vw, 18rem);
+      pointer-events: auto;
+    }
+
+    .article-menu-desktop:not([open]) {
+      width: 3.6rem;
+    }
+
+    .writing-feed {
+      width: 100%;
+      max-width: none;
+    }
+
+    /* Menü düğmesi başlığın üzerine binmesin; bu boşluk her iki durumda da sabit. */
+    .writing-feed > :first-child {
+      padding-left: 4.5rem;
+    }
+
+    .article-menu-desktop[open] {
+      box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.42),
+        0 0 42px color-mix(in srgb, var(--color-accent), transparent 88%),
+        inset 0 1px 0 color-mix(in srgb, var(--color-maintext), transparent 90%);
+    }
+
+    .article-menu-desktop:not([open]) .article-menu-header {
+      min-height: 3.6rem;
+      justify-content: center;
+      padding: 0.55rem;
+      border-bottom: 0;
+    }
+
+    .article-menu-desktop:not([open]) .article-menu-toggle-copy,
+    .article-menu-desktop:not([open]) .article-menu-count {
+      display: none;
+    }
+
+    .article-menu-desktop:not([open]) .article-menu-toggle-actions {
+      gap: 0;
+    }
+
+    .article-menu-desktop:not([open]) .article-menu-toggle-icon {
+      width: 2.35rem;
+      height: 2.35rem;
+    }
+
+    .article-menu-desktop:not([open]) .article-menu-toggle-icon::before {
+      content: "☰";
+      font-size: 0.95rem;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :global(html) {
+      scroll-behavior: auto;
+    }
+
+    .writings-layout,
+    .article-nav-link,
+    .article-menu-mobile > summary::after {
+      transition: none;
+    }
+  }
+</style>

@@ -20,6 +20,35 @@ tags:
 featured: true
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "onlarin-yuceltmesini-anlamazsiniz"
+primaryVerses:
+  - "17:44"
+relatedVerses:
+  - "2:32"
+  - "3:83"
+  - "6:38"
+  - "13:13"
+  - "13:15"
+  - "16:48"
+  - "16:49"
+  - "16:50"
+  - "16:79"
+  - "17:85"
+  - "18:54"
+  - "21:79"
+  - "22:18"
+  - "24:41"
+  - "27:16"
+  - "34:10"
+  - "38:18"
+  - "41:11"
+  - "55:6"
+  - "67:19"
+topics:
+  - "remembrance"
+  - "creation"
+  - "knowledge"
+  - "submission"
 ---
 
 # Onların Yüceltmesini Anlamazsınız: İnsan Dışındaki Varlıklar TANRI’yı Nasıl Anıyor?
