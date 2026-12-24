@@ -1,4 +1,5 @@
 ---
+import "../styles/homepage-flow.css";
 import ZikrProgressiveFeature from "../components/zikr-progressive-feature.astro";
 import Singles from "../components/singles.astro";
 import Layout from "../layouts/Layout.astro";
@@ -10,7 +11,8 @@ import HeavennFeature from "../components/heavenn-feature.astro";
 import Tech from "../components/tech.astro";
 import Projects from "../components/projects.astro";
 import Contact from "../components/contact.astro";
-import Career from "../components/career.astro";
+import NeoSacredZikrBanner from "../components/neo-sacred-zikr-banner.astro";
+import DoomsdayClock from "../components/doomsday-clock.astro";
 ---
 
 <Layout
@@ -20,17 +22,22 @@ import Career from "../components/career.astro";
   ogImage="/artist/berk-portrait.webp"
 >
   <Nav />
-  <div class="bk-home-album-flow">
-    <Home />
-    <ZikrProgressiveFeature lang="en" />
-    <ArafFeature lang="en" />
-    <LaIlaheIllaAllahFeature lang="en" />
-    <HeavennFeature lang="en" />
-  </div>
+  <div class="bk-homepage-flow">
+    <div class="bk-home-album-flow">
+      <Home />
+      <ZikrProgressiveFeature lang="en" />
+      <ArafFeature lang="en" />
+      <LaIlaheIllaAllahFeature lang="en" />
+      <HeavennFeature lang="en" />
+    </div>
 
-  <Career />
-  <Projects />
-  <Singles />
-  <Tech />
-  <Contact />
+    <NeoSacredZikrBanner />
+    <Projects />
+    <Singles />
+    <Tech />
+    <div class="bk-home-clock">
+      <DoomsdayClock />
+    </div>
+    <Contact />
+  </div>
 </Layout>

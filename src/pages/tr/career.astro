@@ -1,4 +1,7 @@
 ---
+import SiteFavicon from '../../components/site-favicon.astro';
+import '../../styles/standalone-purple.css';
+import '../../styles/career-pdf.css';
 import ArtistArchiveDownloads from '../../components/ArtistArchiveDownloads.astro';
 
 const capabilities = [
@@ -228,15 +231,16 @@ const schema = {
 
 <!doctype html>
 
-<html lang="tr">
+<html lang="tr" class="bk-standalone bk-career">
 
   <head>
+    <SiteFavicon />
 
     <meta charset="UTF-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta name="theme-color" content="#0b0d10" />
+    <meta name="theme-color" content="#0f0d29" />
 
     <meta name="color-scheme" content="dark" />
 
@@ -974,509 +978,6 @@ const schema = {
 
   }
 
-  @media print {
-    @page {
-      size: A4;
-      /* Keep the browser page box full-size; the document itself owns the margins.
-         This keeps the PDF gutter even when Chrome is set to "Margins: None". */
-      margin: 0;
-    }
-
-    html,
-    body {
-      background: #fff !important;
-      color: #111 !important;
-      font-size: 9.2pt;
-      line-height: 1.35;
-    }
-
-    html {
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-
-    body {
-      margin: 0 !important;
-      padding: 10mm 12mm 10mm !important;
-      box-sizing: border-box !important;
-    }
-
-    * {
-      box-shadow: none !important;
-      text-shadow: none !important;
-    }
-
-    .skip-link,
-    .site-header,
-    .hero-grid,
-    .hero-glow,
-    .hero-actions,
-    .contact-section,
-    .site-footer,
-    .profile-photo,
-    .profile-topline,
-    .profile-list,
-    .profile-link {
-      display: none !important;
-    }
-
-    .shell {
-      width: 100% !important;
-      max-width: none !important;
-      margin: 0 !important;
-    }
-
-    .hero {
-      min-height: 0 !important;
-      display: block !important;
-      overflow: visible !important;
-      border: 0 !important;
-    }
-
-    .hero-inner {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 0 !important;
-      padding: 0 0 4mm !important;
-    }
-
-    .profile-card {
-      order: -1;
-      width: 100%;
-      max-width: none !important;
-      padding: 0 0 3mm !important;
-      border: 0 !important;
-      border-radius: 0 !important;
-      background: transparent !important;
-    }
-
-    .profile-card::before {
-      display: none !important;
-    }
-
-    .profile-card h2 {
-      margin: 0 !important;
-      color: #111 !important;
-      font-size: 22pt !important;
-      line-height: 1;
-      letter-spacing: -0.035em;
-    }
-
-    .profile-title {
-      margin: 1.5mm 0 0 !important;
-      color: #7a6233 !important;
-      font-size: 10pt !important;
-      line-height: 1.2;
-    }
-
-    .hero-copy {
-      width: 100% !important;
-    }
-
-    .eyebrow {
-      margin: 0 0 2mm !important;
-      color: #7a6233 !important;
-      font-size: 6.8pt !important;
-      letter-spacing: 0.12em;
-    }
-
-    .eyebrow span {
-      display: none !important;
-    }
-
-    .hero h1 {
-      margin: 0 0 2.5mm !important;
-      max-width: none !important;
-      color: #111 !important;
-      font-size: 14.5pt !important;
-      line-height: 1.15 !important;
-      letter-spacing: -0.025em !important;
-    }
-
-    .hero h1 br {
-      display: none !important;
-    }
-
-    .hero h1 em {
-      color: #7a6233 !important;
-      font-weight: 650 !important;
-    }
-
-    .hero-lead {
-      max-width: none !important;
-      margin: 0 !important;
-      color: #333 !important;
-      font-size: 8.7pt !important;
-      line-height: 1.4 !important;
-    }
-
-    .hero-meta {
-      display: grid !important;
-      grid-template-columns: repeat(3, 1fr) !important;
-      gap: 3mm !important;
-      margin-top: 3mm !important;
-      border: 0 !important;
-      border-radius: 0 !important;
-      background: transparent !important;
-      overflow: visible !important;
-    }
-
-    .hero-meta > div {
-      padding: 0 !important;
-      background: transparent !important;
-    }
-
-    .hero-meta strong {
-      color: #111 !important;
-      font-size: 7.8pt !important;
-    }
-
-    .hero-meta span {
-      margin-top: 0.5mm !important;
-      color: #555 !important;
-      font-size: 6.7pt !important;
-      line-height: 1.25 !important;
-    }
-
-    .section-pad {
-      padding: 4mm 0 !important;
-    }
-
-    .section-muted,
-    .section-tech {
-      background: #fff !important;
-      border: 0 !important;
-    }
-
-    .intro-grid {
-      display: block !important;
-    }
-
-    .intro-grid > div:first-child {
-      margin-bottom: 1.8mm !important;
-    }
-
-    .section-kicker {
-      margin: 0 0 1mm !important;
-      color: #7a6233 !important;
-      font-size: 6.3pt !important;
-      letter-spacing: 0.12em !important;
-    }
-
-    .section-title {
-      margin: 0 0 1.8mm !important;
-      color: #111 !important;
-      font-size: 13.2pt !important;
-      line-height: 1.08 !important;
-      letter-spacing: -0.02em !important;
-    }
-
-    .intro-copy {
-      color: #333 !important;
-      font-size: 8.1pt !important;
-      line-height: 1.35 !important;
-    }
-
-    .intro-copy p {
-      margin: 0 0 1.3mm !important;
-    }
-
-    .focus-strip {
-      margin-top: 2mm !important;
-      padding-top: 1.8mm !important;
-      border-top: 1px solid #ddd !important;
-    }
-
-    .focus-strip span {
-      color: #666 !important;
-      font-size: 5.8pt !important;
-    }
-
-    .focus-strip strong {
-      margin-top: 0.7mm !important;
-      color: #111 !important;
-      font-size: 7.2pt !important;
-      line-height: 1.25 !important;
-    }
-
-    .section-heading-row {
-      display: block !important;
-      margin-bottom: 2mm !important;
-    }
-
-    .section-heading-row > p {
-      margin: 0 !important;
-      color: #444 !important;
-      font-size: 7.6pt !important;
-    }
-
-    .capability-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, 1fr) !important;
-      border: 1px solid #ddd !important;
-      background: #fff !important;
-    }
-
-    .capability-card {
-      min-height: 0 !important;
-      padding: 2.4mm !important;
-      border-color: #ddd !important;
-      background: #fff !important;
-      break-inside: avoid;
-    }
-
-    .capability-number {
-      color: #777 !important;
-      font-size: 5.8pt !important;
-    }
-
-    .capability-card h3 {
-      margin: 0.8mm 0 0 !important;
-      color: #111 !important;
-      font-size: 8.6pt !important;
-      line-height: 1.18 !important;
-    }
-
-    .capability-card p {
-      display: none !important;
-    }
-
-    #experience {
-      break-before: auto;
-      padding-top: 4mm !important;
-    }
-
-    .experience-layout {
-      display: block !important;
-    }
-
-    .experience-intro {
-      margin-bottom: 3mm !important;
-    }
-
-    .experience-intro > p:not(.section-kicker) {
-      margin: 1mm 0 0 !important;
-      color: #444 !important;
-      font-size: 7.2pt !important;
-      line-height: 1.25 !important;
-    }
-
-    .education-card {
-      display: flex !important;
-      align-items: baseline !important;
-      gap: 2mm !important;
-      margin-top: 2mm !important;
-      padding: 1.7mm 2mm !important;
-      border: 1px solid #ddd !important;
-      border-radius: 2mm !important;
-      background: #fff !important;
-      break-inside: avoid;
-    }
-
-    .education-card span {
-      color: #666 !important;
-      font-size: 5.6pt !important;
-      flex: 0 0 auto;
-    }
-
-    .education-card strong {
-      margin: 0 !important;
-      color: #111 !important;
-      font-size: 8pt !important;
-      flex: 0 0 auto;
-    }
-
-    .education-card p {
-      margin: 0 !important;
-      color: #555 !important;
-      font-size: 6.5pt !important;
-    }
-
-    .timeline {
-      width: 100% !important;
-    }
-
-    .timeline::before {
-      left: 2mm !important;
-      top: 1mm !important;
-      bottom: 1mm !important;
-      background: #ddd !important;
-    }
-
-    .timeline-item {
-      display: flex !important;
-      align-items: flex-start !important;
-      gap: 3mm !important;
-      width: 100% !important;
-      padding: 0 0 2.2mm 6mm !important;
-      break-inside: avoid;
-    }
-
-    .timeline-period {
-      flex: 0 0 24mm !important;
-    }
-
-    .timeline-content {
-      flex: 1 1 auto !important;
-      min-width: 0 !important;
-    }
-
-    .timeline-marker {
-      left: 0 !important;
-      top: 1.3mm !important;
-      width: 2.5mm !important;
-      height: 2.5mm !important;
-      background: #fff !important;
-      border: 1px solid #a78337 !important;
-      box-shadow: none !important;
-    }
-
-    .timeline-period {
-      padding-top: 0 !important;
-      color: #666 !important;
-      font-size: 6.3pt !important;
-    }
-
-    .timeline-company {
-      margin: 0 0 0.4mm !important;
-      color: #7a6233 !important;
-      font-size: 6.1pt !important;
-    }
-
-    .timeline-content h3 {
-      margin: 0 0 0.4mm !important;
-      color: #111 !important;
-      font-size: 8.8pt !important;
-      line-height: 1.12 !important;
-    }
-
-    .timeline-content > p:last-child {
-      margin: 0 !important;
-      color: #444 !important;
-      font-size: 6.7pt !important;
-      line-height: 1.22 !important;
-    }
-
-    .section-tech {
-      /* Page 2 begins here in the two-page CV. Add a real top gutter even
-         when the browser print dialog has page margins disabled. */
-      padding-top: 10mm !important;
-      break-before: page;
-      break-inside: auto;
-    }
-
-    .tech-heading {
-      max-width: none !important;
-    }
-
-    .tech-heading > p:last-child {
-      margin: 1mm 0 0 !important;
-      color: #444 !important;
-      font-size: 7.6pt !important;
-    }
-
-    .project-grid {
-      display: grid !important;
-      grid-template-columns: repeat(2, 1fr) !important;
-      gap: 3mm !important;
-      margin-top: 2mm !important;
-    }
-
-    .project-card {
-      min-height: 0 !important;
-      padding: 2.5mm !important;
-      border: 1px solid #ddd !important;
-      border-radius: 2.5mm !important;
-      background: #fff !important;
-      break-inside: avoid;
-    }
-
-    .project-label {
-      color: #7a6233 !important;
-      font-size: 5.8pt !important;
-    }
-
-    .project-card h3 {
-      margin: 0.8mm 0 !important;
-      color: #111 !important;
-      font-size: 9.5pt !important;
-    }
-
-    .project-card p {
-      margin: 0 0 1mm !important;
-      color: #444 !important;
-      font-size: 6.7pt !important;
-      line-height: 1.25 !important;
-    }
-
-    .project-links {
-      gap: 4mm !important;
-      margin-top: 1mm !important;
-      padding-top: 1mm !important;
-      border-top: 1px solid #ddd !important;
-    }
-
-    .project-links a {
-      color: #111 !important;
-      font-size: 6.2pt !important;
-    }
-
-    .tech-stack {
-      gap: 1mm !important;
-      margin-top: 2mm !important;
-    }
-
-    .tech-stack span {
-      padding: 0.7mm 1.4mm !important;
-      border-color: #ddd !important;
-      color: #444 !important;
-      font-size: 5.8pt !important;
-    }
-
-    .value-section {
-      padding: 4mm 0 0 !important;
-    }
-
-    .value-grid {
-      display: grid !important;
-      grid-template-columns: 0.8fr 1.2fr !important;
-      gap: 6mm !important;
-      align-items: start !important;
-    }
-
-    .value-list {
-      border-top: 1px solid #ddd !important;
-    }
-
-    .value-list > div {
-      display: grid !important;
-      grid-template-columns: 8mm 1fr !important;
-      gap: 1.5mm !important;
-      padding: 1.4mm 0 !important;
-      border-bottom: 1px solid #ddd !important;
-      break-inside: avoid;
-    }
-
-    .value-list span {
-      color: #777 !important;
-      font-size: 5.8pt !important;
-    }
-
-    .value-list p {
-      margin: 0 !important;
-      color: #444 !important;
-      font-size: 6.7pt !important;
-      line-height: 1.24 !important;
-    }
-
-    .value-list strong {
-      color: #111 !important;
-    }
-
-    a {
-      color: #111 !important;
-    }
-  }
 
 </style>
 
@@ -1559,6 +1060,7 @@ const schema = {
     </header>
 
     <main id="main">
+      <div class="cv-print-page">
 
       <section class="hero">
 
@@ -1576,9 +1078,9 @@ const schema = {
 
             <h1>
 
-              E-Ticaret.<br />
+              E-Ticaret.<br /><span class="cv-print-heading-space"> </span>
 
-              Satın Alma.<br />
+              Satın Alma.<br /><span class="cv-print-heading-space"> </span>
 
               <em>Dijital Operasyonlar.</em>
 
@@ -1606,11 +1108,8 @@ const schema = {
 
               </a>
 
-              <button class="button button-secondary" type="button" onclick="window.print()" title="Tarayıcınızın PDF olarak kaydet seçeneğini kullanın">
-
-                CV'yi PDF Olarak Kaydet <span aria-hidden="true">↓</span>
-
-              </button>
+              <button class="button button-secondary" type="button" data-cv-pdf="professional" title="Açık renkli, baskıya uygun CV">Profesyonel CV (PDF) <span aria-hidden="true">↓</span></button>
+              <button class="button button-secondary cv-portfolio-button" type="button" data-cv-pdf="portfolio" title="Mor temalı dijital portfolyo">Dijital Portfolyo (PDF) <span aria-hidden="true">↓</span></button>
 
             </div>
 
@@ -1672,9 +1171,18 @@ const schema = {
 
             />
 
+            <div class="cv-print-identity">
+              <img src="/artist-logo.webp" alt="" width="56" height="56" loading="eager" />
+              <div><span class="cv-edition cv-edition-professional">PROFESYONEL CV</span><span class="cv-edition cv-edition-portfolio">DİJİTAL PORTFOLYO</span><span class="cv-print-site">BERKKOKSAL.COM</span></div>
+            </div>
             <h2>Berk Köksal</h2>
 
             <p class="profile-title">E-Ticaret & Satın Alma Lideri</p>
+            <div class="cv-print-links">
+              <a href="https://www.linkedin.com/in/berkkoksal">LinkedIn / berkkoksal</a>
+              <a href="https://github.com/berkgitarist">GitHub / berkgitarist</a>
+              <a href="https://berkkoksal.com/tr/career/">berkkoksal.com/tr/career/</a>
+            </div>
 
             <ul class="profile-list">
 
@@ -1816,6 +1324,8 @@ const schema = {
 
       </section>
 
+      </div>
+      <div class="cv-print-page">
       <section id="experience" class="section-pad">
 
         <div class="shell experience-layout">
@@ -1952,6 +1462,8 @@ const schema = {
 
       </section>
 
+      </div>
+      <div class="cv-print-page">
       <section id="working-method" class="section-pad section-muted">
 
         <div class="shell">
@@ -2082,17 +1594,16 @@ const schema = {
 
             <a class="button button-secondary" href="/tr/#contact">İletişime geç <span aria-hidden="true">→</span></a>
 
-            <button class="button button-secondary" type="button" onclick="window.print()" title="Tarayıcınızın PDF olarak kaydet seçeneğini kullanın">
-
-              CV'yi PDF Olarak Kaydet <span aria-hidden="true">↓</span>
-
-            </button>
+            <button class="button button-secondary" type="button" data-cv-pdf="professional" title="Açık renkli, baskıya uygun CV">Profesyonel CV (PDF) <span aria-hidden="true">↓</span></button>
+              <button class="button button-secondary cv-portfolio-button" type="button" data-cv-pdf="portfolio" title="Mor temalı dijital portfolyo">Dijital Portfolyo (PDF) <span aria-hidden="true">↓</span></button>
 
           </div>
 
         </div>
 
       </section>
+
+      </div>
 
       <ArtistArchiveDownloads lang="tr" />
 
@@ -2123,6 +1634,30 @@ const schema = {
       </div>
 
     </footer>
+
+  
+    <script>
+      const root = document.documentElement;
+      const originalTitle = document.title;
+      const resetPrint = () => {
+        delete root.dataset.cvEdition;
+        document.title = originalTitle;
+      };
+      window.addEventListener('afterprint', resetPrint);
+      document.querySelectorAll<HTMLButtonElement>('[data-cv-pdf]').forEach((button) => {
+        button.addEventListener('click', async () => {
+          const portfolio = button.dataset.cvPdf === 'portfolio';
+          root.dataset.cvEdition = portfolio ? 'portfolio' : 'professional';
+          document.title = `Berk_Koksal_${portfolio ? 'Digital_Portfolio' : 'Professional_CV'}_TR`;
+          try {
+            await document.fonts.ready;
+            window.print();
+          } finally {
+            resetPrint();
+          }
+        });
+      });
+    </script>
 
   </body>
 

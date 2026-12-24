@@ -1,0 +1,151 @@
+/* Shared A4 editions for EN and TR Career. Screen design stays intact. */
+.cv-print-identity, .cv-print-links, .cv-print-heading-space { display: none; }
+.cv-print-page { display: contents; }
+@media screen {
+  html.bk-career .cv-portfolio-button { border-color: #a78bfa; color: #d2c1ff; }
+}
+@media print {
+  @page { size: A4; margin: 0; }
+  @page cv-portfolio { size: A4; margin: 0; background: #15112c; }
+  html.bk-career {
+    --pdf-bg: #fff; --pdf-text: #201932; --pdf-muted: #403b4e;
+    --pdf-accent: #62419d; --pdf-line: #d9d0e8; --pdf-panel: #f5f2fa;
+    --pdf-heading: 'Space Grotesk Variable', 'Arial', sans-serif;
+    --pdf-body: 'Inter Variable', 'Arial', sans-serif;
+    color-scheme: light;
+    background: var(--pdf-bg) !important; color: var(--pdf-text) !important;
+    print-color-adjust: exact; -webkit-print-color-adjust: exact;
+  }
+  html.bk-career[data-cv-edition='portfolio'] {
+    --pdf-bg: #15112c; --pdf-text: #faf8ff; --pdf-muted: #d9d2ea;
+    --pdf-accent: #d2c1ff; --pdf-line: #51436f; --pdf-panel: #27203f;
+    color-scheme: light; page: cv-portfolio;
+  }
+  html.bk-career body { margin: 0 !important; padding: 0 !important; background: var(--pdf-bg) !important; color: var(--pdf-text) !important; font: 10pt/1.42 var(--pdf-body); }
+  html.bk-career * { box-shadow: none !important; text-shadow: none !important; }
+  html.bk-career :is(h1,h2,h3,strong) { color: var(--pdf-text); }
+  html.bk-career :is(h1,h2,h3) { font-family: var(--pdf-heading); }
+  html.bk-career a { color: var(--pdf-accent); text-decoration: underline; }
+  html.bk-career :is(.site-header,.skip-link,.hero-grid,.hero-glow,.hero-actions,.contact-actions,.site-footer,.profile-photo,.profile-topline,.profile-link,#artist-digital-archive) { display: none !important; }
+  html.bk-career .cv-print-page {
+    display: block; box-sizing: border-box;
+    width: 100%; max-width: 210mm;
+    min-height: 0; padding: 12mm 14mm;
+    margin: 0 auto; background: var(--pdf-bg);
+    break-inside: auto;
+  }
+  html.bk-career .cv-print-page + .cv-print-page { break-before: page; }
+  html.bk-career .shell { width: 100% !important; max-width: none !important; margin: 0 !important; }
+  html.bk-career .hero { display: block; min-height: 0; overflow: visible; border: 0; }
+  html.bk-career .hero-inner { display: flex; flex-direction: column; align-items: stretch; gap: 2mm; padding: 0 0 2mm; }
+  html.bk-career .profile-card { width: 100%; max-width: none; order: -1; padding: 0 0 3mm; background: transparent; border: 0; border-bottom: 1px solid var(--pdf-line); border-radius: 0; }
+  html.bk-career .profile-card::before { display: none; }
+  html.bk-career .cv-print-identity { display: flex; align-items: center; gap: 3mm; margin-bottom: 2mm; }
+  html.bk-career .cv-print-identity img { position: absolute; right: 0; top: 0; width: 15mm; height: 15mm; border-radius: 50%; object-fit: contain; }
+  html.bk-career .cv-print-identity span { display: block; }
+  html.bk-career .cv-edition { font: 700 8pt/1.3 var(--pdf-body); letter-spacing: .13em; color: var(--pdf-accent); }
+  html.bk-career .cv-print-site { color: var(--pdf-muted); font-size: 7.5pt; letter-spacing: .09em; }
+  html.bk-career .cv-print-identity .cv-edition-portfolio, html.bk-career[data-cv-edition='portfolio'] .cv-edition-professional { display: none; }
+  html.bk-career[data-cv-edition='portfolio'] .cv-print-identity .cv-edition-portfolio { display: block; }
+  html.bk-career .profile-card h2 { font-size: 25pt; line-height: 1.06; margin: 0 0 1mm; }
+  html.bk-career .profile-title { font-size: 11pt; color: var(--pdf-accent); margin: 0 0 2mm; }
+  html.bk-career .cv-print-links { display: flex; flex-wrap: wrap; gap: 1mm 4mm; font-size: 8pt; }
+  html.bk-career .profile-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7mm 4mm; border: 0; margin: 3mm 0 0; }
+  html.bk-career .profile-list li { border: 0; padding: 0; gap: .3mm; }
+  html.bk-career .profile-list span { font-size: 7pt; color: var(--pdf-accent); }
+  html.bk-career .profile-list strong { font-size: 8.5pt; color: var(--pdf-text); }
+  html.bk-career .eyebrow, html.bk-career .section-kicker { color: var(--pdf-accent); font-size: 7.5pt; letter-spacing: .11em; margin: 0 0 1.5mm; }
+  html.bk-career .eyebrow span { display: none; }
+  html.bk-career .hero h1 { font-size: 16pt; line-height: 1.18; letter-spacing: -.025em; margin: 0 0 2mm; max-width: none; }
+  html.bk-career .hero h1 br { display: none; }
+  html.bk-career .cv-print-heading-space { display: inline-block; width: .24em; }
+  html.bk-career .hero h1 em { color: var(--pdf-accent); }
+  html.bk-career .hero-lead { color: var(--pdf-muted); font-size: 10pt; line-height: 1.42; max-width: none; margin: 0; }
+  html.bk-career .hero-meta { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2mm; margin: 3mm 0 0; border: 0; background: transparent; border-radius: 0; }
+  html.bk-career .hero-meta > div { padding: 2mm; border: 1px solid var(--pdf-line); border-radius: 2mm; background: var(--pdf-panel); }
+  html.bk-career .hero-meta strong { font-size: 9pt; color: var(--pdf-text); }
+  html.bk-career .hero-meta span { font-size: 8pt; color: var(--pdf-muted); margin: .7mm 0 0; }
+  html.bk-career .section-pad { padding: 2.5mm 0; background: transparent; border: 0; }
+  html.bk-career .section-title { font-size: 15pt; line-height: 1.14; letter-spacing: -.025em; margin: 0 0 2mm; }
+  html.bk-career :is(.intro-grid,.section-heading-row,.experience-layout,.value-grid,.contact-inner) { display: block; }
+  html.bk-career .section-heading-row { margin: 0 0 2.5mm; }
+  html.bk-career :is(.section-heading-row > p,.intro-copy,.experience-intro > p:not(.section-kicker),.tech-heading > p:last-child) { font-size: 9.5pt; line-height: 1.42; color: var(--pdf-muted); margin: 0 0 2mm; }
+  html.bk-career .intro-copy p { margin: 0 0 1.4mm; }
+  html.bk-career .focus-strip { border-color: var(--pdf-line); margin: 2mm 0 0; padding: 2mm 0 0; }
+  html.bk-career .focus-strip span { color: var(--pdf-accent); font-size: 7pt; }
+  html.bk-career .focus-strip strong { font-size: 9pt; margin: 1mm 0 0; color: var(--pdf-text); }
+  html.bk-career .capability-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.5mm; border: 0; }
+  html.bk-career #expertise .capability-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  html.bk-career .capability-card { min-height: 0; padding: 2.4mm; border: 1px solid var(--pdf-line); background: var(--pdf-panel); border-radius: 2mm; break-inside: avoid; }
+  html.bk-career .capability-number { color: var(--pdf-accent); font-size: 7pt; }
+  html.bk-career .capability-card h3 { font-size: 10.5pt; line-height: 1.18; margin: 1mm 0; }
+  html.bk-career .capability-card p { color: var(--pdf-muted); font-size: 8.7pt; line-height: 1.3; margin: 0; }
+  html.bk-career #experience, html.bk-career #working-method { break-before: auto; padding-top: 0; }
+  html.bk-career .education-card { margin: 2mm 0 4mm; padding: 3mm; border: 1px solid var(--pdf-line); border-radius: 2mm; background: var(--pdf-panel); break-inside: avoid; }
+  html.bk-career .education-card span { color: var(--pdf-accent); font-size: 7pt; }
+  html.bk-career .education-card strong { font-size: 10pt; margin-top: 1mm; }
+  html.bk-career .education-card p { font-size: 9pt; color: var(--pdf-muted); margin: .5mm 0 0; }
+  html.bk-career .timeline::before { left: 1.2mm; background: var(--pdf-line); }
+  html.bk-career .timeline-item { display: grid; grid-template-columns: 28mm 1fr; gap: 3mm; padding: 0 0 3mm 5mm; break-inside: avoid; }
+  html.bk-career .timeline-marker { width: 2.5mm; height: 2.5mm; top: 1mm; left: 0; background: var(--pdf-bg); border: 1px solid var(--pdf-accent); }
+  html.bk-career .timeline-period { color: var(--pdf-accent); font-size: 8pt; }
+  html.bk-career .timeline-company { color: var(--pdf-accent); font-size: 7.5pt; margin: 0 0 .8mm; }
+  html.bk-career .timeline-content h3 { font-size: 11pt; line-height: 1.15; margin: 0 0 1mm; }
+  html.bk-career .timeline-content > p:last-child { font-size: 9pt; color: var(--pdf-muted); line-height: 1.35; }
+  html.bk-career .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3mm; margin: 3mm 0 0; }
+  html.bk-career .project-card { min-height: 0; padding: 3mm; border: 1px solid var(--pdf-line); background: var(--pdf-panel); border-radius: 2mm; break-inside: avoid; }
+  html.bk-career .project-label { color: var(--pdf-accent); font-size: 7pt; }
+  html.bk-career .project-card h3 { font-size: 12pt; line-height: 1.2; margin: 1.5mm 0; }
+  html.bk-career .project-card p { color: var(--pdf-muted); font-size: 9pt; line-height: 1.35; margin: 0 0 2mm; }
+  html.bk-career .project-links { gap: 4mm; padding-top: 2mm; border-color: var(--pdf-line); }
+  html.bk-career .project-links a { color: var(--pdf-accent); font-size: 8pt; }
+  html.bk-career .tech-stack { margin-top: 3mm; gap: 1.5mm; }
+  html.bk-career .tech-stack span { padding: .6mm 1.8mm; font-size: 8pt; border-color: var(--pdf-line); color: var(--pdf-muted); }
+  html.bk-career .value-list { border-top: 1px solid var(--pdf-line); }
+  html.bk-career .value-list > div { grid-template-columns: 7mm 1fr; gap: 2mm; padding: 2mm 0; border-color: var(--pdf-line); break-inside: avoid; }
+  html.bk-career .value-list span { color: var(--pdf-accent); font-size: 8pt; }
+  html.bk-career .value-list p { color: var(--pdf-muted); font-size: 9.5pt; }
+  html.bk-career .value-list strong { color: var(--pdf-text); }
+  html.bk-career .contact-section { background: var(--pdf-panel); border: 1px solid var(--pdf-line); border-radius: 2mm; padding: 4mm; margin-top: 3mm; break-inside: avoid; }
+  html.bk-career .contact-inner h2 { font-size: 15pt; line-height: 1.16; margin: 0 0 2mm; }
+  html.bk-career .contact-inner p:not(.section-kicker) { color: var(--pdf-muted); font-size: 9.5pt; }
+}
+
+/* Internal print padding is independent of the browser margin setting.
+   No fixed page height: avoid blank sheets from rounding or overflow. */
+@media print {
+  @page { size: A4; margin: 0; }
+  @page cv-portfolio { size: A4; margin: 0; background: #15112c; }
+  html.bk-career, html.bk-career body, html.bk-career main {
+    height: auto !important; min-height: 0 !important; max-height: none !important;
+    margin: 0 !important; padding: 0 !important; overflow: visible !important;
+  }
+  html.bk-career .cv-print-page {
+    box-sizing: border-box !important; width: 100% !important; max-width: 210mm !important; height: auto !important; min-height: 0 !important;
+    padding: 12mm 14mm !important; margin: 0 auto !important; break-inside: auto; break-after: auto;
+  }
+  html.bk-career .cv-print-page + .cv-print-page { break-before: page; }
+  html.bk-career .cv-print-page:first-child { break-before: auto; }
+  html.bk-career .hero-inner { gap: 1mm; padding-bottom: 1mm; }
+  html.bk-career .profile-card { padding-bottom: 2mm; }
+  html.bk-career .cv-print-identity { margin-bottom: 1mm; }
+  html.bk-career .profile-card h2 { font-size: 23pt; }
+  html.bk-career .profile-list { margin-top: 2mm; }
+  html.bk-career .hero-lead { font-size: 9.2pt; line-height: 1.30; }
+  html.bk-career .hero-meta { margin-top: 2mm; }
+  html.bk-career .hero-meta > div { padding: 1.6mm; }
+  html.bk-career .section-pad { padding: 1.8mm 0; }
+  html.bk-career .section-title { font-size: 14pt; margin-bottom: 1.4mm; }
+  html.bk-career :is(.section-heading-row > p,.intro-copy,.experience-intro > p:not(.section-kicker),.tech-heading > p:last-child) { font-size: 9pt; line-height: 1.30; margin-bottom: 1.4mm; }
+  html.bk-career .intro-copy p { margin-bottom: 1mm; }
+  html.bk-career .focus-strip { margin-top: 1mm; padding-top: 1.5mm; }
+  html.bk-career .focus-strip strong { font-size: 8.5pt; }
+  html.bk-career .section-heading-row { margin-bottom: 1.5mm; break-after: avoid; }
+  html.bk-career .capability-grid { gap: 2mm; break-inside: auto; }
+  html.bk-career .capability-card { padding: 2mm; }
+  html.bk-career .capability-card h3 { font-size: 10pt; margin: .7mm 0; }
+  html.bk-career .capability-card p { font-size: 8.4pt; line-height: 1.24; }
+  html.bk-career .timeline-item { padding-bottom: 2.5mm; }
+  html.bk-career .project-card { padding: 2.5mm; }
+  html.bk-career .contact-section { margin-top: 2mm; }
+}

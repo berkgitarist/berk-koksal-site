@@ -1,0 +1,93 @@
+/* EN / TR homepage only. The La Ilahe Illa Allah -> HEAVENN gap
+   was mb-6 (1.5rem). Use that same gap for every main block. */
+.bk-homepage-flow {
+  --bk-home-gap: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bk-home-gap);
+  width: 100%;
+  min-width: 0;
+  padding-bottom: var(--bk-home-gap);
+  box-sizing: border-box;
+}
+
+/* Keep the existing album order defined by heavenn-feature.astro. */
+.bk-homepage-flow > .bk-home-album-flow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bk-home-gap);
+}
+
+/* Align outer edges to the existing full-width album panels.
+   Override component-specific margins, widths and mobile section padding. */
+.bk-homepage-flow > *,
+.bk-homepage-flow > .bk-home-album-flow > * {
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  margin: 0 !important;
+}
+
+.bk-homepage-flow .section-container {
+  padding: 0 !important;
+}
+
+/* Preserve the hero's original top clearance from navigation, while
+   removing the extra bottom spacing now supplied by the common gap. */
+.bk-homepage-flow #home.section-container {
+  min-height: 0;
+  padding-top: 1.5rem !important;
+}
+.bk-homepage-flow #home > :last-child {
+  margin-bottom: 0 !important;
+}
+@media (min-width: 768px) {
+  .bk-homepage-flow #home.section-container {
+    padding-top: 7.5rem !important;
+  }
+}
+@media (max-width: 639px) {
+  .bk-homepage-flow #home.section-container {
+    padding-top: 0.75rem !important;
+  }
+}
+
+/* Nested containers must not reintroduce narrower breakpoint widths. */
+.bk-homepage-flow .section-container > .container {
+  width: 100% !important;
+  max-width: none !important;
+  margin-inline: 0 !important;
+}
+
+.bk-homepage-flow .writings-preview {
+  text-align: left;
+}
+
+/* KuranTeyit is nested inside Biography; use the same gap here too. */
+.bk-homepage-flow .quran-research-section {
+  width: 100% !important;
+  max-width: none !important;
+  margin: var(--bk-home-gap) 0 0 !important;
+}
+
+/* The clock has an additional flex wrapper and its own responsive width. */
+.bk-homepage-flow .bk-home-clock > div {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.bk-homepage-flow .bk-home-clock .doomsday-clock {
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  margin: 0 !important;
+}
+
+/* Keep a single consistent mobile gutter for every block. */
+@media (max-width: 767px) {
+  .bk-homepage-flow {
+    padding-inline: var(--mobile-gutter, 4px);
+  }
+}

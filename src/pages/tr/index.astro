@@ -1,4 +1,5 @@
 ---
+import "../../styles/homepage-flow.css";
 import ZikrProgressiveFeature from "../../components/zikr-progressive-feature.astro";
 import Singles from '../../components/singles.astro';
 import Layout from '../../layouts/Layout.astro';
@@ -10,7 +11,8 @@ import HeavennFeature from '../../components/heavenn-feature.astro';
 import Tech from '../../components/tech.astro';
 import Projects from '../../components/projects.astro';
 import Contact from '../../components/contact.astro';
-import Career from '../../components/career.astro';
+import NeoSacredZikrBanner from "../../components/neo-sacred-zikr-banner.astro";
+import DoomsdayClock from "../../components/doomsday-clock.astro";
 ---
 
 <Layout
@@ -21,16 +23,21 @@ import Career from '../../components/career.astro';
   lang="tr"
 >
   <Nav />
-  <div class="bk-home-album-flow">
-    <Home lang="tr" />
-    <ZikrProgressiveFeature lang="tr" />
-    <ArafFeature lang="tr" />
-    <LaIlaheIllaAllahFeature lang="tr" />
-    <HeavennFeature lang="tr" />
+  <div class="bk-homepage-flow">
+    <div class="bk-home-album-flow">
+      <Home lang="tr" />
+      <ZikrProgressiveFeature lang="tr" />
+      <ArafFeature lang="tr" />
+      <LaIlaheIllaAllahFeature lang="tr" />
+      <HeavennFeature lang="tr" />
+    </div>
+    <NeoSacredZikrBanner lang="tr" />
+    <Projects lang="tr" />
+    <Singles lang="tr" />
+    <Tech lang="tr" />
+    <div class="bk-home-clock">
+      <DoomsdayClock lang="tr" />
+    </div>
+    <Contact lang="tr" />
   </div>
-  <Career lang="tr" />
-  <Projects lang="tr" />
-  <Singles lang="tr" />
-  <Tech lang="tr" />
-  <Contact lang="tr" />
 </Layout>

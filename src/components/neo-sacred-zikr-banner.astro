@@ -1,0 +1,89 @@
+---
+interface Props {
+  lang?: 'en' | 'tr';
+}
+
+const { lang = 'en' } = Astro.props;
+const isTurkish = lang === 'tr';
+
+const copy = isTurkish
+  ? {
+      bannerLabel: 'Kutsal Müzik Evreni',
+      bannerDescription: "Orkestra koroları, spiritüel atmosferler, progresif rock, kutsal rap ve adanmış ses tasarımının tek bir amaç etrafında birleştiği yeni bir kutsal müzik vizyonu: TEK TANRI'yı hatırlamak ve yüceltmek.",
+      exploreNeo: "Neo-Sacred Zikr'i Keşfet",
+      bannerAlt: 'Neo-Sacred Zikr afişi',
+    }
+  : {
+      bannerLabel: 'Sacred Music Universe',
+      bannerDescription: 'A new sacred music vision where orchestral choirs, spiritual ambience, progressive rock, sacred rap and devotional sound design unite around one purpose: remembering and glorifying the One GOD.',
+      exploreNeo: 'Explore Neo-Sacred Zikr',
+      bannerAlt: 'Neo-Sacred Zikr banner',
+    };
+---
+
+<section class="section-container max-w-6xl mx-auto overflow-hidden">
+  <div class="container mx-auto biography-section">
+    <div
+      class="relative overflow-hidden rounded-[2rem] border border-accent/20 bg-accent/5"
+    >
+      <img
+        src="/artist/neo-sacred-zikr-banner.webp"
+        alt={copy.bannerAlt}
+        class="w-full h-[380px] md:h-[420px] object-cover opacity-80"
+      />
+
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-background via-background/70 to-background/10"
+      ></div>
+
+      <div class="absolute inset-0 flex items-center">
+        <div class="p-8 md:p-14 max-w-2xl">
+          <p
+            class="text-accent text-xs uppercase tracking-[0.35em] font-bold mb-4"
+          >
+            {copy.bannerLabel}
+          </p>
+
+          <h3
+            class="text-3xl md:text-5xl font-heading font-bold text-maintext mb-4"
+          >
+            Neo-Sacred Zikr
+          </h3>
+
+          <p class="text-subtext font-body leading-7">
+            {copy.bannerDescription}
+          </p>
+
+          <a
+            href={isTurkish ? "/tr/neo-sacred-zikr/" : "/neo-sacred-zikr/"}
+            class="group mt-7 inline-flex items-center gap-3 rounded-full border border-accent/40 bg-background/40 px-6 py-3 font-bold text-accent backdrop-blur-md transition-all duration-300 hover:border-accent hover:bg-accent hover:text-background"
+          >
+            <span>{copy.exploreNeo}</span>
+
+            <span
+              aria-hidden="true"
+              class="transition-transform duration-300 group-hover:translate-x-2"
+            >
+              →
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .biography-section {
+    opacity: 0;
+    transform: translateY(24px);
+    animation: biographyReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes biographyReveal {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>

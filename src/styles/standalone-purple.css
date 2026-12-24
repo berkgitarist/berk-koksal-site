@@ -1,0 +1,143 @@
+/* Screen-only visual identity for the standalone Studio and Career routes.
+   The artist site's fonts are bundled locally. Career's print stylesheet is untouched. */
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/inter';
+
+@media screen {
+  html.bk-standalone {
+    --bg: #0f0d29;
+    --bg-soft: rgba(25, 22, 52, .64);
+    --panel: #201c3b;
+    --panel-2: #292344;
+    --ink: #faf8ff;
+    --text: #faf8ff;
+    --muted: #c0bad7;
+    --line: rgba(179, 159, 245, .20);
+    --border: rgba(179, 159, 245, .24);
+    --gold: #a78bfa;
+    --gold-soft: #d2c1ff;
+    --bk-heading: 'Space Grotesk Variable', sans-serif;
+    --bk-body: 'Inter Variable', sans-serif;
+    --bk-surface: linear-gradient(145deg, rgba(44, 36, 78, .92), rgba(24, 21, 49, .86));
+    --bk-shadow: 0 18px 54px rgba(5, 3, 21, .24);
+    color-scheme: dark;
+    scroll-padding-top: 92px;
+  }
+  html.bk-standalone body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 78% 8%, rgba(123, 92, 206, .18), transparent 40%),
+      radial-gradient(ellipse at 8% 70%, rgba(82, 57, 153, .13), transparent 43%),
+      linear-gradient(135deg, #0d0b23 0%, #0f0d29 48%, #302d45 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: var(--bk-body);
+  }
+  html.bk-standalone :is(h1,h2,h3) { font-family: var(--bk-heading); }
+  html.bk-standalone ::selection { background: #b59afa; color: #17112b; }
+  html.bk-standalone :is(a,button,input,select,textarea):focus-visible {
+    outline: 2px solid #c6b1ff; outline-offset: 4px;
+  }
+  html.bk-standalone :is(.btn,.button) { border-radius: 999px; }
+  html.bk-standalone :is(.btn,.button-primary) {
+    background: linear-gradient(120deg, #d2c1ff, #a78bfa);
+    border-color: #bca5fa;
+    color: #19132e;
+    box-shadow: 0 6px 22px rgba(124, 88, 219, .18);
+  }
+  html.bk-standalone :is(.btn.ghost,.button-secondary) {
+    background: rgba(167,139,250,.08); color: #f5efff;
+    border-color: rgba(179,159,245,.34); box-shadow: none;
+  }
+  html.bk-standalone :is(.btn,.button):hover { border-color: #d6c8ff; }
+  html.bk-standalone :is(.brand-mark,.mark) {
+    border-radius: 50%; border: 1px solid rgba(179,159,245,.55);
+    color: var(--gold-soft); background: rgba(167,139,250,.12);
+    font-family: var(--bk-heading); font-weight: 700;
+  }
+  html.bk-standalone :is(.eyebrow,.section-kicker) { color: var(--gold-soft); }
+  html.bk-standalone .hero h1 { font-family: var(--bk-heading); font-weight: 700; letter-spacing: -.055em; line-height: 1.02; overflow-wrap: anywhere; }
+  html.bk-standalone .hero h1 em { color: var(--gold-soft); font-weight: 600; }
+
+  /* Studio: modern editorial hero, signal illustration and service cards. */
+  html.bk-studio .header {
+    margin-top: 18px; padding: 14px 22px; border: 1px solid var(--border);
+    border-radius: 999px; background: rgba(30,25,56,.78); backdrop-filter: blur(18px);
+    box-shadow: 0 12px 36px rgba(7,4,25,.16);
+  }
+  html.bk-studio .nav a:hover { color: var(--gold-soft); }
+  html.bk-studio .lang { border-radius: 999px; background: rgba(167,139,250,.10); color: var(--gold-soft); }
+  html.bk-studio .hero { gap: clamp(26px, 5vw, 60px); padding-block: clamp(48px,7vw,82px) 48px; }
+  html.bk-studio .hero h1 { font-size: clamp(40px, 5.25vw, 76px); }
+  html.bk-studio .hero-panel {
+    background: radial-gradient(ellipse at 80% 8%, rgba(167,139,250,.24), transparent 60%), var(--bk-surface);
+    border: 1px solid var(--border); border-radius: 26px; box-shadow: var(--bk-shadow);
+  }
+  html.bk-studio .hero-panel svg { color: var(--gold); filter: drop-shadow(0 0 10px rgba(167,139,250,.35)); }
+  html.bk-studio .hero-panel svg [stroke='#d6b980'] { stroke: var(--gold); }
+  html.bk-studio .hero-panel svg [fill='#d6b980'] { fill: var(--gold-soft); }
+  html.bk-studio .hero-panel .big { font: 600 clamp(27px,3vw,36px)/1.15 var(--bk-heading); }
+  html.bk-studio h2 { font: 650 clamp(30px,3.5vw,45px)/1.12 var(--bk-heading); }
+  html.bk-studio .number { font: 650 28px/1.2 var(--bk-heading); }
+  html.bk-studio .price { font: 700 60px/1.1 var(--bk-heading); color: var(--gold-soft); }
+  html.bk-studio .price small { font: 400 14px/1.4 var(--bk-body); }
+  html.bk-studio :is(.panel,.price-card) { background: var(--bk-surface); border: 1px solid var(--border); border-radius: 22px; box-shadow: 0 12px 32px rgba(6,3,22,.14); min-width: 0; }
+  html.bk-studio .price-card { border-color: rgba(167,139,250,.48); }
+  html.bk-studio .strip { padding: 22px; border: 1px solid var(--border); border-radius: 18px; background: rgba(167,139,250,.055); }
+  html.bk-studio :is(input,select,textarea) { background: #17132e; border-color: var(--border); border-radius: 10px; }
+  html.bk-studio .toggle { border-radius: 999px; border-color: var(--border); }
+  html.bk-studio .toggle.active { color: #19132e; }
+  html.bk-studio .demo-grid, html.bk-studio .feature-grid, html.bk-studio .process-grid { gap: 20px; }
+  html.bk-studio .email { font-size: clamp(18px, 3vw, 27px); }
+  html.bk-studio #request .email { font-size: clamp(18px, 3vw, 27px); }
+
+  /* Career: retain the executive page structure, with violet surfaces and typography. */
+  html.bk-career .site-header { background: rgba(20,16,42,.82); border-color: var(--line); }
+  html.bk-career .top-nav a { color: var(--muted); }
+  html.bk-career .top-nav a:hover { color: var(--gold-soft); }
+  html.bk-career .language-switch { background: rgba(167,139,250,.08); }
+  html.bk-career .language-switch a { color: var(--muted); }
+  html.bk-career .language-switch a.active { color: var(--gold-soft); }
+  html.bk-career .language-switch span { color: #9185b0; }
+  html.bk-career .hero { min-height: auto; }
+  html.bk-career .hero-inner { padding-block: clamp(48px,6vw,90px); gap: clamp(26px,5vw,64px); }
+  html.bk-career .hero-grid { opacity: .22; }
+  html.bk-career .hero-glow-one { background: radial-gradient(circle, rgba(167,139,250,.25), transparent 68%); }
+  html.bk-career .hero-glow-two { background: radial-gradient(circle, rgba(93,70,180,.27), transparent 70%); }
+  html.bk-career .hero h1 { font-size: clamp(42px,5.6vw,79px); }
+  html.bk-career .hero-meta > div { background: #211b3a; }
+  html.bk-career .hero-meta strong { color: var(--text); }
+  html.bk-career .profile-card { background: var(--bk-surface); border-color: var(--line); box-shadow: var(--bk-shadow); }
+  html.bk-career .profile-card::before { background: linear-gradient(145deg, rgba(192,166,255,.45), transparent 45%, rgba(255,255,255,.08)); }
+  html.bk-career .profile-photo { border-color: rgba(179,159,245,.55); box-shadow: 0 16px 38px rgba(0,0,0,.27), 0 0 0 5px rgba(167,139,250,.09); }
+  html.bk-career .section-muted, html.bk-career .section-tech { background: rgba(31,25,58,.46); }
+  html.bk-career .section-pad { padding-block: clamp(54px,7vw,100px); }
+  html.bk-career .capability-grid { gap: 18px; border: 0; }
+  html.bk-career .capability-card, html.bk-career .project-card, html.bk-career .education-card {
+    background: var(--bk-surface); border: 1px solid var(--line); border-radius: 22px;
+    box-shadow: 0 12px 32px rgba(6,3,22,.12); min-width: 0;
+  }
+  html.bk-career .capability-card:hover { background: linear-gradient(145deg, #3a2e61, #241d43); border-color: rgba(179,159,245,.42); }
+  html.bk-career .capability-card h3 { margin-top: 38px; }
+  html.bk-career .timeline-marker { box-shadow: 0 0 0 6px rgba(167,139,250,.11); }
+  html.bk-career :is(.hero-lead,.intro-copy,.capability-card p,.timeline-content > p:last-child,.project-card p,.value-list p,.contact-inner p:not(.section-kicker),.profile-topline,.profile-list span,.focus-strip span,.capability-number,.education-card span,.timeline-period,.tech-stack span,.value-list span,.footer-inner span,.footer-links a) { color: var(--muted); }
+  html.bk-career .contact-section { background: radial-gradient(ellipse at 82% 0%, rgba(167,139,250,.18), transparent 55%), rgba(30,24,56,.62); border-color: var(--line); }
+  html.bk-career .site-footer { background: rgba(13,10,32,.75); }
+  html.bk-career .bk-archive { --bk-archive-gold: #d2c1ff; --bk-archive-muted: #c0bad7; background: var(--bk-surface); border-color: var(--line); }
+  html.bk-career .bk-archive .bk-archive-action--download { background: #c9b5ff; color: #19132e; border-color: #c9b5ff; }
+  html.bk-career .bk-archive .bk-archive-action--view { border-color: var(--line); }
+
+  @media (max-width: 820px) {
+    html.bk-studio .header { border-radius: 20px; padding: 12px 14px; gap: 12px; }
+    html.bk-studio .hero { padding-block: 42px 32px; }
+    html.bk-studio .hero h1 { font-size: clamp(38px,8vw,58px); }
+    html.bk-studio .strip { padding: 14px; }
+  }
+  @media (max-width: 480px) {
+    html.bk-studio .header { flex-wrap: wrap; }
+    html.bk-studio .nav { margin-left: auto; flex-wrap: wrap; }
+    html.bk-studio .strip { grid-template-columns: 1fr; }
+    html.bk-career .hero h1 { font-size: clamp(34px,10vw,49px); }
+    html.bk-career .hero-inner { padding-block: 48px; }
+    html.bk-career .profile-card { padding: 22px; }
+  }
+}

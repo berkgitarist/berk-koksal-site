@@ -37,11 +37,7 @@ const copy = isTurkish
         { value: '285+', label: 'Albüm Parçası' },
         { value: 'Tek Kişilik', label: 'Prodüksiyon Vizyonu' },
       ],
-      bannerLabel: 'Kutsal Müzik Evreni',
-      bannerDescription: "Orkestra koroları, spiritüel atmosferler, progresif rock, kutsal rap ve adanmış ses tasarımının tek bir amaç etrafında birleştiği yeni bir kutsal müzik vizyonu: TEK TANRI'yı hatırlamak ve yüceltmek.",
-      exploreNeo: "Neo-Sacred Zikr'i Keşfet",
       portraitAlt: 'Berk Köksal portresi',
-      bannerAlt: 'Neo-Sacred Zikr afişi',
     }
   : {
       sectionTitle: 'Biography',
@@ -62,18 +58,14 @@ const copy = isTurkish
         { value: '285+', label: 'Album Tracks' },
         { value: 'One-Man', label: 'Production Vision' },
       ],
-      bannerLabel: 'Sacred Music Universe',
-      bannerDescription: 'A new sacred music vision where orchestral choirs, spiritual ambience, progressive rock, sacred rap and devotional sound design unite around one purpose: remembering and glorifying the One GOD.',
-      exploreNeo: 'Explore Neo-Sacred Zikr',
       portraitAlt: 'Berk Köksal portrait',
-      bannerAlt: 'Neo-Sacred Zikr banner',
     };
 
 const stats = copy.stats;
 ---
 <section
   id="career"
-  class="section-container max-w-6xl mx-auto overflow-hidden"
+  class="section-container w-full max-w-6xl mx-auto overflow-hidden"
 >
   <div class="container mx-auto biography-section">
     <div class="mb-14">
@@ -190,54 +182,6 @@ const stats = copy.stats;
     </div>
 
     <QuranResearch lang={lang} />
-
-    <div
-      class="mt-16 md:mt-20 relative overflow-hidden rounded-[2rem] border border-accent/20 bg-accent/5"
-    >
-      <img
-        src="/artist/neo-sacred-zikr-banner.webp"
-        alt={copy.bannerAlt}
-        class="w-full h-[380px] md:h-[420px] object-cover opacity-80"
-      />
-
-      <div
-        class="absolute inset-0 bg-gradient-to-r from-background via-background/70 to-background/10"
-      ></div>
-
-      <div class="absolute inset-0 flex items-center">
-        <div class="p-8 md:p-14 max-w-2xl">
-          <p
-            class="text-accent text-xs uppercase tracking-[0.35em] font-bold mb-4"
-          >
-            {copy.bannerLabel}
-          </p>
-
-          <h3
-            class="text-3xl md:text-5xl font-heading font-bold text-maintext mb-4"
-          >
-            Neo-Sacred Zikr
-          </h3>
-
-          <p class="text-subtext font-body leading-7">
-            {copy.bannerDescription}
-          </p>
-
-          <a
-            href={isTurkish ? "/tr/neo-sacred-zikr/" : "/neo-sacred-zikr/"}
-            class="group mt-7 inline-flex items-center gap-3 rounded-full border border-accent/40 bg-background/40 px-6 py-3 font-bold text-accent backdrop-blur-md transition-all duration-300 hover:border-accent hover:bg-accent hover:text-background"
-          >
-            <span>{copy.exploreNeo}</span>
-
-            <span
-              aria-hidden="true"
-              class="transition-transform duration-300 group-hover:translate-x-2"
-            >
-              →
-            </span>
-          </a>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 

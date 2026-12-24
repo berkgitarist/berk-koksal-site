@@ -1,6 +1,6 @@
 ---
 /**
- * Downloadable artist / digital archive dossier (8 October 2026).
+ * Downloadable artist / digital archive dossier (24 December 2026).
  * Reusable on the standalone career pages and the full-biography pages.
  */
 interface Props {
@@ -19,8 +19,8 @@ const files = [
     languageEn: 'Turkish',
     titleTr: 'Türkçe arşiv dosyası',
     titleEn: 'Turkish archive edition',
-    summaryTr: 'Sanatçı profili, diskografi, HELLL albüm dosyası, yazılar, yazılım çalışmaları ve kaynaklar.',
-    summaryEn: 'Artist profile, discography, the HELLL album dossier, writings, software projects and sources.',
+    summaryTr: 'Sanatçı profili, güncel diskografi, dört yeni albüm, yazılar, yazılım çalışmaları ve kaynaklar.',
+    summaryEn: 'Artist profile, updated discography, four new albums, writings, software projects and sources.',
     url: '/archive/berk-koksal-artist-digital-archive-2026-tr.pdf',
     cover: '/archive/berk-koksal-artist-digital-archive-2026-tr.webp',
     filename: 'Berk_Koksal_Artist_Digital_Archive_2026_TR.pdf'
@@ -48,8 +48,8 @@ const description = isCompact
       ? 'Müzik, diskografi, yazılar ve dijital projelerin 2026 tarihli kaynaklı dosyasını Türkçe veya İngilizce indirin.'
       : 'Download the 2026 source-linked dossier of music, discography, writings and digital projects in either language.')
   : (isTr
-      ? 'Müzik yolculuğumu, Neo-Sacred Zikr ve QURANIC CONCEPTS çalışmalarımı, diskografimi, yazılarımı ve yazılım projelerimi bir araya getiren 15 sayfalık arşiv yayını.'
-      : 'A 15-page archival edition bringing together my musical journey, Neo-Sacred Zikr and QURANIC CONCEPTS, discography, writings and software projects.');
+      ? 'Müzik yolculuğumu, Neo-Sacred Zikr ve QURANIC CONCEPTS çalışmalarımı, diskografimi, yazılarımı ve yazılım projelerimi bir araya getiren 16 sayfalık arşiv yayını.'
+      : 'A 16-page archival edition bringing together my musical journey, Neo-Sacred Zikr and QURANIC CONCEPTS, discography, writings and software projects.');
 ---
 
 <section
@@ -88,7 +88,7 @@ const description = isCompact
           <div class="bk-archive-card-copy">
             <div class="bk-archive-card-top">
               <span class="bk-archive-language">{file.code} / {file.language}</span>
-              <span class="bk-archive-filetype">PDF · 15 {isTr ? 'sayfa' : 'pages'}</span>
+              <span class="bk-archive-filetype">PDF · 16 {isTr ? 'sayfa' : 'pages'}</span>
             </div>
             <h3>{isTr ? file.titleTr : file.titleEn}</h3>
             {!isCompact && <p>{isTr ? file.summaryTr : file.summaryEn}</p>}
@@ -125,8 +125,8 @@ const description = isCompact
     </div>
     <p class="bk-archive-footnote">
       {isTr
-        ? '8 Ekim 2026 · Kaynak bağlantıları içeren, aranabilir sanatçı ve dijital arşiv yayını.'
-        : '8 October 2026 · Searchable, source-linked artist and digital archive publication.'}
+        ? '24 Aralık 2026 · Kaynak bağlantıları içeren, aranabilir sanatçı ve dijital arşiv yayını.'
+        : '24 December 2026 · Searchable, source-linked artist and digital archive publication.'}
     </p>
   </div>
 </section>
