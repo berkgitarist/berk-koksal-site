@@ -1,5 +1,5 @@
 ---
-title: "Göksel Toplum Nedir? Üst Toplum’daki Kavga Nedir?"
+title: "Göksel Toplum Nedir? Üst Toplum’daki Kavga Nedir? — Kuran Ayetleriyle Bir Tefekkür"
 description: >-
   Saffat 37:8 ve Sad 38:69 ayetleri merkezinde Üst Toplum, göksel toplumdaki kavga,
   insanın yaratılışı, Şeytan’ın kibri ve isyanı, tevhid, şahitlik, bilgi,

@@ -26,6 +26,7 @@ reflectionId: "apacik-yol-nedir-12-108"
 primaryVerses:
   - "12:108"
 relatedVerses:
+  - "1:6"
   - "2:32"
   - "2:256"
   - "3:18"

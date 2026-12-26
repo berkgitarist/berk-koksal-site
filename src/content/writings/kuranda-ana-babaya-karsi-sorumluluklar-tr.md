@@ -1,5 +1,5 @@
 ---
-title: "[17:23–24] Kuran’da Ana Babaya Karşı Sorumluluklar: Saygı, Adalet ve Vicdan"
+title: "[17:23–24] Kuran'da Ana Babaya Karşı Sorumluluklarımız: Saygı, Adalet ve Vicdan"
 description: >-
   Kuran'da ana babaya karşı sorumluluklar, saygı,
   adalet, vicdan ve aile ilişkileri üzerine bir tefekkür.

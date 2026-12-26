@@ -23,7 +23,8 @@ featured: true
 draft: false
 author: "Berk KÖKSAL"
 reflectionId: "en-derin-niyet-nedir"
-primaryVerses: []
+primaryVerses:
+  - "4:63"
 relatedVerses:
   - "2:32"
   - "2:224"
@@ -31,7 +32,6 @@ relatedVerses:
   - "2:284"
   - "3:29"
   - "4:62"
-  - "4:63"
   - "4:142"
   - "5:41"
   - "5:89"

@@ -6,7 +6,7 @@ description: >-
   adaleti, kişisel sorumluluğu ve Allah'a dönüşü ele alan
   19 bölümlük Kur'an tefekkürü.
 publishDate: 2026-11-11
-category: "Kur'an Üzerine Düşünceler"
+category: "Quran Reflections"
 language: "tr"
 
 image: "/images/writings/saglam-tovbe-nedir-tr.png"

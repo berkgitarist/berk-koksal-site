@@ -1,5 +1,5 @@
 ---
-title: "What Is the Heavenly Society? What Is the Dispute in the High Society?"
+title: "What Is the Heavenly Society? What Is the Dispute in the High Society? — A Reflection Through Quran Verses"
 description: >-
   A comprehensive reflection centered on As-Saffat 37:8 and Sad 38:69 about the High Society,
   the dispute in the heavenly society, the creation of the human being, Satan's pride and rebellion,

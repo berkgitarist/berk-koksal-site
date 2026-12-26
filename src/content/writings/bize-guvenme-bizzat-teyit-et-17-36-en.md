@@ -1,5 +1,5 @@
 ---
-title: "[17:36] Don't Take Our Word for It: Verify for Yourself — 19 Quran Reflections"
+title: "[17:36] Don't Take Our Word for It: Verify for Yourself — 19 Reflections on Knowledge, Testimony, and Submission"
 description: >-
   Nineteen Quran reflections centered on 17:36: personal verification, hearing, sight, conjecture, truthful speech, equity, consultation, monotheism, and the limits of human authority.
 publishDate: 2026-12-14
