@@ -7,7 +7,9 @@
     "dev": "astro dev --host",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "check:reflections": "node scripts/check-reflections.mjs",
+    "prebuild": "npm run check:reflections"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",

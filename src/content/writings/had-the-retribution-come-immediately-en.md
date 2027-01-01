@@ -526,7 +526,6 @@ Without using hope in mercy as a reason not to change, I want to take the time g
 
 **I want to live the time I have been given not as evidence that I need not change, but without forgetting the value of turning toward what is right.**
 
-![Closing image on the time granted to us, gratitude, and turning toward what is right](/images/writings/azap-hemen-gelseydi3.png)
 
 ## Note
 

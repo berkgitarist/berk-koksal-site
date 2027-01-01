@@ -526,7 +526,6 @@ Merhamet ümidimi değişmemeye gerekçe yapmadan; bana verilen zamanı doğru s
 
 **Bana verilen zamanı, değişmem gerekmediğinin delili olarak değil; doğruya yönelmenin kıymetini unutmadan yaşamak istiyorum.**
 
-![Bize tanınan zaman, minnettarlık ve doğruya yöneliş üzerine sonuç görseli](/images/writings/azap-hemen-gelseydi3.png)
 
 ## Not
 
