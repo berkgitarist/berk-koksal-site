@@ -1262,7 +1262,7 @@ Aşağıdaki alıntılar ayet değildir; kullanıcının sağladığı kaynak ç
 
 Bu notlar çevirmenin açıklaması olarak korunuyor. 49:2'nin doğrudan tarihsel hitabıyla 49:1 ve diğer ayetlerden hareketle bugünkü davranışlarıma yönelttiğim sorular aynı şey değildir. 4:116 ve 39:53–55'in birlikte okunmasında da tövbe imkanını unutmamak gerekir.
 
-Ön araştırmanın tamamı, kaynak bağlantıları, dilsel inceleme ve 98 ayetlik tarama [araştırma dosyasında](./amellerin-bosa-cikmasi-49-2-arastirma-notlari.md) bulunuyor. Burada 3:21 ve 4:111–112, bağlamı tamamlamak amacıyla kaynak JSON'dan ayrıca eklendi. Önceki araştırmanın erişilebilen kaynaklarına dayanıldı; bu yazım aşamasında dış bağlantılar yeniden taranmadı. Bütün literatürün okunduğu ileri sürülmüyor.
+Ön araştırmanın tamamı, kaynak bağlantıları, dilsel inceleme ve 98 ayetlik tarama [araştırma dosyasında](/research/amellerin-bosa-cikmasi-49-2-arastirma-notlari.md) bulunuyor. Burada 3:21 ve 4:111–112, bağlamı tamamlamak amacıyla kaynak JSON'dan ayrıca eklendi. Önceki araştırmanın erişilebilen kaynaklarına dayanıldı; bu yazım aşamasında dış bağlantılar yeniden taranmadı. Bütün literatürün okunduğu ileri sürülmüyor.
 
 ## Sonuç
 

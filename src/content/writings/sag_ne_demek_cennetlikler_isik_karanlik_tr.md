@@ -93,6 +93,40 @@ topics:
 **Tarih:** 02 Ekim 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>56:27’den hareketle “sağ taraftakiler”, kaydın sağ elle alınması ve inananların ışığı arasındaki ilişkiler incelenir. Yazı, sağ ve solu yalnız fiziksel yönler olarak değerlendirmek yerine hesap, aidiyet, rehberlik ve insanın tercihleri bağlamında düşünür. Ayetlerde ışığın TANRI’nın rehberliğiyle ilişkilendirildiği, Şeytan’ın sağdan da yaklaşabildiğinin bildirildiği ve bu nedenle fiziksel sağın kendiliğinden kutsal sayılamayacağı vurgulanır. “Sol eşittir karanlık” gibi ayetlerin açıkça kurmadığı eşitliklerden kaçınılır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:27</strong> — Sağ taraftakiler, sağ tarafta olacaklar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>69:19</strong> — Kaydını sağ eliyle alan kimseye gelince, o diyecek ki, “Gelin kaydımı okuyun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:12</strong> — İnanan erkek ve kadınları, önlerinde ve sağlarına doğru ışıklarını yayarken göreceğin o gün gelecek. Size müjdeler olsun ki, o gün, akan nehirleri bulunan bahçeleriniz olacak. Sonsuza kadar orada kalacaksınız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:257</strong> — TANRI inananların Rabbidir; onları karanlıktan aydınlığa çıkarır. İnkâr edenlere gelince, onların efendileri putlarıdır; onları aydınlıktan karanlığa sokarlar—bunlar Cehennem sakinleri olacaklar; içinde sonsuza dek kalırlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:17</strong> — “Onlara önlerinden, arkalarından, sağlarından ve sollarından yaklaşacağım ve Sen onların çoğunu nankör olarak bulacaksın.”</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 Kuran Cennetlikleri neden “sağ taraftakiler” diye anıyor? Sağ yalnız bir yön müdür, yoksa Ahiret’te kabul edilmiş bir grubun işareti midir? İnananların ışığının “önlerinden ve sağlarına doğru” yayılması, **sağ ile ışık arasında daha derin bir bağ** bulunduğunu mu gösterir? Peki bunun karşısında “sol = karanlık” diyebilir miyiz? Bu yazı, bu soruları ayetlerin izin verdiği sınırlar içinde takip etmeye çalışıyor.

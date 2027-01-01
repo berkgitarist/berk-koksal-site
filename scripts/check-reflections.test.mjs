@@ -28,3 +28,30 @@ test('unclosed summary and invalid reference metadata block',t=>{const f=setup(t
 test('absolute links to own site are checked as local article routes',t=>{const f=setup(t);f.put('example-en.md',fm('en')+summary('en')+'\n[existing](https://www.berkkoksal.com/tr/writings/example-tr/#x)\n[missing](https://berkkoksal.com/writings/missing/)\n[external](https://example.org/writings/missing/)');const r=audit(f.root);assert.equal(r.stats.checkedLocalLinks,2);assert.equal(r.stats.skippedExternal,1);assert.equal(r.issues.filter(x=>x.code==='ARTICLE_LINK_MISSING').length,1);});
 
 test('opposite language prefix produces an actionable warning',t=>{const f=setup(t);f.put('example-en.md',fm('en')+summary('en')+'\n[old link](https://www.berkkoksal.com/writings/example-tr/)');const r=audit(f.root);assert.equal(r.errors,0);assert.ok(r.issues.some(x=>x.code==='ARTICLE_LINK_LANGUAGE_PATH'&&x.message.includes('/tr/writings/example-tr/')));});
+
+
+test('repeated tagged verse quotations do not count as repeated prose',t=>{
+  const f=setup(t);
+  const quote='<blockquote data-verse="2:32" data-language="en"><p lang="en">'+('A long test citation, intentionally repeated in multiple sections. '.repeat(5))+'</p></blockquote>';
+  f.put('example-en.md',fm('en')+summary('en')+'\n'+Array.from({length:6},(_,i)=>`## Section ${i+1}\n\n${quote}`).join('\n\n'));
+  const before=fs.readFileSync(path.join(f.dir,'example-en.md'));
+  const r=audit(f.root);assert.equal(r.errors,0);assert.ok(!codes(r).includes('BODY_REPETITION'));assert.deepEqual(fs.readFileSync(path.join(f.dir,'example-en.md')),before);
+});
+
+test('actual repeated prose remains detectable with verse quotations excluded',t=>{
+  const f=setup(t);
+  const prose='This is a long example of original prose used to ensure the repetition detector still notices duplicated article content after the filtering change. It must not be hidden by valid verse citations. '.repeat(2);
+  const quote='<blockquote data-verse="2:32"><p>'+('A long example quotation. '.repeat(10))+'</p></blockquote>';
+  f.put('example-en.md',fm('en')+summary('en')+'\n'+Array.from({length:6},(_,i)=>`## Section ${i+1}\n\n${prose}\n\n${quote}`).join('\n\n'));
+  assert.ok(codes(audit(f.root)).includes('BODY_REPETITION'));
+});
+
+test('ordinary or incorrectly tagged blockquotes are not silently excluded',t=>{
+  const f=setup(t);
+  const quote='<blockquote data-verse="2:999"><p>'+('A long ordinary quotation with an invalid verse label. '.repeat(6))+'</p></blockquote>';
+  f.put('example-en.md',fm('en')+summary('en')+'\n'+Array.from({length:6},(_,i)=>`## Section ${i+1}\n\n${quote}`).join('\n\n'));
+  assert.ok(codes(audit(f.root)).includes('BODY_REPETITION'));
+});
+
+
+test('public research notes are checked without adding articles',t=>{const f=setup(t);const research=path.join(f.root,'public/research');fs.mkdirSync(research);const url='/research/notes.md';for(const lang of ['tr','en'])f.put('example-'+lang+'.md',fm(lang)+summary(lang)+'\n[Research]('+url+')\n');let r=audit(f.root);assert.equal(r.errors,0);assert.equal(r.issues.filter(x=>x.code==='LOCAL_LINK_SUSPECT').length,2);fs.writeFileSync(path.join(research,'notes.md'),'# Research notes');r=audit(f.root);assert.equal(r.errors,0);assert.equal(r.warnings,0);assert.equal(r.stats.paired,1);assert.equal(r.stats.files,2);assert.equal(r.stats.checkedLocalLinks,2);});

@@ -67,6 +67,40 @@ topics:
 **Tarih: 26 Eylül 2026**  
 **Yer: Mersin**
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>2:165 merkezindeki tefekkür, TANRI’yı en çok sevmek ile yaratılmış hiçbir şeyi sevmemek arasındaki farkı inceler. Eşe, aileye ve insanlara duyulan sevginin kendiliğinden putlaştırma olmadığı; tehlikenin bu sevgiyi TANRI’ya rakip bir bağlılığa dönüştürmekte bulunduğu üzerinde durulur. Sevginin sıralaması, sevdiğimiz şeyden verebilmek, şefkat ve hayatın bütünüyle kime adandığı ilgili ayetlerle düşünülür. Yazının ana sorusu, bir sevgi veya bağlılık uğruna hakikatten ve TANRI’ya teslimiyetten vazgeçip geçmediğimizdir.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:165</strong> — Ne var ki, bazı insanlar TANRI’ya rakip putlar edinirler ve onları sanki TANRI’ymış gibi severler. İnananlar ise en çok TANRI’yı severler. Haddi aşanlar azabı gördükleri zaman kendilerini bir görebilselerdi! O zaman tüm gücün yalnızca TANRI’ya ait olduğunun ve TANRI’nın azabının dehşet verici olduğunun farkına varacaklar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>30:21</strong> — O’nun kanıtları arasındadır ki O birbirinizle huzur ve gönül ferahlığı bulmanız için size aranızdan eşler yarattı ve eşlerinize yönelik kalplerinize sevgi ve ilgi yerleştirdi. Bunda, düşünen insanlar için yeterli kanıtlar vardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:24</strong> — İlan et: “Eğer ebeveynleriniz, evlatlarınız, kardeşleriniz, eşleriniz, aileniz, kazanmış olduğunuz para, kaygı duyduğunuz bir iş ve çok sevdiğiniz evler, size TANRI’dan ve elçisinden** ve de O’nun yolunda çaba sarf etmekten daha sevgili ise o zaman TANRI hükmünü getirinceye kadar sadece bekleyin.” TANRI kötü insanlara rehberlik etmez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:92</strong> — Sevdiğiniz mallardan bağış yapmadıkça doğruluğu elde edemezsiniz. Her neyi bağış olarak verirseniz, TANRI onun tamamen farkındadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:162</strong> — De ki: “İletişim Dualarım (Namazım), tapınma uygulamalarım, hayatım ve ölümüm; hepsi mutlak şekilde yalnızca kâinatın Rabbi TANRI’ya adanmıştır.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 Bu yazıda bunun yanına bir soru daha koyuyorum: **TANRI’yı en çok sevmek ne demektir?**
@@ -449,7 +483,7 @@ Bir öğretmeni sevebilirim; onu efendi edinmezsem sınır korunur.
 
 Bir sanat dalını, müziği, çalışmayı, evi veya doğayı sevebilirim; bunların hiçbiri hayatımın mutlak Rabbi haline gelmemeli.
 
-<a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a> yazısında insan otoritesinin TANRI’nın yerine geçmeye başladığı noktayı tartışmıştım. Burada aynı sorun duygusal alanda karşımıza çıkıyor: Birini sevmek, ona TANRI’ya ait olan makamı vermek değildir.
+<a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a> yazısında insan otoritesinin TANRI’nın yerine geçmeye başladığı noktayı tartışmıştım. Burada aynı sorun duygusal alanda karşımıza çıkıyor: Birini sevmek, ona TANRI’ya ait olan makamı vermek değildir.
 
 6:164’ün “efendi olarak TANRI’dan başkasını mı arayayım?” sorusu bu yüzden sevgi tartışmasına da ışık tutuyor.
 
@@ -487,7 +521,7 @@ Benim için soru şu:
 
 Kalbim TANRI ile yetinebiliyor mu?
 
-<a href="https://berkkoksal.com/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Sessiz Zikir: Ses Bittiğinde Hatırlayış Devam Eder mi?</a> yazısında 13:28 üzerinden kalbin TANRI’yı hatırlamakla sevinç duymasını düşünmüştüm. Burada aynı kalbin başka bir sınavını görüyorum: TANRI’nın tek başına anılması bana eksik mi geliyor, yoksa merkezimi toparlıyor mu?
+<a href="https://berkkoksal.com/tr/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Sessiz Zikir: Ses Bittiğinde Hatırlayış Devam Eder mi?</a> yazısında 13:28 üzerinden kalbin TANRI’yı hatırlamakla sevinç duymasını düşünmüştüm. Burada aynı kalbin başka bir sınavını görüyorum: TANRI’nın tek başına anılması bana eksik mi geliyor, yoksa merkezimi toparlıyor mu?
 
 Sevginin tevhidi belki burada belli oluyor.
 

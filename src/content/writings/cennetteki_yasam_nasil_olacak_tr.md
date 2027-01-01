@@ -108,6 +108,45 @@ topics:
 **Tarih:** 01 Ekim 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Bu yazı, Cennet’teki sonsuz yaşamı edilgen bir bekleyiş olarak değil, ayetlerde bildirilen mutlu meşguliyet, birliktelik, esenlik, ikram ve arzular üzerinden düşünür. Yorgunluğun, korkunun, üzüntünün ve ölümün olmadığı bir hayatın nasıl anlaşılabileceğini; yeme, içme ve rızkın dünyadaki zorunluluklarla aynı olup olmadığını sorgular. Şükür, TANRI’yı övme ve insanlar arasındaki huzurlu ilişkiler de tefekkürün parçasıdır. Ayetlerin bildirmediği ayrıntılar hakkında kesin hükümler vermekten kaçınmak gerektiği vurgulanır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:55</strong> — Cennet sakinleri, o gün, mutlu bir biçimde meşgul olacaklar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>50:35</strong> — Orada diledikleri her şeyi elde ederler ve bizde daha fazlası da var.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:58</strong> — En Merhametli bir Rabden esenlik selamları.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>15:48</strong> — Orada asla hiçbir yorgunluk çekmeyecekler; oradan asla çıkarılmayacaklar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>44:56</strong> — Orada—ilk ölümün ötesinde*—ölüm tatmazlar ve O, onları Cehennem azabından esirgemiştir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 ## 1. “Mutlu Bir Biçimde Meşgul”: Cennet Edilgen Bir Bekleyiş mi?

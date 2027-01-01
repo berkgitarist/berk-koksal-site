@@ -351,7 +351,7 @@ Ayetlerde nihai sığınak olarak gösterilen herhangi bir insan değildir. İns
 
 Negatif düşünceler üzerine düşünürken yalnızca zihnimden neyi uzaklaştırmaya çalıştığıma odaklanmak istemiyorum. Yerine ne koyduğum da önemli. Bir korku azalabilir, başka bir belirsizlik başlayabilir. Hayatta kontrol edemediğim olayların hiç bitmeyeceğini biliyorum.
 
-13:28 benim dikkatimi korkuların kendisinden başka bir merkeze taşıyor: TANRI’yı hatırlamaya. Daha önce yazdığım <a href="https://berkkoksal.com/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Sessiz Zikir: Ses Bittiğinde Hatırlayış Devam Eder mi?</a> başlıklı tefekkürde de şunu sormuştum: Ses sustuğunda TANRI’yı hatırlamak devam ediyor mu?
+13:28 benim dikkatimi korkuların kendisinden başka bir merkeze taşıyor: TANRI’yı hatırlamaya. Daha önce yazdığım <a href="https://berkkoksal.com/tr/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Sessiz Zikir: Ses Bittiğinde Hatırlayış Devam Eder mi?</a> başlıklı tefekkürde de şunu sormuştum: Ses sustuğunda TANRI’yı hatırlamak devam ediyor mu?
 
 Bir müzisyen olarak sesin duygusal etkisini biliyorum. Bir melodi insanı sakinleştirebilir; bir eser zorlu bir günün atmosferini değiştirebilir. Fakat 13:28’de anlatılan kalp sevincini müziğe veya başka bir dış uyarana indirgemek istemiyorum. Ayet sevincin kaynağını TANRI’yı hatırlamakla ilişkilendiriyor. Müzik biter, topluluk dağılır, insan yalnız kalır. Peki hatırlama sürüyor mu?
 
@@ -371,7 +371,7 @@ Buradan TANRI’yı hatırlayan insanın hiçbir üzüntü veya kaygı yaşamaya
 
 Ayetin bağlamında TANRI’nın yanında edinilen putlarla korkutulma var. Bu yüzden bütün korkuların gerçek dışı olduğunu söylemek için kullanamam. Asıl soru hangi gücü nihai kabul ettiğim. Bir insanı, bir mevkiyi, bir imkanı veya kendi planımı kaybetme düşüncesi tüm dünyamın yıkılması gibi görünüyorsa, verdiğim değeri yeniden sorgulamam gerekir.
 
-Daha önceki <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a> yazımda da benliğin kendi ölçüsünü mutlaklaştırma tehlikesini düşünmüştüm. Burada benzer bir sınav görüyorum: İnsan bazen dışarıdaki bir gücü değil, kendi korkusunu olduğundan büyük bir otoriteye dönüştürüyor.
+Daha önceki <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a> yazımda da benliğin kendi ölçüsünü mutlaklaştırma tehlikesini düşünmüştüm. Burada benzer bir sınav görüyorum: İnsan bazen dışarıdaki bir gücü değil, kendi korkusunu olduğundan büyük bir otoriteye dönüştürüyor.
 
 **Ben TANRI’nın yeterliliğini kabul ediyor muyum, yoksa korktuğum şeylere O’nun yanında bağımsız bir güç mü veriyorum?** Bu soruyu başkalarını yargılamak için değil, kendi güvenimin yönünü anlamak için soruyorum.
 

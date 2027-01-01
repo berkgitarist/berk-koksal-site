@@ -72,6 +72,40 @@ topics:
 **Tarih:** 31 Temmuz 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>7:172 ve 36:60–61 merkezinde insanlığın şahitliği, şeytana kulluk etmeme ve yalnız TANRI’ya kulluk etme antlaşmasının anlamı incelenir. Yazı, bu şahitliğin kesin zamanı ve mekânı hakkında ayetlerin vermediği ayrıntıları ileri sürmekten kaçınır; insanlığın temel antlaşmasını İsrailoğulları ve peygamberlerle yapılan özel antlaşmalardan ayırır. Antlaşmaya sadakatin yalnız geçmişte verilmiş bir söz değil, bugün adalet, dürüstlük, sabır, ibadet ve verilen sözlerin tutulmasıyla görünür olan bir sorumluluk olduğu üzerinde durulur.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:172</strong> — Hani Rabbin Âdem’in soyundan gelenlerin tümünü toplamış ve onlara kendileri için şahitlik ettirmişti: “Ben sizin Rabbinizim değil mi?” Hepsi de “Evet. Biz şahitlik ediyoruz” dediler. Böylece, Diriliş Günü’nde “Biz bunun farkında değildik” diyemezsiniz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:60</strong> — Ey Âdemoğulları, şeytana tapmayacaksınız diye sizinle antlaşma yapmadım mı? Sizin en azılı düşmanınız odur diye?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:61</strong> — Ve yalnızca Bana tapın diye? Doğru yol budur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>13:20</strong> — Onlar, TANRI’ya verdikleri sözlerini yerine getiren ve antlaşmayı ihlal etmeyen kimselerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:34</strong> — Olgunluğa ulaşıncaya kadar kendi iyiliklerine olması dışında yetimlerin parasına dokunmayın. Antlaşmalarınızı yerine getirin, zira bir antlaşma büyük bir sorumluluktur.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 “TANRI’yla yapılan antlaşma” denildiğinde ilk soru doğal olarak şudur: **Biz neye söz verdik?** İkinci soru daha da zor: **Bu söz ne zaman verildi?**

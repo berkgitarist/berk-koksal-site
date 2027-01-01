@@ -96,6 +96,45 @@ topics:
 
 **Location:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>The mention of people and stones as the fuel of Hell in 2:24 raises the question of whether stones bear moral responsibility. The crumbling mountain in the story of Moses, the transformation of the earth, idols and verses concerning GOD’s presence are examined through possible interpretations rather than asserted as established knowledge. The article then turns to the development of the self, hardened hearts, locked minds, tradition and ego. Its central reflection is not to assign guilt to stones, but to ask how human beings carry their responsibility and whether their own minds become hardened against truth.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:24</strong> — If you cannot do this—and you can never do this—then beware of the Hellfire, whose fuel is people and stones; it awaits the disbelievers.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:143</strong> — When Moses came at our appointed time and his Lord spoke with him, he said, “My Lord, allow me to look and see You.” He said, “You cannot see Me. Look at that mountain; if it stays in its place, then you can see Me.” Then his Lord revealed Himself to the mountain, causing it to crumble and disintegrate. Moses fell unconscious. When he came to, he said, “Be You glorified. I repent to You, and I am the most convinced believer.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>14:48</strong> — The day will come when this earth will be substituted with a new earth, and also the heavens, and everyone will be brought before GOD, the One, the Supreme.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>91:9</strong> — Successful is the one who redeems it.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:74</strong> — Yet your hearts hardened like rocks, or even harder. For there are rocks from which rivers gush forth. Some crack and yield gentle streams, and other rocks shrink out of deep reverence for GOD. GOD is never unaware of anything you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>47:24</strong> — Why do they not study the Quran carefully? Do they have locks on their minds?</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The central purpose of this article is to think about the verses together with other related verses, and to express sincerely and deeply what bearing witness to the oneness of GOD means in human life in terms of knowledge, justice, truthfulness, and submission.
 
 **Peace. Peace be upon you.**

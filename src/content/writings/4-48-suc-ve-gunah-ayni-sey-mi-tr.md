@@ -177,7 +177,7 @@ Bazen bir insan için “suç işledi” dediğimizde aklımıza mahkeme gelir; 
 
 Bu soru yalnız dil meselesi değil. Eğer bir yanlışı yalnız toplumun cezalandırdığı davranışlara indirgersem, kimsenin görmediği haksızlığı önemsizleştirebilirim. Eğer her günah dediğim şeyi insanların cezalandırması gereken bir suç gibi görürsem, bu kez başkasının vicdanına ve inancına hükmetme tehlikesi doğabilir. İncelediğim ayetlerde ikisine de kolayca izin veren bir sonuç görmek istemiyorum.
 
-Daha önce <a href="https://berkkoksal.com/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında, kelimeyi bulmakla anlamı kavramak arasındaki mesafeyi düşünmüştüm. Bu makalede o mesafenin tam ortasındayım. Bir çeviri tercihi bana araştırma sorusu verebilir; fakat henüz bütün cevabı vermez.
+Daha önce <a href="https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında, kelimeyi bulmakla anlamı kavramak arasındaki mesafeyi düşünmüştüm. Bu makalede o mesafenin tam ortasındayım. Bir çeviri tercihi bana araştırma sorusu verebilir; fakat henüz bütün cevabı vermez.
 
 Burada amacım, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI'nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini anlamaya çalışmak. Bir insanın suçlu veya günahkar olduğuna dair son hükmü vermek yerine, önce kelimeyi, sonra eylemi, ardından kendi sorumluluğumu araştıracağım.
 
@@ -499,7 +499,7 @@ Ayet referansları: 6:164, 4:111.
 
 Bazen yalnız bir kelimeyi Türkçede bulunca ayetin tamamını bulmuş gibi hissedebilirim. Bir tarafta “suç” yazıyor, diğer tarafta “günah”; sonra bunları birer otorite mührüne çevirme isteği doğuyor. Oysa cümleyi, bağlamı ve ilgili ayetleri incelemekten vazgeçersem, araştırmadan çok seçtiğim sonucu savunmuş olurum.
 
-Daha önce <a href="https://berkkoksal.com/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında arama sonucuyla anlam arasındaki farkı düşünmüştüm. Burada aynı sorumluluk daha hassas: Metinde olmayan bir yasak veya bağışlanma garantisi ilan etmemek. Yalnız TANRI adına konuşurken değil, TANRI adına konuştuğumu söylerken de dikkatli olmalıyım.
+Daha önce <a href="https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında arama sonucuyla anlam arasındaki farkı düşünmüştüm. Burada aynı sorumluluk daha hassas: Metinde olmayan bir yasak veya bağışlanma garantisi ilan etmemek. Yalnız TANRI adına konuşurken değil, TANRI adına konuştuğumu söylerken de dikkatli olmalıyım.
 
 Ayet referansları: 17:36, 16:116.
 
@@ -517,7 +517,7 @@ Ayet referansları: 17:36, 16:116.
 
 Benim için “suç” ve “günah” karşılaştırmasının sonunda kalan şey yeni bir sözcük cetveli değil. Bir yanlışın TANRI katındaki hesabını yalnız yasal bir başlıkla ölçemem. Birini haksız yere suçladıysam bunu düzeltecek cesareti göstermeliyim; bir hakkı aldıysam iade etmenin yollarını aramalıyım; kendimi büyük gördüysem yeniden düşünmeliyim. Bu pratik sorular, okuduğum ayetlerin sorumluluk alanıyla ilişkilidir.
 
-Daha önce <a href="https://berkkoksal.com/writings/taslarin-sucu-ne-cehennem-daglar-nefsin-gelisimi-taslasan-zihin/" target="_blank" rel="noopener noreferrer">Taşların Suçu Ne?</a> başlığıyla bir kelimenin çağrışımlarını araştırırken de aynı sınırı gözetmeye çalışmıştım: Bir tefekkür ihtimali, kesin bir ayet hükmüne dönüşmemeli. Burada vardığım nokta şu: Kelimeleri titizlikle ayırmak değerlidir; fakat insanı kurtaracak bir öz savunma oyununa dönüştürülürse kelime bilgisi bile kişinin önüne perde çekebilir.
+Daha önce <a href="https://berkkoksal.com/tr/writings/taslarin-sucu-ne-cehennem-daglar-nefsin-gelisimi-taslasan-zihin/" target="_blank" rel="noopener noreferrer">Taşların Suçu Ne?</a> başlığıyla bir kelimenin çağrışımlarını araştırırken de aynı sınırı gözetmeye çalışmıştım: Bir tefekkür ihtimali, kesin bir ayet hükmüne dönüşmemeli. Burada vardığım nokta şu: Kelimeleri titizlikle ayırmak değerlidir; fakat insanı kurtaracak bir öz savunma oyununa dönüştürülürse kelime bilgisi bile kişinin önüne perde çekebilir.
 
 Ayet referansları: 18:49, 25:70.
 

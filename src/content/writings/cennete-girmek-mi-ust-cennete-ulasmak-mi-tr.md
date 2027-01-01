@@ -560,7 +560,7 @@ TANRI'ya yakın olmayı isterken O'na rakipler üretmek çelişki olur. İnsanla
 
 Yakınlık, burada benim için sahip olunan mülkün miktarından daha derin bir anlama kavuşuyor. Yüceltilmek isteyen bir benliğin değil, TANRI'yı yüceltmek isteyen bir kulun yönelişi beliriyor. İnsanın niyeti kendine gösteriş yapınca bile bozulabilir. Bundan dolayı dışarıdan dindar görünen her çabanın içeriğini bildiğimi iddia etmiyorum; kendi içimi de sürekli gözden geçirmem gerekiyor.
 
-Önceki [TANRI'ya Derin Saygı](https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/) yazımda üzerinde durduğum mesele burada geri dönüyor: Derin saygı sadece duygu değil, bir sınırı bilmek. Üst Cennet arzusunun içini dolduracaksa, önce bu dünyadaki sınırlarıma dokunmalı.
+Önceki [TANRI'ya Derin Saygı](https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/) yazımda üzerinde durduğum mesele burada geri dönüyor: Derin saygı sadece duygu değil, bir sınırı bilmek. Üst Cennet arzusunun içini dolduracaksa, önce bu dünyadaki sınırlarıma dokunmalı.
 
 **Ayet bağlantıları:** 79:40, 79:41, 98:8.
 

@@ -96,6 +96,40 @@ topics:
 **Date:** 24 August 2026  
 **Location:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>The expressions “High Society” and its dispute in 37:8 and 38:69 are considered in the context of human creation, the angels’ knowledge and Satan’s prideful rebellion. The article emphasizes respecting the limits of what revelation discloses about the unseen and not presenting the unknown as established knowledge. It asks how the claim “I am better than him” relates to placing one’s own measure above GOD’s command. Knowledge, justice, truthfulness, verification and submission are the main themes this account raises for human choices today.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>37:8</strong> — They cannot spy on the High Society; they get bombarded from every side.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:69</strong> — “I had no knowledge previously, about the feud in the High Society.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:76</strong> — He said, “I am better than he; You created me from fire and created him from clay.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:32</strong> — They said, “Be You glorified. We have no knowledge except that which You have taught us. You are the Omniscient, Most Wise.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — GOD bears witness that there is no god except Him, and so do the angels and those who possess knowledge. Truthfully and equitably, He is the absolute god; there is no god except Him, the Almighty, Most Wise.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The primary aim of this article is to consider the verses together with other related verses and to express, in a sincere and profound way, what bearing witness to the oneness of GOD means in human life in terms of knowledge, justice, truthfulness, and submission.
 
 The subject I ask about as the “heavenly society” appears in the text of the verses as the “High Society.” At first, human curiosity begins working very quickly: Who belongs to it? What happened there? What was the dispute about? What does any of this have to do with my life on earth? Yet as I move closer to the subject, I feel that the real test is not merely acquiring information about the unseen. There is a more fundamental question: **Can I be content with knowing only what has been disclosed to me, or do I fill the gaps with my own mind and then carry those additions as though they were truth?**

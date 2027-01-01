@@ -110,6 +110,40 @@ topics:
 
 **Tarih:** 18.09.2026
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Sibel Yıldırım’ın bu tefekkürü, 2280 yılına ilişkin göksel gün ve saat hesaplarını; ayetlerdeki mevsim, hasat, gün batımı ve ay evresi bağlantılarıyla birlikte ele alır. Yazar, bu yorumlardan 24 Eylül 2280 tarihini ve 19:33 saatini önerir; metinde bunların tahmini olduğu ve kesin tarihi yalnızca TANRI’nın bildiği de belirtilir. Reşad Halife’nin Ek 25’teki başlangıç harfleri ve “Yedi Çift” hesabı ayrı bir kaynak olarak sunulur. Özet, ayet metinleri ile yazarların bunlardan çıkardığı tarih ve saat yorumlarını birbirinden ayırır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>32:5</strong> — Gökten yeryüzüne kadar bütün işler O’nun tarafından kontrol edilir. O’na göre gün, sizin bin yılınıza eş değerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>19:25</strong> — “Eğer bu hurma ağacının gövdesini sallarsan, o senin için olgun hurmalar düşürecektir.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>34:30</strong> — De ki: “Spesifik bir günde spesifik bir vaktiniz vardır ki, onu ne bir saat erteleyebilirsiniz, ne de öne alabilirsiniz.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>19:33</strong> — “Ve doğduğum gün, öldüğüm gün ve yeniden diriltildiğim gün bana esenlik olsun.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:187</strong> — Onlar sana dünyanın sonu (Saat)* hakkında ve onun ne zaman gerçekleşeceğini sorarlar. De ki: “Onun bilgisi Rabbimin katındadır. Onun vaktini yalnızca O vahyeder.* Göklerde ve yeryüzünde, o ağırdır. Aniden olması dışında size gelmeyecektir.”** Onlar sana sanki onun kontrolü sendeymiş gibi sorarlar. De ki: “Onun bilgisi TANRI’nın katındadır,” fakat insanların çoğu bilmez.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 <div class="article-doomsday-clock">
 <span class="article-doomsday-clock__glow" aria-hidden="true"></span>
 <div class="article-doomsday-clock__topline">

@@ -63,6 +63,40 @@ topics:
 **Tarih:** 06 Ekim 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Bu tefekkür, 4:59’daki “aranızdan sorumlular” ifadesini tek bir unvana indirgemeden, emanet, adalet ve mesele hakkında bilgi sahibi olmak üzerinden inceler. İnsanlara verilen görev ve yetkinin sınırsız olmadığı; ihtilafların TANRI’ya ve elçiye geri döndürülmesi gerektiği vurgulanır. Sorumlu olmak veya bir sorumluya itaat etmek, kişinin kendi ahlaki yükümlülüğünü ortadan kaldırmaz. Yazı, insanları TANRI’nın yanında son otoriteye dönüştürmeden, kendi aleyhine bile adaleti gözetmenin önemini sorgular.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:59</strong> — Ey inananlar, TANRI’ya itaat edin ve elçiye ve aranızdan sorumlulara itaat edin. Herhangi bir meselede ihtilafa düşerseniz, onu TANRI’ya ve elçiye havale edin, eğer TANRI’ya ve Son Gün’e gerçekten inanıyorsanız. Bu sizin için daha iyidir ve size en iyi çözümü sağlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:58</strong> — TANRI size, insanların size emanet ettiği her şeyi geri vermenizi emreder. Eğer insanlar arasında hüküm verirseniz, adil bir şekilde hüküm vereceksiniz. Gerçekten de en iyi aydınlatma, TANRI’nın size önerdiğidir. TANRI İşitendir, Görendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:83</strong> — Güvenliği etkileyen bir söylenti önlerine geldiğinde onu yayarlar. Eğer onu elçiye ve aralarındaki sorumlulara havale etselerdi, bu meselelerden anlayanlar onları bilgilendirirdi. TANRI’nın size yönelik lütfu ve merhameti olmasaydı, pek azınız hariç şeytanı takip etmiş olacaktınız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>24:54</strong> — De ki: “TANRI’ya itaat edin ve elçiye itaat edin.” Eğer reddederlerse, o zaman o kendi yükümlülüklerinden sorumludur, siz de kendi yükümlülüklerinizden sorumlusunuz. Eğer ona itaat ederseniz rehberlik edilirsiniz. Elçinin tek görevi (mesajı) iletmektir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 Nisa 4:59’u her okuduğumda zihnimde aynı soru beliriyor: **“Aranızdan sorumlular” kim?**
@@ -185,7 +219,7 @@ Elçiye itaatin ağırlığı elçinin kişisel benliğinden gelmiyor; ayet onu 
 
 Ayetin ikinci cümlesi de aynı derecede önemli: Elçi insanların bekçisi olarak gönderilmemiş. Bu, dini otoritenin insan vicdanını ele geçirmek olmadığını düşündürüyor. Elçi bile insanların üzerinde böyle bir sahiplik taşımıyorsa, başka bir insanın kendisini başkalarının imanının sahibi gibi görmesi daha da sorunlu hale gelir.
 
-Daha önce <a href="https://berkkoksal.com/writings/elci-kurandir-kuran-yasayan-elcidir/" target="_blank" rel="noopener noreferrer">Elçi Kuran'dır, Kuran Yaşayan Elçidir</a> başlıklı yazımda elçilik işlevi, indirilen mesaj ve mesajı taşıyan kişi arasındaki ilişki üzerinde düşünmüştüm. Buradaki soru aynı sınırın başka bir yüzünü açıyor: Mesajı taşıyan ile mesajın gerçek Sahibinin arasındaki çizgiyi koruyabiliyor muyuz?
+Daha önce <a href="https://berkkoksal.com/tr/writings/elci-kurandir-kuran-yasayan-elcidir/" target="_blank" rel="noopener noreferrer">Elçi Kuran'dır, Kuran Yaşayan Elçidir</a> başlıklı yazımda elçilik işlevi, indirilen mesaj ve mesajı taşıyan kişi arasındaki ilişki üzerinde düşünmüştüm. Buradaki soru aynı sınırın başka bir yüzünü açıyor: Mesajı taşıyan ile mesajın gerçek Sahibinin arasındaki çizgiyi koruyabiliyor muyuz?
 
 Sorumlu olmak insanlara sahip olmak değildir.
 
@@ -277,7 +311,7 @@ Sorumluluk ile dini egemenlik aynı şey değildir.
 
 49:1 bu kaçış yolunu kapatıyor. Sorun yalnız başkalarının görüşünü TANRI’nın önüne geçirmek değil; kendi görüşümü de O’nun ve elçisinin önüne geçirmemek.
 
-Daha önce <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a> yazısında, insanın kendi fikrini mutlaklaştırmasının daha sessiz bir sınır aşımı olabileceğini düşünmüştüm. 4:59 aynı tehlikeyi otorite ilişkisine taşıyor.
+Daha önce <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a> yazısında, insanın kendi fikrini mutlaklaştırmasının daha sessiz bir sınır aşımı olabileceğini düşünmüştüm. 4:59 aynı tehlikeyi otorite ilişkisine taşıyor.
 
 Sorumluları putlaştırma; fakat kendini de putlaştırma. İhtilafta geri dön. Ölçüyü tekrar TANRI’ya taşı.
 

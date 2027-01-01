@@ -74,6 +74,45 @@ topics:
 
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>ZIKR RAP üzerinden sanatçının sözü, dinleyicinin yönü ve söz ile eylem arasındaki tutarlılık sorgulanır. Şiir ve rapin yalnızca dini kelimeler içermesi onları kendiliğinden doğru veya güvenilir kılmaz; sanatçının neye çağırdığı ve sözünün hayatıyla nasıl örtüştüğü önemlidir. Hak savunusu ile öfke, doğru sözlülük ile gösteriş ve zikir ile kişisel yüceltilme arasındaki sınırlar ele alınır. Yazar, mikrofonun ve sanatın insanı kendisine değil TANRI’yı hatırlamaya yöneltip yöneltmediğini kendi üretimi açısından da sorgular.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:224</strong> — Şairlere gelince, onlar sadece sapmışlar tarafından takip edilirler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:225</strong> — Onların sadakatinin duruma göre değiştiğini görmüyor musun?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:226</strong> — Ve yapıyor olmadıkları şeyleri söylediklerini?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:227</strong> — Muaf tutulanlar, inanan ve doğru bir hayat sürenler, TANRI’yı sık sık ananlar ve haklarını savunan kimselerdir. Şüphesiz, haddi aşanlar nihai varış noktalarının ne olduğunu öğrenecekler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>33:70</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve sadece doğru söz söyleyin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:53</strong> — Benim kullarıma, birbirlerine mümkün olan en iyi biçimde davranmalarını söyle; zira şeytan daima onların arasını açmayı deneyecektir. Şüphesiz, şeytan insanın en azılı düşmanıdır.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 ![Başlık ](/images/writings/mikrofon-kimi-yuceltiyor2.png)
 
 ### Ayet

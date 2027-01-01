@@ -102,6 +102,40 @@ topics:
 **Tarih:** 21 Ekim 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>35:36 merkezindeki bu tefekkür, Cehennem’de ölümün bir çıkış olmamasını, acının ve pişmanlığın sürekliliğini ve kaçış girişimlerinin sonuçsuz kalmasını ilgili ayetlerle ele alır. Dünya hayatındaki servet, güç, liderler ve dostlukların hesap gününde kişiyi sorumluluktan kurtaramayacağı üzerinde durulur. Yazı, geç kalmış itirafları ve yeniden dönme isteğini bugün sahip olunan düşünme, dinleme ve tövbe fırsatlarıyla karşılaştırır. Amaç, Cehennem hakkında ayetlerin bildirmediği ayrıntıları üretmek değil, kendi hayatımızdaki tercihlerin ağırlığını düşünmektir.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:36</strong> — İnkâr edenlere gelince, Cehennemin ateşini üzerlerine çekmişlerdir; orada ne ölüm onları sona erdirir, ne de azap onlar için hafifletilir. Biz nankörlere işte böyle karşılık veririz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:74</strong> — Kim Rabbine suçlu olarak gelirse, içinde asla ölmeyeceği, diri de kalmayacağı Cehennemi üzerine çeker.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:22</strong> — Her ne zaman böylesi sefaletten çıkmaya çalışsalar, zorla içine geri sokulacaklar: “Yanmanın şiddetli ızdırabını tadın.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:10</strong> — Ayrıca derler ki, “Eğer işitmiş ya da anlamış olsaydık, Cehennem sakinleri arasında olmazdık!”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:44</strong> — “Fakirleri doyurmadık.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 ## 1. Ölümün Bitirmediği Bir Varoluş: Cehennemde “Yaşam” Ne Demek?

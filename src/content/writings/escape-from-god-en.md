@@ -73,6 +73,40 @@ topics:
 **Date: September 26, 2026**  
 **Place: Mersin**
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>The article considers whether escape from GOD is possible through the contrast between 72:12 and 51:50: instead of fleeing from GOD, take refuge in Him. It distinguishes the existence of intercession from an independent authority to intercede or save apart from GOD. Other beings, religious leaders and personal desires cannot override GOD’s judgment, nor can individual accountability be transferred to another. The reflection points toward submission to GOD rather than seeking salvation in another authority.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>72:12</strong> — “ ‘We knew full well that we can never run away from GOD on Earth; we can never run away and escape.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:50</strong> — You shall escape to GOD. I am sent by Him to you as a manifest warner.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:44</strong> — Say,  “All  intercession  belongs  to GOD.”  To  Him  belongs  all  sovereignty  of  the  heavens  and the earth,  then  to  Him  you  will  be returned.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:255</strong> — GOD: there is no other god besides Him, the Living, the Eternal. Never a moment of unawareness or slumber overtakes Him. To Him belongs everything in the heavens and everything on earth. Who could intercede with  Him,  except  in  accordance with His will? He knows their past, and their future. No one attains any knowledge, except as He wills. His dominion encompasses the heavens and the earth, and ruling them never burdens Him. He is the Most High, the Great.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:164</strong> — Say,  “Shall  I  seek  other  than  GOD as a lord, when He is the Lord of all things?  No  soul  benefits  except from  its  own  works,  and  none  bears the  burden  of  another.  Ultimately, you  return  to  your  Lord,  then  He informs  you  regarding  all  your  disputes.”</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other related verses and to reflect, sincerely and deeply, on what bearing witness to the oneness of GOD means in human life in terms of knowledge, justice, truthfulness, and submission.
 
 Peace. Peace be upon you.
@@ -209,7 +243,7 @@ Every person has a direction, a choice, and a responsibility.
 
 For that reason, the thought “I have this person behind me” may become a dangerous form of assurance when projected onto the Day of Judgment.
 
-In my earlier article <a href="https://berkkoksal.com/writings/taslarin-sucu-ne-cehennem-daglar-nefsin-gelisimi-taslasan-zihin/" target="_blank" rel="noopener noreferrer">“Taşların Suçu Ne? Cehennem, Dağların Çözülüşü, Nefsin Gelişimi ve Taşlaşan Zihin Üzerine Bir Tefekkür”</a>, I reflected on Hell and responsibility from another direction. Here the question comes before the structure of Hell itself: whom does a person imagine will rescue them from the consequence?
+In my earlier article <a href="https://berkkoksal.com/tr/writings/taslarin-sucu-ne-cehennem-daglar-nefsin-gelisimi-taslasan-zihin/" target="_blank" rel="noopener noreferrer">“Taşların Suçu Ne? Cehennem, Dağların Çözülüşü, Nefsin Gelişimi ve Taşlaşan Zihin Üzerine Bir Tefekkür”</a>, I reflected on Hell and responsibility from another direction. Here the question comes before the structure of Hell itself: whom does a person imagine will rescue them from the consequence?
 
 The severity of 2:48 does not call me to despair; it calls me to responsibility. Understanding that another person cannot automatically save me is part of understanding the weight of my own choices.
 
@@ -619,7 +653,7 @@ The problem is not learning from knowledgeable people. The problem is confusing 
 
 If a leader’s word becomes dominant over a verse, I need to stop and think. If the sentence “This person said so, therefore it is true” becomes the end of investigation, I need to think. If I assign to a human being religious powers GOD did not grant merely because of history, tradition, status, or numbers, I need to think.
 
-I also approached the limits of human authority in my earlier article <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">“TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü”</a>.
+I also approached the limits of human authority in my earlier article <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">“TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü”</a>.
 
 The same boundary applies to intercession.
 

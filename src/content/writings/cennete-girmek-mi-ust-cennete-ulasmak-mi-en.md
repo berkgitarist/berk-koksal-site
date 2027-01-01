@@ -560,7 +560,7 @@ Verses 79:40-41 connect reverence for the Lord's majesty and restraint of sinful
 
 Here nearness means something deeper to me than owning a greater amount of provision. It suggests the direction of a servant who wants to glorify GOD rather than glorify the self. Motives can become distorted even while someone appears devout. I cannot see the contents of another person's striving, and I must continue examining my own.
 
-In my earlier reflection on [Deep Reverence for GOD](https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/), I considered reverence as more than a feeling: it is also knowing a boundary. If my longing for the High Heaven is real, it ought to affect how I respect those boundaries now.
+In my earlier reflection on [Deep Reverence for GOD](https://berkkoksal.com/writings/deep-reverence-for-god-ego-disrespect-and-the-inner-reality-of-crossing-the-boundary/), I considered reverence as more than a feeling: it is also knowing a boundary. If my longing for the High Heaven is real, it ought to affect how I respect those boundaries now.
 
 **Verse connections:** 79:40, 79:41, 98:8.
 

@@ -74,6 +74,45 @@ topics:
 
 **Location:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Through ZIKR RAP, the reflection examines the artist’s words, the direction in which listeners are led, and consistency between speech and action. Religious vocabulary alone does not make poetry or rap truthful or trustworthy; what the artist calls people toward and how those words align with life matter. The article considers the boundaries between defending rights and anger, truthful speech and display, remembrance and personal glorification. The author also examines his own work by asking whether the microphone directs people toward himself or toward remembering GOD.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:224</strong> — As for the poets, they are followed only by the strayers.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:225</strong> — Do you not see that their loyalty shifts according to the situation?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:226</strong> — And that they say what they do not do?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>26:227</strong> — Exempted are those who believe and lead a righteous life, remember GOD frequently, and defend their rights. Surely, the transgressors will find out what their ultimate destiny is.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>33:70</strong> — O you who believe, reverence GOD and utter only the correct utterances.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:53</strong> — Tell My servants to treat one another in the best possible manner, for the devil will always try to drive a wedge between them. Surely, the devil is man's most ardent enemy.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 ![Title ](/images/writings/mikrofon-kimi-yuceltiyor2.png)
 
 ### Verse

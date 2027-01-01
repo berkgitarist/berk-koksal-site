@@ -67,6 +67,40 @@ topics:
 **Date:** September 08, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Beginning with 4:63, this reflection explores the distance between stated intentions and the actual direction of the heart. GOD knows what is concealed within, and an outwardly good action may be directed toward reputation, showing off or personal gain. Doing good without expecting reward or thanks, seeking GOD’s pleasure and devoting religion to Him alone are considered measures of sincerity. The article invites us to examine our own deepest direction before judging the motives of others.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:63</strong> — GOD  is  fully  aware  of  their  innermost  intentions.  You  shall  ignore them,  enlighten  them,  and  give  them good  advice  that  may  save  their souls.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:225</strong> — GOD  does  not  hold  you  responsible for  the  mere  utterance  of  oaths;  He holds  you  responsible  for  your  innermost  intentions.  GOD  is  Forgiver, Clement.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:142</strong> — The  hypocrites  think  that  they  are deceiving  GOD,  but  He  is  the  One who  leads  them  on.  When  they  get up  for  the  Contact  Prayer  (Salat), they  get  up  lazily.  That  is  because they  only  show  off  in  front  of  the people,  and  rarely  do  they  think  of GOD.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>76:9</strong> — “We  feed  you  for  the  sake  of  GOD; we  expect  no  reward  from  you,  nor thanks.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:5</strong> — All that was asked of them was to worship  GOD,  devoting  the  religion absolutely  to  Him  alone,  observe the  contact  prayers  (Salat),  and  give the  obligatory  charity  (Zakat).  Such is the perfect religion.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, sincerely and deeply, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 I may think I know why I did something.

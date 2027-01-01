@@ -73,6 +73,40 @@ topics:
 **Tarih: 26 Eylül 2026**  
 **Yer: Mersin**
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Yazı, TANRI’dan kaçıp kurtulmanın mümkün olup olmadığı sorusunu, 72:12 ile 51:50 arasındaki yön farkından hareketle ele alır: TANRI’dan kaçmak yerine O’na sığınmak. Şefaatin varlığı ile TANRI’dan bağımsız bir şefaat ve kurtuluş yetkisi birbirinden ayrılır. Diğer varlıkların, dini liderlerin veya insanın kendi arzularının TANRI’nın hükmünü aşamayacağı, kişisel sorumluluğun başka birine devredilemeyeceği üzerinde durulur. Tefekkürün vardığı yön, kurtuluşu başka bir otoritede aramak yerine TANRI’ya teslim olmaktır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>72:12</strong> — “ ‘Yeryüzünde TANRI’dan asla kaçamayacağımızı gayet iyi anladık; biz asla kaçıp kurtulamayız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:50</strong> — TANRI’ya kaçıp sığının. Ben O’nun tarafından size apaçık bir uyarıcı olarak gönderildim.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:44</strong> — De ki: “Bütün şefaat TANRI’ya aittir.” Göklerin ve yeryüzünün tüm hükümranlığı O’na aittir, sonra siz O’na geri döndürüleceksiniz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:255</strong> — TANRI: O’ndan başka tanrı yoktur, Yaşayandır, Ebedîdir. O’nu asla bir anlık gaflet veya uyuklama ele geçirmez. Göklerdeki her şey ve yeryüzündeki her şey O’na aittir. O’nun iradesine uygun olması dışında kim O’nun katında şefaat edebilir? O onların geçmişini ve geleceğini bilir. O’nun iradesi dışında hiç kimse herhangi bir bilgiye erişemez. O’nun egemenliği gökleri ve yeryüzünü kuşatmıştır ve onları yönetmek O’na asla yük olmaz. O Yücedir, Büyüktür.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:164</strong> — De ki: “Her şeyin Rabbi O iken, efendi olarak TANRI’dan başkasını mı arayayım? Hiçbir nefis, kendi işleri dışında fayda görmez ve hiç kimse başkasının yükünü yüklenmez. En nihayetinde Rabbinize geri dönersiniz, ardından O, bütün ihtilaflarınıza dair sizi bilgilendirir.”</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 Esenlikler. Esenlik üzerinize olsun.
@@ -209,7 +243,7 @@ Herkesin kendi yönelişi, kendi seçimi ve kendi sorumluluğu var.
 
 Bu nedenle “Benim arkamda şu kişi var” düşüncesi Yargı Günü açısından tehlikeli bir güven duygusuna dönüşebilir.
 
-Cehennem üzerine daha önce kaleme aldığım <a href="https://berkkoksal.com/writings/taslarin-sucu-ne-cehennem-daglar-nefsin-gelisimi-taslasan-zihin/" target="_blank" rel="noopener noreferrer">“Taşların Suçu Ne? Cehennem, Dağların Çözülüşü, Nefsin Gelişimi ve Taşlaşan Zihin Üzerine Bir Tefekkür”</a> yazısında başka bir yönden sorumluluk ve Cehennem ilişkisini düşünmüştüm. Buradaki soru farklıdır: Cehennemin yapısından önce, insanın kendisini sonuçtan kimin kurtaracağını sandığını sorguluyorum.
+Cehennem üzerine daha önce kaleme aldığım <a href="https://berkkoksal.com/tr/writings/taslarin-sucu-ne-cehennem-daglar-nefsin-gelisimi-taslasan-zihin/" target="_blank" rel="noopener noreferrer">“Taşların Suçu Ne? Cehennem, Dağların Çözülüşü, Nefsin Gelişimi ve Taşlaşan Zihin Üzerine Bir Tefekkür”</a> yazısında başka bir yönden sorumluluk ve Cehennem ilişkisini düşünmüştüm. Buradaki soru farklıdır: Cehennemin yapısından önce, insanın kendisini sonuçtan kimin kurtaracağını sandığını sorguluyorum.
 
 2:48’in sertliği beni umutsuzluğa değil, sorumluluğa çağırıyor. Çünkü başkasının beni otomatik olarak kurtaramayacağını anlamak, kendi seçimlerimin ağırlığını anlamaktır.
 
@@ -621,7 +655,7 @@ Bir liderin sözü ayet üzerinde hakim hale geliyorsa, burada durup düşünmek
 
 Bir insana TANRI’nın vermediği dini yetkileri sırf tarih, gelenek, makam veya kalabalık nedeniyle yüklüyorsam düşünmek gerekir.
 
-Bu meseleye daha önce <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">“TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü”</a> yazısında da insan otoritesinin sınırları açısından değinmiştim.
+Bu meseleye daha önce <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">“TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü”</a> yazısında da insan otoritesinin sınırları açısından değinmiştim.
 
 Aynı sınır şefaat konusunda da geçerlidir.
 

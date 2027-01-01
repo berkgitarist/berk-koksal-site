@@ -186,7 +186,12 @@ export function audit(root=process.cwd(),{assets=true}={}){
     else {const key=hash(body.replace(/\s+/g,' ').trim());const same=bodies.get(key)??[];same.push(a);bodies.set(key,same);}
     const narrative=stripCode(body).replace(/<details\b[\s\S]*?<\/details>/gi,' ').replace(/^\s*>.*$/gm,' ');const guessed=likelyLanguage(narrative);
     if(guessed&&['tr','en'].includes(d.language)&&guessed!==d.language)add('warning','LANGUAGE_SUSPECT',name,`Metin ${guessed.toUpperCase()} ağırlıklı görünüyor; language=${d.language}. Elle teyit et.`);
-    const longParagraphs=narrative.split(/\n\s*\n/).map(norm).filter(p=>p.length>=160);
+    // Verse citations can intentionally recur in multiple sections. Exclude
+    // only explicitly marked, valid Quran verse blockquotes from repetition
+    // analysis; leave the prose, original article and all other checks intact.
+    const proseForRepetition=narrative.replace(/(<blockquote\b[^>]*>)[\s\S]*?<\/blockquote\s*>/gi,
+      (block,tag)=>validVerse(attr(tag,'data-verse')??'')?'\n\n':block);
+    const longParagraphs=proseForRepetition.split(/\n\s*\n/).map(norm).filter(p=>p.length>=160);
     const repeated=longParagraphs.length-new Set(longParagraphs).size;
     if(repeated>=4&&repeated>=longParagraphs.length*.15)add('warning','BODY_REPETITION',name,`${repeated} uzun paragraf tekrarlanıyor. Ana metni elle incele.`);
     for(const k of ['primaryVerses','relatedVerses','topics']){
@@ -261,6 +266,7 @@ export function audit(root=process.cwd(),{assets=true}={}){
             else add('error','ARTICLE_LINK_MISSING',a.name,`Makale bağlantısı arşiv rotalarında bulunamadı: ${u}`);
           }
         }
+        else if(u.startsWith('/research/')){checkedLocalLinks++;const st=exactFile(root,path.resolve(pub,'.'+u),caseCache);if(!st.ok)add('warning','LOCAL_LINK_SUSPECT',a.name,`${u} — ${st.reason}; public/research dosyasını kontrol et.`);}
         else if(/^\.{1,2}\//.test(u)&&/\.mdx?$/i.test(u)){checkedLocalLinks++;const st=exactFile(root,path.resolve(path.dirname(a.file),u),caseCache);if(!st.ok)add('warning','LOCAL_LINK_SUSPECT',a.name,`${u} — ${st.reason}; bağlantıyı elle kontrol et.`);}
         else skippedOtherRoutes++;
       }

@@ -67,6 +67,40 @@ topics:
 **Tarih:** 08 Eylül 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>4:63’ten hareketle bu tefekkür, söylenen niyet ile kalbin gerçek yönelimi arasındaki mesafeyi araştırır. TANRI’nın içte gizlenenleri bildiği; görünüşte doğru bir davranışın itibar, gösteriş veya çıkar arayışıyla farklı bir yön kazanabileceği üzerinde durulur. Karşılık ve teşekkür beklemeden iyilik yapmak, TANRI’nın hoşnutluğunu aramak ve dini yalnızca O’na adamak, samimiyetin ölçüleri olarak ele alınır. Yazı, başkalarının niyetini yargılamaktan önce kendi en derindeki yönelimimizi sorgulamaya çağırır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:63</strong> — TANRI onların en içteki niyetlerinin tamamen farkındadır. Sen, onlara aldırış etme, onları aydınlat ve onlara nefislerini kurtarabilecek güzel öğüt ver.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:225</strong> — TANRI sizi yeminlerin kasıtsız söylenişinden sorumlu tutmaz; O sizi en içteki niyetlerinizden sorumlu tutar. TANRI Bağışlayıcıdır, Hoşgörülüdür.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:142</strong> — İkiyüzlüler TANRI’yı aldattıklarını sanırlar, fakat onları oyalayan O’dur. İletişim Duaları (Namazları) için kalktıklarında tembel bir şekilde kalkarlar. Bunun nedeni, onların insanlar önünde sadece gösteriş yapmaları ve TANRI’yı nadiren düşünmeleridir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>76:9</strong> — “Biz sizi TANRI uğrunda yediriyoruz; sizden ne bir ödül bekliyoruz, ne de teşekkür.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:5</strong> — Onlardan tek istenen, dini mutlak şekilde yalnızca O’na adayarak TANRI’ya tapmaları, iletişim dualarını (Namazı) gözetmeleri ve zorunlu bağışı (Zekâtı) vermeleriydi. İşte mükemmel din budur.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 Bir şeyi neden yaptığımı bildiğimi sanabilirim.

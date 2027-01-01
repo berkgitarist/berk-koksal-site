@@ -64,6 +64,40 @@ topics:
 **Date:** 09.08.2026  
 **Location:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Quran applications can make accessing, searching, comparing and researching verses easier, but these functions do not authorize software to issue religious rulings on its own. The reflection examines the responsibility of using the language of halal and haram, the influence of algorithms and interfaces, and personal verification of information. A search returning no results does not establish that the truth is absent, and interpretation must not be confused with revelation. Through Kuranteyit, the author argues that a tool should direct people back to the source rather than to itself, and know when to remain silent.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:33</strong> — Say: “My Lord prohibits only evil deeds, whether obvious or hidden, sins, unjustified aggression, setting up powerless idols beside GOD, and saying about GOD what you do not know.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:116</strong> — You shall not utter lies with your own tongues, saying, “This is lawful, and this is unlawful,” to fabricate lies and attribute them to GOD. Surely, those who fabricate lies and attribute them to GOD will never succeed.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You shall not accept any information, unless you verify it for yourself. I have given you the hearing, the eyesight, and the brain, and you are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:6</strong> — O you who believe, if a wicked person brings any news to you, you shall first investigate, lest you commit injustice towards some people out of ignorance, then become sorry and remorseful for what you have done.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:114</strong> — Shall I seek other than GOD as a source of law, when He has revealed to you this book fully detailed?* Those who received the scripture recognize that it has been truthfully revealed from your Lord. You shall not harbor any doubt.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 ### Verse
 
 > **1:1** —  In the name of GOD, Most Gracious, Most Merciful.*

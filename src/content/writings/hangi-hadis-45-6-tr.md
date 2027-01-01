@@ -368,7 +368,7 @@ Bazen bir konuda ihtiyatlı davranmanın iyi olacağını düşünürüm. Bu ki�
 
 Sorun bir insanı dinlemek değil, onu nereye yerleştirdiğim olabilir. Sevdiğim bir öğretmen yanıldığında onun sözünü düzeltebilir miyim? Kendi yazdığım bir paragrafın yanlış olduğu gösterilirse geri alabilir miyim? Eğer bunu yapamıyorsam, insanları efendi edinme meselesini yalnız dışarıdaki otoritelerin sorunu gibi görmek kolaycılık olur.
 
-Daha önceki <a href="https://berkkoksal.com/writings/elci-kurandir-kuran-yasayan-elcidir/" target="_blank" rel="noopener noreferrer">Elçi Kuran'dır, Kuran Yaşayan Elçidir</a> yazımda mesajla taşıyıcısı arasındaki ilişkiyi düşünmüştüm. Burada da sözün kaynağı ile onu bana öğreten insanı ayırmayı sürdürüyorum. Birine teşekkür edebilirim; ona TANRI'ya ait bir yetki vermek zorunda değilim.
+Daha önceki <a href="https://berkkoksal.com/tr/writings/elci-kurandir-kuran-yasayan-elcidir/" target="_blank" rel="noopener noreferrer">Elçi Kuran'dır, Kuran Yaşayan Elçidir</a> yazımda mesajla taşıyıcısı arasındaki ilişkiyi düşünmüştüm. Burada da sözün kaynağı ile onu bana öğreten insanı ayırmayı sürdürüyorum. Birine teşekkür edebilirim; ona TANRI'ya ait bir yetki vermek zorunda değilim.
 
 **Ayet referansları:** 9:31.
 

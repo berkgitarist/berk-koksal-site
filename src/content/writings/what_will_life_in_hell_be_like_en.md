@@ -102,6 +102,40 @@ topics:
 **Date:** October 21, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Centered on 35:36, this reflection considers the absence of death as an escape from Hell, continuing suffering and regret, and unsuccessful attempts to leave, in light of related verses. It examines why wealth, power, leaders and friendships in this life cannot remove personal accountability on the Day of Judgment. Belated confessions and the desire to return are contrasted with the opportunities to listen, understand and repent that exist today. The aim is not to invent details about Hell beyond the verses, but to reflect on the weight of our own choices.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:36</strong> — As  for  those  who  disbelieve,  they have  incurred  the  fire  of  Hell,  where they  are  never  finished  by  death,  nor is  the  retribution  ever  commuted  for them.  We  thus  requite  the  unappreciative.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:74</strong> — Anyone  who  comes  to  his  Lord guilty  will  incur  Hell,  wherein  he never dies, nor stays alive.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:22</strong> — Whenever  they  try  to  exit  such  misery,  they  will  be  forced  back  in: “Taste the agony of burning.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:10</strong> — They also say, “If we heard or understood, we would not be among the dwellers of Hell!”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:44</strong> — “We did not feed the poor.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, sincerely and deeply, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 ## 1. An Existence Death Does Not End: What Does “Life” in Hell Mean?

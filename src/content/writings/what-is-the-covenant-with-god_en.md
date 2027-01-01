@@ -71,6 +71,40 @@ topics:
 **Date:** July 31, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Centered on 7:172 and 36:60–61, the reflection explores humanity’s testimony, the covenant not to serve the devil and to worship GOD alone. It avoids asserting a precise time or place for that testimony beyond what the verses disclose, and distinguishes humanity’s foundational covenant from the particular covenants involving the Children of Israel and the prophets. Faithfulness to the covenant is considered not merely a promise made in the past, but a present responsibility expressed through justice, honesty, patience, worship and keeping one’s commitments.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:172</strong> — Recall that your Lord summoned all the descendants of Adam, and had them bear witness for themselves: “Am I not your Lord?” They all said, “Yes. We bear witness.” Thus, you cannot say on the Day of Resurrection, “We were not aware of this.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:60</strong> — Did  I  not  covenant  with  you,  O Children of Adam, that you shall not worship the devil? That he is your most ardent enemy?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:61</strong> — And  that  you  shall  worship  Me alone? This is the right path.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>13:20</strong> — They  are  the  ones  who  fulfill  their pledge  to  GOD,  and  do  not  violate the covenant.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:34</strong> — You  shall  not  touch  the  orphans’ money  except  for  their  own  good, until  they  reach  maturity.  You  shall fulfill  your  covenants,  for  a  covenant is a great responsibility.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, sincerely and deeply, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 When we speak about a “covenant with GOD,” the first question is natural: **What exactly did we promise?** The second is more difficult: **When was that promise made?**

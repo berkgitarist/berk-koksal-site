@@ -96,6 +96,40 @@ topics:
 **Tarih:** 24 Ağustos 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>37:8 ve 38:69 ayetlerindeki Üst Toplum ve kavga ifadeleri, insanın yaratılışı, meleklerin bilgisi ve Şeytan’ın kibirle isyanı bağlamında ele alınır. Yazı, görünmeyen hakkında vahyin bildirdiği sınırı korumayı ve bilinmeyeni kesin bilgi gibi sunmamayı vurgular. “Ben ondan daha iyiyim” düşüncesinin, insanın kendi ölçüsünü TANRI’nın buyruğunun önüne geçirmesiyle ilişkisi sorgulanır. Bilgi, adalet, doğru sözlülük, teyit ve teslimiyet, bu kıssanın insanın bugünkü tercihleri açısından düşündürdüğü başlıca konulardır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>37:8</strong> — Onlar Üst Toplum’u gizlice dinleyemezler; her yandan bombardımana tutulurlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:69</strong> — “Üst Toplum’daki kavga hakkında daha önce hiçbir bilgim yoktu.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:76</strong> — Dedi ki: “Ben ondan daha iyiyim; Sen beni ateşten yarattın ve onu çamurdan yarattın.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:32</strong> — Onlar, “Sana yücelik olsun. Senin bize öğrettiğinden başka bizim hiçbir bilgimiz yok. Sen Her Şeyi Bilensin, En Bilgesin.” dediler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 “Göksel toplum” diye sorduğum bu konu, ayet metninde “Üst Toplum” ifadesiyle karşıma çıkıyor. İlk anda insanın merakı çok hızlı çalışıyor: Kimlerden oluşuyor, orada ne oldu, kavga neyin kavgasıydı, bunun benim yeryüzündeki hayatımla ne ilgisi var? Fakat konuya yaklaştıkça asıl sınavın yalnız görünmeyen hakkında bilgi edinmek olmadığını hissediyorum. Daha temel bir soru var: **Bana bildirilen kadarını bilmekle yetinebiliyor muyum, yoksa boşlukları kendi zihnimle doldurup sonra onları hakikat gibi mi taşıyorum?**

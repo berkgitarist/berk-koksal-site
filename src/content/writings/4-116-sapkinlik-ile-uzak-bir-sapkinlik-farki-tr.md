@@ -155,7 +155,7 @@ Bir insan için "sapmış" dediğimizde bile ağır konuşmuş oluruz. "Uzak bir
 
 Bu yazıyı birilerini dışlamak, insanları sınıflandırmak veya en ağır dini sıfatı başkasına yakıştırmak için yazmıyorum. Asıl mesele, benim hangi yöne yürüdüğüm. Kendi kanaatimi rehberliğin yerine koyuyor muyum? Başkalarının hakkını savunurken adaletli miyim? Bir fikrin çok yayılmış olması onu gözümde dokunulmaz kılıyor mu? Yanıldığımı fark ettiğimde geri dönebiliyor muyum?
 
-Daha önce <a href="https://berkkoksal.com/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında arama ile anlama arasındaki farkı; <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı</a> yazısında ise egonun dini otorite arzusuna nasıl karışabildiğini düşünmüştüm. Burada ikisi birleşiyor: Bir kelimeyi bulmak kolay olabilir, ama o kelimeyle insanları mahkum etmeden önce kendi bilgimin sınırını kabul etmek zorundayım.
+Daha önce <a href="https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında arama ile anlama arasındaki farkı; <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı</a> yazısında ise egonun dini otorite arzusuna nasıl karışabildiğini düşünmüştüm. Burada ikisi birleşiyor: Bir kelimeyi bulmak kolay olabilir, ama o kelimeyle insanları mahkum etmeden önce kendi bilgimin sınırını kabul etmek zorundayım.
 
 Amacım, ayetleri birbiriyle konuşturmaya çalışmak; TANRI'nın birliğine şahitliğin bilgi, adalet, doğru sözlülük ve teslimiyet bakımından nasıl bir sorumluluk doğurduğunu anlamak. Bu tefekkürün bir başkasına vereceği hükümden önce bana soracağı soru var: Rehberliğe gerçekten açık mıyım?
 
@@ -421,7 +421,7 @@ Ayet referansları: 4:115, 6:153.
 
 Ayetin tam metnini görmek birinci adım. Öncesini ve sonrasını okumak, benzer ifadeleri Arapça karşılıklarıyla kontrol etmek, tartışmaya başka bir kanıtın ışığını da dahil etmek sonraki adımlar. Bir kelimenin kulağa ağır gelmesi, onu kullanma hakkı vermez. Kişi hakkında verilen hükümle, belirli bir görüşün yanlışlığını tartışmak da aynı şey değildir.
 
-Daha önce <a href="https://berkkoksal.com/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında erişim ile anlam arasındaki mesafeyi ele almıştım. Şimdi mesele daha hassas: Aradığım kelimeyi bulmam, onu bir insanın üstüne yapıştırabileceğim anlamına gelmiyor.
+Daha önce <a href="https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/" target="_blank" rel="noopener noreferrer">Bulmak Başka, Anlamak Başka</a> yazısında erişim ile anlam arasındaki mesafeyi ele almıştım. Şimdi mesele daha hassas: Aradığım kelimeyi bulmam, onu bir insanın üstüne yapıştırabileceğim anlamına gelmiyor.
 
 Ayet referansları: 17:36, 39:18.
 

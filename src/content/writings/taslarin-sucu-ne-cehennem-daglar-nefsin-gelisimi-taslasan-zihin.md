@@ -96,6 +96,45 @@ topics:
 
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>2:24’te insanlarla taşların Cehennem’in yakıtı olarak anılması, taşın ahlaki sorumluluğu olup olmadığı sorusunu gündeme getirir. Musa kıssasında dağın ufalanması, yeryüzünün dönüşümü, putlar ve TANRI’nın huzuruna ilişkin ayetler farklı ihtimaller üzerinden incelenir; bu ihtimaller kesin bilgi olarak ileri sürülmez. Yazı daha sonra nefsin gelişimi, taşlaşmış kalp, kilitli zihin, gelenek ve ego konularına yönelir. Asıl tefekkür, taşlara suç yüklemekten ziyade insanın kendisine verilen sorumluluğu nasıl taşıdığı ve hakikat karşısında kendi zihnini katılaştırıp katılaştırmadığıdır.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:24</strong> — Eğer bunu yapamazsanız — ki bunu asla yapamazsınız da — o hâlde yakıtı insanlar ve taşlar olan, kendisi de inkârcıları bekleyen Cehennem Ateşi’nden sakının.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:143</strong> — Musa, tayin ettiğimiz vakitte gelip Rabbi kendisiyle konuştuğu zaman dedi ki: “Rabbim, Sana bakmama ve Seni görmeme izin ver.” O da, “Beni göremezsin. Şu dağa bak; eğer yerinde durursa o zaman Beni görebilirsin” dedi. Bunun üzerine, Rabbi Kendisini dağa gösterdi ve bu, onun ufalanıp dağılmasına yol açtı. Musa baygın düştü. Kendine geldiğinde dedi ki: “Sana yücelik olsun. Sana tövbe ediyorum ve ben en ikna olmuş inananım.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>14:48</strong> — Bu yeryüzünün yerini yeni bir yeryüzü ve göklerin yerini de yenilerinin alacağı ve herkesin Tek, En Üstün TANRI’nın huzuruna getirileceği o gün gelecek.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>91:9</strong> — Başarılı olan, onu kurtarandır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:74</strong> — Buna rağmen kalpleriniz kaya gibi katılaştı, hatta daha da katı oldu. Zira kayalar vardır, içlerinden ırmaklar fışkırır. Bazıları çatlayarak hafif akıntılar sızdırır ve öteki kayalar da TANRI’ya olan derin saygıdan büzüşür. TANRI yaptığınız hiçbir şeyden asla habersiz değildir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>47:24</strong> — Neden Kuran’ı dikkatlice incelemiyorlar? Zihinleri üzerinde kilitler mi var?</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 **Esenlikler. Esenlik üzerinize olsun.**

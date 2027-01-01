@@ -67,6 +67,40 @@ topics:
 **Date: September 26, 2026**  
 **Place: Mersin**
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Centered on 2:165, this reflection distinguishes loving GOD the most from loving no created thing at all. Love for a spouse, family or other people is not automatically idolatry; the danger lies in turning that love into a rival devotion beside GOD. The ordering of love, giving from what we love, compassion and the dedication of our whole life are considered through related verses. The central question is whether any love or attachment leads us to abandon truth and submission to GOD.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:165</strong> — Yet,  some  people  set  up  idols  to rival  GOD, and love them as if they are  GOD.  Those  who  believe  love GOD  the  most.  If  only  the  transgressors  could  see  themselves  when  they see  the  retribution!  They  will  realize then  that  all  power  belongs  to  GOD alone,  and  that  GOD’s  retribution  is awesome.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>30:21</strong> — Among  His  proofs  is  that  He  created  for  you  spouses  from  among yourselves,  in  order  to  have  tranquility  and  contentment  with  each other,  and  He  placed  in  your  hearts love  and  care  towards  your  spouses. In  this,  there  are  sufficient  proofs for people who think.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:24</strong> — Proclaim:  “If  your  parents,  your children, your siblings, your spouses, your family, the money you have earned, a business you worry about, and the homes you cherish are more beloved to you than GOD and His messenger,** and the striving in His cause, then just wait until GOD brings His judgment.” GOD does not guide the wicked people.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:92</strong> — You  cannot  attain  righteousness until  you  give  to  charity  from  the possessions  you  love.  Whatever  you give  to  charity,  GOD  is  fully  aware thereof.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:162</strong> — Say,  “My  Contact  Prayers  (Salat), my  worship  practices,  my  life  and my  death,  are  all  devoted  absolutely to  GOD  alone,  the  Lord  of  the  universe.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The central purpose of this article is to reflect on the verses together with other related verses, and to consider, with sincerity and depth, what bearing witness to the oneness of GOD means in human life in terms of knowledge, justice, truthfulness, and submission.
 
 Alongside that purpose, I want to place a more intimate question: **What does it actually mean to love GOD the most?**
@@ -409,7 +443,7 @@ I can love a teacher without making the teacher infallible.
 
 I can love art, music, work, home, and nature without allowing any of them to become the absolute purpose of my existence.
 
-In <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">Deep Reverence for GOD: Ego, Disrespect, and the Inner Reality of Crossing the Boundary</a>, I reflected on the boundary at which human authority begins to occupy a place that belongs to GOD. The same danger can appear in emotional life. Love does not authorize me to give a created being GOD's position.
+In <a href="https://berkkoksal.com/writings/deep-reverence-for-god-ego-disrespect-and-the-inner-reality-of-crossing-the-boundary/" target="_blank" rel="noopener noreferrer">Deep Reverence for GOD: Ego, Disrespect, and the Inner Reality of Crossing the Boundary</a>, I reflected on the boundary at which human authority begins to occupy a place that belongs to GOD. The same danger can appear in emotional life. Love does not authorize me to give a created being GOD's position.
 
 My loves may be many.
 
@@ -445,7 +479,7 @@ The personal question is simpler:
 
 Can my heart be content with GOD at the center?
 
-In <a href="https://berkkoksal.com/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Silent Remembrance: Does Remembrance Continue When the Sound Ends?</a>, I reflected on the joy of the heart in remembering GOD. Here I face another test of the same heart: Does GOD's name alone restore the center, or does it feel insufficient?
+In <a href="https://berkkoksal.com/writings/silent-remembrance-does-remembrance-continue-when-the-sound-ends/" target="_blank" rel="noopener noreferrer">Silent Remembrance: Does Remembrance Continue When the Sound Ends?</a>, I reflected on the joy of the heart in remembering GOD. Here I face another test of the same heart: Does GOD's name alone restore the center, or does it feel insufficient?
 
 Verse reference: **39:45**
 

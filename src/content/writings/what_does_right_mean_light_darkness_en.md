@@ -93,6 +93,40 @@ topics:
 **Date:** October 02, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Beginning with 56:27, the article examines the relationship between those on the right, receiving the record in the right hand and the believers’ light. Rather than treating right and left merely as physical directions, it considers them in relation to accountability, belonging, guidance and human choices. Light is associated with GOD’s guidance, and the verses also describe Satan approaching from the right, so physical right cannot automatically be considered sacred. The reflection avoids equations such as “left equals darkness” that the verses do not explicitly establish.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:27</strong> — Those of the right side, will be on the right side.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>69:19</strong> — As  for  the  one  who  receives  his record  with  his  right  hand,  he  will say, “Come read my record.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:12</strong> — The day will come when you see the believing men and women with their lights radiating ahead of them and to their right. Good news is yours that, on that day, you will have gardens with flowing streams. You will abide therein forever. This is the great triumph.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:257</strong> — GOD is Lord of those who believe; He leads them out of darkness into the light. As for those who disbelieve, their lords are their idols; they lead them out of the light into darkness—these  will  be  the  dwellers of Hell; they abide in it forever.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:17</strong> — “I  will  come  to  them  from  before them,  and  from  behind  them,  and from  their  right,  and  from  their  left, and  You  will  find  that  most  of  them are unappreciative.”</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, in a sincere and deep way, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 Why does the Quran describe people of Paradise as those on the right? Is “right” simply a direction, or a sign of an accepted final state? When the believers’ light radiates “ahead of them and to their right,” does that reveal a deeper relationship between **right and light**? And can we then say **left means darkness**? This article follows those questions without claiming more than the verses allow.

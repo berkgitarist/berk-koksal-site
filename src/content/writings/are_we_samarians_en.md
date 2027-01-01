@@ -65,6 +65,40 @@ topics:
 **Date:** September 22, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Through the story of the Samarian, this reflection asks when personal perception becomes religious authority and a means of directing others. An idea is not guaranteed to be true because it appears impressive, is widely accepted, or arises from one’s own intuition. The article emphasizes verification, examining what is said, justice even against oneself, and inviting with wisdom rather than controlling people. Its central question is whether we place our own interpretation ahead of GOD’s guidance.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:85</strong> — He  said,  “We  have  put  your  people to  the  test  after  you  left,  but  the Samarian misled them.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:96</strong> — He  said,  “I  saw  what  they  could  not see.  I  grabbed  a  fistful  (of  dust)  from the  place  where  the  messenger stood,  and  used  it  (to  mix  into  the golden  calf).  This  is  what  my  mind inspired me to do.”*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, in a sincere and deep way, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 The question of this article is not only what the Samarian did. The harder question is this: **Do I place my own perception, interpretation, or religious opinion ahead of GOD’s guidance—and then direct the people around me according to it?**

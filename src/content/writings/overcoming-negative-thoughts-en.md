@@ -351,7 +351,7 @@ These verses do not identify another human being as my final refuge. They turn m
 
 As I think about negative thoughts, I do not want to focus only on what should leave my mind. What takes its place matters too. One fear may diminish while another uncertainty begins. The events beyond my control will not simply come to an end.
 
-Verse 13:28 directs my attention from the fears themselves to remembering GOD. In my earlier Turkish reflection, <a href="https://berkkoksal.com/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Silent Remembrance: Does It Continue After the Sound Ends?</a>, I explored a related question: when sound disappears, does remembrance continue?
+Verse 13:28 directs my attention from the fears themselves to remembering GOD. In my earlier Turkish reflection, <a href="https://berkkoksal.com/tr/writings/sessiz-zikir-ses-bittiginde-hatirlayis-devam-eder-mi/" target="_blank" rel="noopener noreferrer">Silent Remembrance: Does It Continue After the Sound Ends?</a>, I explored a related question: when sound disappears, does remembrance continue?
 
 As a musician, I know that sound can affect emotion. A melody may soothe someone, and a piece of music can change the atmosphere of a difficult day. But I do not want to reduce the rejoicing described in 13:28 to music or any other external stimulus. The verse connects that joy to remembering GOD. Music ends, people disperse, and a person may be alone. Does remembrance remain?
 
@@ -371,7 +371,7 @@ The question in 39:36 unsettles me. I say I trust GOD, yet I can see how large c
 
 The verse speaks specifically of being frightened with idols set up beside GOD. I should not use it to claim that every fear is imaginary. The deeper issue is what I regard as ultimate. If losing a person, position, resource, or carefully constructed plan appears to mean that my entire world must collapse, I need to examine the authority I have given that thing.
 
-In an earlier Turkish reflection, <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">Deep Reverence for GOD: Ego, Disrespect, and Crossing the Boundary</a>, I considered the danger of making the self an absolute measure. I find a related trial here. At times, it is not an external authority I magnify beyond its place; it is my own fear.
+In an earlier Turkish reflection, <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">Deep Reverence for GOD: Ego, Disrespect, and Crossing the Boundary</a>, I considered the danger of making the self an absolute measure. I find a related trial here. At times, it is not an external authority I magnify beyond its place; it is my own fear.
 
 **Do I recognize GOD’s sufficiency, or do I grant an independent sovereignty to whatever frightens me?** I ask that question to examine myself, not to pronounce judgment upon anyone else.
 

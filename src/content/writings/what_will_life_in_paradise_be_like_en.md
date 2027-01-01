@@ -108,6 +108,45 @@ topics:
 **Date:** October 01, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>This article reflects on eternal life in Paradise not as passive waiting, but through the joyful occupation, companionship, peace, provision and desires described in the verses. It asks how a life without fatigue, fear, sorrow or death might be understood, and whether food, drink and provision have the same necessity as in this world. Gratitude, glorifying GOD and peaceful relationships are also part of the reflection. It emphasizes avoiding definite claims about details the verses do not disclose.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:55</strong> — The dwellers of Paradise will be, on that day, happily busy.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>50:35</strong> — They get anything they wish therein, and we have even more.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:58</strong> — Greetings  of  peace  from  a  Most Merciful Lord.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>15:48</strong> — Never  will  they  suffer  any  fatigue therein;  never  will  they  be  evicted therefrom.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>44:56</strong> — They  do  not  taste  death  therein— beyond  the  first  death*—and  He has  spared  them  the  retribution  of Hell.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, sincerely and deeply, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 ## 1. “Happily Busy”: Is Paradise Passive Stillness?

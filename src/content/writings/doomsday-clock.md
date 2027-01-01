@@ -111,6 +111,40 @@ topics:
 
 **Date:** 18.09.2026
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Sibel Yıldırım’s reflection examines calculations concerning the year 2280 using heavenly days and hours, together with connections drawn from the verses to seasons, harvest, sunset and lunar phases. The author proposes 24 September 2280 and 19:33 as an interpretation; the article also states that these are estimates and that only GOD knows the exact date. Rashad Khalifa’s Appendix 25 calculation involving the Quranic initials and the “Seven Pairs” is presented as a separate source. The summary distinguishes the verse texts from the authors’ interpretations of dates and times.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>32:5</strong> — All matters are controlled by Him, from the heaven to the earth. To Him, a day is equivalent to one thousand of your years.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>19:25</strong> — "If you shake the trunk of this palm tree, it will drop ripe dates for you.*"</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>34:30</strong> — Say, "You have a specific day at a specific time that you cannot delay by one hour, nor advance."</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>19:33</strong> — "And peace be upon me the day I was born, the day I die, and the day I am resurrected alive."</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:187</strong> — They ask you about the end of the world (the Hour),* and when it will come to pass. Say, “The knowledge thereof is with my Lord. Only He reveals its time.* Heavy it is, in the heavens and the earth. It will not come to you except suddenly.”** They ask you as if you are in control thereof. Say, “The knowledge thereof is with GOD,” but most people do not know.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 
 <div class="article-doomsday-clock">
 <span class="article-doomsday-clock__glow" aria-hidden="true"></span>

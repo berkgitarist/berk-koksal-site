@@ -87,7 +87,7 @@ Esenlikler. Esenlik üzerinize olsun.
 
 Bu yazının beni en fazla zorlayan sorusu burada doğuyor: Bir inancı benden önce milyonlarca insanın taşımış olması, o inancı hakikat yapar mı? Bir uygulamanın ailemde nesiller boyunca sürdürülmesi, onun TANRI tarafından yetkilendirildiğinin kanıtı olabilir mi? Yoksa insan, kendisine en yakın olan şeyleri sorgulamakta en çok zorlanan varlık olduğu için, miras aldığı inancı zamanla araştırılmış bilgi sanabilir mi?
 
-Daha önce [Bulmak Başka, Anlamak Başka: Arama Motoru Çağında Ayet](https://berkkoksal.com/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/) yazısında bilgiye ulaşmak ile onu anlamak arasındaki mesafeyi; [TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü](https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/) yazısında ise insan görüşünün TANRI’nın ölçüsünün önüne geçirilmesi tehlikesini düşünmüştüm. Bu makalede aynı mesele daha kişisel bir yere geliyor. Çünkü bu kez karşımdaki otorite yabancı biri değil. Bazen annem, babam, ailem, toplumum, çocukluğum ve bana çok tanıdık gelen dini dil.
+Daha önce [Bulmak Başka, Anlamak Başka: Arama Motoru Çağında Ayet](https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/) yazısında bilgiye ulaşmak ile onu anlamak arasındaki mesafeyi; [TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü](https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/) yazısında ise insan görüşünün TANRI’nın ölçüsünün önüne geçirilmesi tehlikesini düşünmüştüm. Bu makalede aynı mesele daha kişisel bir yere geliyor. Çünkü bu kez karşımdaki otorite yabancı biri değil. Bazen annem, babam, ailem, toplumum, çocukluğum ve bana çok tanıdık gelen dini dil.
 
 Mesele ebeveynleri küçümsemek değil. Mesele geleneği sırf eski olduğu için değersiz görmek de değil. Asıl soru daha temel: **Hakikati belirleyen şey kaynağın eskiliği mi, insanların sayısı mı, aile bağı mı, yoksa TANRI’nın vahyi, bilgi, rehberlik ve kişinin kendi sorumluluğu mu?**
 
@@ -553,7 +553,7 @@ Bu yüzden tefekkür benim için şüpheyi kutsallaştırmak değil. Sürekli ka
 
 49:6 ise araştırmanın ahlaki boyutunu gösteriyor. Yanlış bilgi yalnızca zihinsel hata üretmez; insanlara adaletsizlik yapılmasına da yol açabilir. Bu nedenle teyit, soğuk bir akademik alışkanlık değil; adaletin bir parçasıdır. (49:6)
 
-Daha önce [Bulmak Başka, Anlamak Başka](https://berkkoksal.com/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/) yazısında ayeti bulmanın onu anlamakla aynı şey olmadığını düşünmüştüm. Burada buna bir katman daha ekleniyor: Bir sözü miras almak da onu teyit etmek değildir. Hatta çok sık duyduğum için teyit ihtiyacı duymadığım sözler, belki de en çok kontrol etmem gereken sözlerdir.
+Daha önce [Bulmak Başka, Anlamak Başka](https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-baska-arama-motoru-caginda-ayet-gelistirilmis/) yazısında ayeti bulmanın onu anlamakla aynı şey olmadığını düşünmüştüm. Burada buna bir katman daha ekleniyor: Bir sözü miras almak da onu teyit etmek değildir. Hatta çok sık duyduğum için teyit ihtiyacı duymadığım sözler, belki de en çok kontrol etmem gereken sözlerdir.
 
 Bu yaklaşım aileye karşı saygısızlık değildir. Bir haberi araştırmak, haberi getiren kişiyi düşman ilan etmek anlamına gelmez. Aynı şekilde, ailemden öğrendiğim bir dini bilgiyi vahiy önünde sınamak, ailemi değersiz görmek değildir. Hakikat ile sevgi arasında sahte bir seçim yapmak zorunda değilim.
 
@@ -575,7 +575,7 @@ Bu iki ayeti birlikte düşündüğümde, geleneğin yalnızca “atalarımız b
 
 Burada çok dikkatli olmak gerekir. Ayetlerden “bilgili insanlardan yararlanmayın” sonucu çıkarmıyorum. Böyle bir hüküm bu ayetlerde yok. Sorun, bir insanın bilgi taşıması değil; taşıdığı bilginin onu TANRI’nın yanında bağımsız bir hüküm makamına dönüştürmesi. 9:31’de sınır “efendiler edinmek” ifadesiyle çiziliyor. (9:31)
 
-Daha önce [Elçi Kuran’dır, Kuran Yaşayan Elçidir](https://berkkoksal.com/writings/elci-kurandir-kuran-yasayan-elcidir/) yazısında mesaj ile taşıyıcı arasındaki sınırı düşünmüştüm. Burada aynı hassasiyet aile ve dini kurum için de geçerli. İnsan faydalı olabilir. Öğretmen değerli olabilir. Bir alim önemli bilgi sunabilir. Fakat hükmün kaynağı ile hükmü anlatan insanı birbirine karıştırdığım anda, miras aldığım dini yapı tevhid açısından yeniden sınanmayı gerektirir.
+Daha önce [Elçi Kuran’dır, Kuran Yaşayan Elçidir](https://berkkoksal.com/tr/writings/elci-kurandir-kuran-yasayan-elcidir/) yazısında mesaj ile taşıyıcı arasındaki sınırı düşünmüştüm. Burada aynı hassasiyet aile ve dini kurum için de geçerli. İnsan faydalı olabilir. Öğretmen değerli olabilir. Bir alim önemli bilgi sunabilir. Fakat hükmün kaynağı ile hükmü anlatan insanı birbirine karıştırdığım anda, miras aldığım dini yapı tevhid açısından yeniden sınanmayı gerektirir.
 
 Benim için en zor soru yine kendime dönüyor: Bir kişinin sözü ile ayet arasında gerilim gördüğümde hangisini korumaya çalışıyorum? Eğer kişiyi korumak için ayeti eğmeye başlıyorsam, otoritenin yeri değişmiş olabilir. (42:21, 9:31)
 

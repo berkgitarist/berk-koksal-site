@@ -64,6 +64,40 @@ topics:
 **Tarih:** 09.08.2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Kuran uygulamaları ayetlere erişimi, aramayı, karşılaştırmayı ve araştırmayı kolaylaştırabilir; ancak bu işlevler yazılıma kendi adına dini hüküm üretme yetkisi vermez. Tefekkür, helal-haram dilinin sorumluluğunu, algoritma ve arayüz tercihlerinin kullanıcı üzerindeki etkisini ve bilginin bizzat teyit edilmesini inceler. Bir arama sonucunun bulunmaması hakikatin bulunmadığı anlamına gelmez; yorum ile vahiy de birbirine karıştırılmamalıdır. Kuranteyit örneği üzerinden yazar, aracın insanı kendisine değil kaynağa yöneltmesini ve gerektiğinde susmayı bilmesini savunur.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:33</strong> — De ki: “Benim Rabbim yalnızca, açık ya da gizli olsun kötü eylemleri, günahları, haksız saldırganlığı, TANRI’nın yanında güçsüz putlar edinmeyi ve TANRI hakkında bilmediğiniz şeyler söylemeyi haram kılar.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:116</strong> — Kendi dillerinizle, “Bu helaldir, bu ise haramdır” diyerek yalanlar uydurup onları TANRI’ya atfetmek için yalan söylemeyin. Şüphesiz, yalanlar uydurup onları TANRI’ya atfedenler asla başarılı olamayacaklardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:6</strong> — Ey inananlar, eğer kötü bir kişi size herhangi bir haber getirirse öncelikle araştırın, yoksa cahillikten bazı insanlara adaletsizlik yaparsınız, sonra da yaptığınız şey için üzgün ve pişman olursunuz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:114</strong> — O size bu kitabı tamamen detaylı olarak vahyetmişken, yasa kaynağı olarak TANRI’dan başkasını mı arayayım?* Kutsal yazıyı almış olanlar onun Rabbinden doğru bir şekilde vahyedilmiş olduğunu tanırlar. Hiçbir şüphe barındırma.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 ### Ayet
 
 > **1:1** —  En Lütufkâr, En Merhametli TANRI’nın adıyla.*

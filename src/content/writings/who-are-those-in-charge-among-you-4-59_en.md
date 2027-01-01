@@ -63,6 +63,40 @@ topics:
 **Date:** October 06, 2026  
 **Place:** Mersin
 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>This reflection examines “those in charge among you” in 4:59 through trust, justice and knowledge of the matter, without reducing the expression to a single title. Human responsibilities and authority are not unlimited; disputes are to be referred back to GOD and the messenger. Holding responsibility or obeying a person in charge does not remove one’s own moral accountability. The article asks how we can uphold justice even against ourselves without turning human beings into ultimate authorities beside GOD.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:59</strong> — O  you  who  believe,  you  shall  obey GOD,  and  you  shall  obey  the  messenger,  and  those  in  charge  among you.  If  you  dispute  in  any  matter, you  shall  refer  it  to  GOD  and  the messenger,  if  you do  believe  in  GOD and  the  Last  Day.  This  is  better  for you,  and  provides  you  with  the  best solution.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:58</strong> — GOD  commands  you  to  give  back anything  the  people  have  entrusted to  you.  If  you  judge  among  the  people,  you  shall  judge  equitably.  The best  enlightenment  indeed  is  what GOD  recommends  for  you.  GOD  is Hearer, Seer.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:83</strong> — When  a  rumor  that  affects  security comes  their  way,  they  spread  it.  Had they  referred  it  to  the  messenger, and  those  in  charge  among  them, those  who  understand  these  matters would  have  informed  them.  If  it were  not  for  GOD’s  grace  towards you,  and  His  mercy,  you  would  have followed the devil, except a few.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>24:54</strong> — Say,  “Obey  GOD,  and  obey  the  messenger.”  If  they  refuse,  then  he  is responsible  for  his  obligations,  and you  are  responsible  for  your  obligations.  If  you  obey  him,  you  will  be guided.  The  sole  duty  of  the  messenger is to deliver (the message).</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 The main purpose of this article is to contemplate the verses together with other relevant verses and to explore, sincerely and deeply, what bearing witness to the oneness of GOD means for human life in terms of knowledge, justice, truthfulness, and submission.
 
 Whenever I read 4:59, the same question returns: **Who are “those in charge among you”?**
@@ -185,7 +219,7 @@ The weight of obedience to the messenger does not come from the messenger’s pr
 
 The second sentence is equally important: the messenger was not sent as their guardian. Religious authority is therefore not ownership of other people’s consciences. If even the messenger is not described as possessing people in this way, the claim of any later person to control another believer’s conscience should be treated with great caution.
 
-In my earlier article <a href="https://berkkoksal.com/writings/elci-kurandir-kuran-yasayan-elcidir/" target="_blank" rel="noopener noreferrer">Elçi Kuran'dır, Kuran Yaşayan Elçidir</a>, I reflected on the relationship between the messenger function, the revealed message, and the human being who carries it. The present question opens another side of the same boundary: can we keep the messenger and the true Owner of the message in their proper places?
+In my earlier article <a href="https://berkkoksal.com/tr/writings/elci-kurandir-kuran-yasayan-elcidir/" target="_blank" rel="noopener noreferrer">Elçi Kuran'dır, Kuran Yaşayan Elçidir</a>, I reflected on the relationship between the messenger function, the revealed message, and the human being who carries it. The present question opens another side of the same boundary: can we keep the messenger and the true Owner of the message in their proper places?
 
 Being responsible for people is not the same as owning them.
 
@@ -275,7 +309,7 @@ It is possible to criticize human authority and quietly replace it with the auth
 
 49:1 closes this escape route. The danger is not only placing another person’s opinion above GOD and the messenger. I must not place my own opinion there either.
 
-In my earlier reflection <a href="https://berkkoksal.com/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a>, I considered how the self can become a quiet source of unauthorized authority. 4:59 brings the same danger into the field of communal responsibility.
+In my earlier reflection <a href="https://berkkoksal.com/tr/writings/tanriya-derin-saygi-ego-saygisizlik-siniri-asmak/" target="_blank" rel="noopener noreferrer">TANRI’ya Derin Saygı: Ego, Saygısızlık ve Sınırı Aşmanın İç Yüzü</a>, I considered how the self can become a quiet source of unauthorized authority. 4:59 brings the same danger into the field of communal responsibility.
 
 Do not idolize those in charge. But do not idolize yourself either. When dispute appears, return to the measure.
 

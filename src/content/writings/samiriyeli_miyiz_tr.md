@@ -65,6 +65,40 @@ topics:
 **Tarih:** 22 Eylül 2026  
 **Yer:** Mersin
 
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>Samiriyeli kıssası üzerinden, kişisel görüşün ne zaman dini otoriteye ve başkalarını yönlendiren bir çağrıya dönüştüğü sorgulanır. Bir fikrin etkileyici görünmesi, çok kişi tarafından kabul edilmesi veya insanın kendi sezgisine dayanması onun doğruluğunu garanti etmez. Tefekkür; bilgiyi teyit etmeyi, sözleri incelemeyi, kendi aleyhine bile adil olmayı ve insanları kontrol etmek yerine bilgelikle davet etmeyi öne çıkarır. Asıl soru, kendi yorumumuzu TANRI’nın rehberliğinin önüne geçirip geçirmediğimizdir.</p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:85</strong> — O dedi ki: “Halkını sen ayrıldıktan sonra teste tabi tuttuk, fakat Samiriyeli onları saptırdı.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:96</strong> — Dedi ki: “Ben onların göremediklerini gördüm. Elçinin durduğu yerden bir avuç (toz) aldım ve onu (altın buzağının içine karıştırmak için) kullandım. Zihnimin yapmam için ilham ettiği şey bu.”*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.</p>
+</blockquote>
+</section>
+</div>
+</details>
+
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
 Bu yazının sorusu yalnızca Samiriyeli’nin ne yaptığı değildir. Daha zor soru şudur: **Ben kendi görüşümü, sezgimi, yorumumu veya dini kanaatimi TANRI’nın rehberliğinin önüne geçiriyor muyum; daha da önemlisi, çevremdeki insanları da buna göre mi yönlendiriyorum?**
