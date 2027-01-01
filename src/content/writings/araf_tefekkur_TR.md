@@ -62,25 +62,44 @@ topics:
 **Tarih:** 05.12.2026  
 **Yer:** Mersin
 
-## Özet
-
-> **7:46**
->
-> وَبَيْنَهُمَا حِجَابٌ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ
->
-> A  barrier  separates  them,  while  the Purgatory*  is  occupied  by  people who  recognize  each  side  by  their looks. They will  call  the dwellers of Paradise:  “Peace  be  upon  you.” They  did  not  enter  (Paradise) through wishful thinking.
->
-> Araf,* tarafların her birini görünüşlerinden tanıyan insanlarla doluyken, bir bariyer onları ayırmaktadır. Cennet sakinlerine seslenecekler: “Esenlik üzerinize olsun.” Onlar (Cennete) hüsnükuruntulardan girmediler.
-
-> **7:47** — Gözlerini Cehennem sakinlerine doğru çevirdiklerinde, diyecekler ki: “Rabbimiz, bizi bu kötü insanlarla beraber koyma.”
-
-> **7:48** — Araf sakinleri, görünüşlerinden tanıdıkları insanlara şunu diyerek seslenecekler: “Sayı bakımından çokluğunuz size hiçbir şekilde fayda sağlamadı, kibriniz de öyle.
-
-> **7:49** — “TANRI’nın onlara asla merhametle dokunmayacağına yemin ettiğiniz insanlar bunlar mı?” (Araf’ta olan insanlara o zaman denilecek ki:) “Cennete girin; korkacak hiçbir şeyiniz yoktur, siz üzülmeyeceksiniz de.”
-
-> **6:12** — De ki: “Göklerdeki ve yeryüzündeki her şey kime aittir?” De ki: “TANRI’ya.” O, merhametin O’nun niteliği olduğunu hükme bağlamıştır. O, kaçınılmaz olan Diriliş Günü’nde hepinizi elbette toplayacaktır. Nefislerini kaybedenler inkâr edenlerdir.
-
-> **21:47** — Biz Diriliş Günü’nde adalet terazileri kuracağız. Hiçbir nefis en ufak haksızlığa uğramayacaktır. Bir hardal çekirdeğinin değeri bile hesaba katılacak. Biz en etkin hesap görenleriz.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:46</strong></p>
+<p dir="rtl" lang="ar">وَبَيْنَهُمَا حِجَابٌ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ</p>
+<p lang="en">A  barrier  separates  them,  while  the Purgatory*  is  occupied  by  people who  recognize  each  side  by  their looks. They will  call  the dwellers of Paradise:  “Peace  be  upon  you.” They  did  not  enter  (Paradise) through wishful thinking.</p>
+<p lang="tr">Araf,* tarafların her birini görünüşlerinden tanıyan insanlarla doluyken, bir bariyer onları ayırmaktadır. Cennet sakinlerine seslenecekler: “Esenlik üzerinize olsun.” Onlar (Cennete) hüsnükuruntulardan girmediler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:47</strong> — Gözlerini Cehennem sakinlerine doğru çevirdiklerinde, diyecekler ki: “Rabbimiz, bizi bu kötü insanlarla beraber koyma.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:48</strong> — Araf sakinleri, görünüşlerinden tanıdıkları insanlara şunu diyerek seslenecekler: “Sayı bakımından çokluğunuz size hiçbir şekilde fayda sağlamadı, kibriniz de öyle.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:49</strong> — “TANRI’nın onlara asla merhametle dokunmayacağına yemin ettiğiniz insanlar bunlar mı?” (Araf’ta olan insanlara o zaman denilecek ki:) “Cennete girin; korkacak hiçbir şeyiniz yoktur, siz üzülmeyeceksiniz de.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:12</strong> — De ki: “Göklerdeki ve yeryüzündeki her şey kime aittir?” De ki: “TANRI’ya.” O, merhametin O’nun niteliği olduğunu hükme bağlamıştır. O, kaçınılmaz olan Diriliş Günü’nde hepinizi elbette toplayacaktır. Nefislerini kaybedenler inkâr edenlerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:47</strong> — Biz Diriliş Günü’nde adalet terazileri kuracağız. Hiçbir nefis en ufak haksızlığa uğramayacaktır. Bir hardal çekirdeğinin değeri bile hesaba katılacak. Biz en etkin hesap görenleriz.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

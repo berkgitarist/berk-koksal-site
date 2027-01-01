@@ -104,87 +104,87 @@ I want to know what the protected place means. I also want to ask what changes i
 <blockquote>
 <p><strong>77:21</strong></p>
 <p lang="ar" dir="rtl">فَجَعَلْنَاهُ فِي قَرَارٍ مَكِينٍ</p>
-<p><em>Then we placed it in a well-protected repository.</em></p>
-<p>Sonra onu iyi korunmuş bir depoya yerleştirdik.</p>
+<p lang="en"><em>Then we placed it in a well-protected repository.</em></p>
+<p lang="tr">Sonra onu iyi korunmuş bir depoya yerleştirdik.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:20</strong> — Biz sizi basit bir sıvıdan yaratmadık mı?*</p>
-<p><strong>77:22</strong> — Spesifik bir süre için.</p>
-<p><strong>77:23</strong> — Onu tam olarak ölçtük.* Biz en iyi tasarımcılarız.</p>
-<p><strong>23:12</strong> — Biz insanı belirli bir tür çamurdan yarattık.</p>
+<p><strong>77:20</strong> — Did we not create you from a lowly liquid?*</p>
+<p><strong>77:22</strong> — For a specific period.</p>
+<p><strong>77:23</strong> — We measured it precisely.* We are the best designers.</p>
+<p><strong>23:12</strong> — We created the human being from a certain kind of mud.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>23:13</strong> — Ardından, onu iyi korunan bir depoya yerleştirilen küçücük bir damladan ürettik.</p>
-<p><strong>23:14</strong> — Sonra o damlayı asılı bir (embriyoya) dönüştürdük, sonra o asılı (embriyoyu) bir çiğnemlik (fetüs) hâline getirdik, sonra bu çiğnemlik (fetüsü) kemikler hâlinde yarattık, sonra da o kemikleri etle kapladık. Biz böylece yeni bir yaratığı üretiriz. En kutlu olan TANRI’dır, en iyi Yaratıcı.</p>
-<p><strong>23:15</strong> — Sonra, ilerleyen zamanlarda, ölürsünüz.</p>
-<p><strong>23:16</strong> — Sonra, Diriliş Günü’nde, siz diriltileceksiniz.</p>
+<p><strong>23:13</strong> — Subsequently, we reproduced him from a tiny drop, that is placed into a well protected repository.</p>
+<p><strong>23:14</strong> — Then we developed the drop into a hanging (embryo), then developed the hanging (embryo) into a bitesize (fetus), then created the bitesize (fetus) into bones, then covered the  bones  with  flesh.  We  thus produce a new creature. Most blessed is GOD, the best Creator.</p>
+<p><strong>23:15</strong> — Then, later on, you die.</p>
+<p><strong>23:16</strong> — Then, on the Day of Resurrection, you will be resurrected.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>22:5</strong> — Ey insanlar, eğer yeniden diriliş hakkında herhangi bir şüpheniz varsa, (hatırlayın ki) sizi topraktan ve sonrasında küçücük bir damladan yarattık; ki o, bir asılı (embriyoya) dönüşür, sonra o, hayat verilen veya cansız sayılan bir fetüs olur. Biz böylece size koşulları açıklığa kavuşturuyoruz. Biz irade ettiğimizi rahimlere önceden belirlenmiş bir süre için yerleştiririz.* Sonra sizi bebekler olarak dışarı çıkarırız, sonra olgunluğa erişirsiniz. Bazılarınız genç ölürken, sırf belirli bir sınırın ötesinde daha fazla bilgi edinilemeyeceğini öğrenmeleri için diğerleri en kötü yaşa kadar yaşar. Ayrıca, ölü olan bir toprağa bakarsın, sonra, onun üzerine su yağdırdığımız anda, o hayatla titreşir ve her türden güzel bitkiler yetiştirir.</p>
-<p><strong>39:6</strong> — O sizi tek bir kişiden yarattı, sonra ondan da eşini yarattı. Size sekiz tür çiftlik hayvanı indirdi. Sizi annelerinizin karınlarında, yaratılıştan yaratılışa, üç karanlık dönemde yaratmaktadır. İşte Rabbiniz TANRI böyledir. Bütün hükümranlık O’na aittir. O’nun yanında başka tanrı yoktur. Nasıl olur da saparsınız?</p>
-<p><strong>3:6</strong> — İrade ettiği gibi rahimlerde size biçim veren O’dur. O’ndan başka tanrı yoktur; Kudretlidir, En Bilgedir.</p>
-<p><strong>76:2</strong> — Biz insanı, onu test etmek amacıyla sıvı bir karışımdan, iki ebeveynden yarattık. Böylece onu işiten ve gören yaptık.</p>
+<p><strong>22:5</strong> — O people, if you have any doubt about  resurrection,  (remember  that) we created you from dust, and subsequently from a tiny drop, which turns into a hanging (embryo), then it becomes a fetus that is given life or deemed lifeless. We thus clarify things for you. We settle in the wombs whatever we will for a predetermined period.* We then bring you out as infants, then you reach maturity. While some of you die young, others live to the worst age, only to find out that no more knowledge can be attained beyond a certain limit. Also, you look at a land that  is  dead,  then  as  soon  as  we shower it with water, it vibrates with life and grows all kinds of beautiful plants.</p>
+<p><strong>39:6</strong> — He  created  you  from  one  person, then  created  from  him  his  mate.  He sent down to you eight kinds of livestock.  He  creates  you  in  your  mothers’  bellies,  creation  after  creation, in  trimesters  of  darkness.  Such  is GOD  your  Lord.  To  Him  belongs  all sovereignty.  There  is  no  other  god beside  Him.  How  could  you  deviate?</p>
+<p><strong>3:6</strong> — He is the One who shapes you in the wombs as He wills. There is no other god  besides  Him;  the  Almighty, Most Wise.</p>
+<p><strong>76:2</strong> — We created the human from a liquid mixture,  from  two  parents,  in  order to  test  him.  Thus,  we  made  him  a hearer and a seer.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>76:3</strong> — Ona iki yolu da gösterdik, sonra o, ya minnettardır ya da nankör.</p>
-<p><strong>32:7</strong> — Yarattığı her şeyi mükemmelleştiren ve insanın yaratılışını çamurdan başlatan O’dur.</p>
-<p><strong>32:8</strong> — Sonra O, onun çoğalmasını belirli basit bir sıvıyla devam ettirdi.</p>
-<p><strong>32:9</strong> — O, ona biçim verdi ve ona, O’nun ruhundan üfledi. Ve O, size işitme, görme ve beyinler verdi; nadiren müteşekkir oluyorsunuz.</p>
+<p><strong>76:3</strong> — We  showed  him  the  two  paths,  then, he  is  either  appreciative,  or  unappreciative.</p>
+<p><strong>32:7</strong> — He  is  the  One  who  perfected  everything He created, and started the creation of the human from clay.</p>
+<p><strong>32:8</strong> — Then  He  continued  his  reproduction through a certain lowly liquid.</p>
+<p><strong>32:9</strong> — He  shaped  him  and  blew  into  him from  His  spirit.  And  He  gave  you the  hearing,  the  eyesight,  and  the brains; rarely are you thankful.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>75:37</strong> — Atılan meniden bir damla olan o değil miydi?</p>
-<p><strong>75:38</strong> — Sonra ondan da bir embriyo yarattı!</p>
-<p><strong>75:39</strong> — Onu erkek ya da dişi hâline getirdi!</p>
-<p><strong>75:40</strong> — Öyleyse O’nun ölüleri yeniden canlandırmaya gücü yetmez mi?</p>
+<p><strong>75:37</strong> — Was  he  not  a  drop  of  ejected  semen?</p>
+<p><strong>75:38</strong> — Then  He  created  an  embryo  out  of it!</p>
+<p><strong>75:39</strong> — He made it into male or female!</p>
+<p><strong>75:40</strong> — Is  He  then  unable  to  revive  the dead?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>40:67</strong> — Sizi topraktan, sonrasında küçücük bir damladan, sonra asılı duran bir embriyodan yaratan O’dur; sonra sizi bir çocuk olarak dışarı çıkarır, sonra olgunluğa ulaşmanıza izin verir, sonra yaşlanırsınız—bazılarınız daha erken ölür. Önceden belirlenmiş bir yaşa ulaşırsınız ki anlayasınız.</p>
-<p><strong>40:68</strong> — Hayatı ve ölümü kontrol eden O’dur. Bir şeyin yapılması için O ona sadece “Ol” der o da olur.</p>
-<p><strong>77:24</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:25</strong> — Biz yeryüzünü bir mesken yapmadık mı?</p>
+<p><strong>40:67</strong> — He is the One who created you from dust, and subsequently from a tiny drop, then from a hanging embryo, then He brings you out as a child, then He lets you reach maturity, then you become old—some of you die earlier. You attain a predetermined age, that you  may understand.</p>
+<p><strong>40:68</strong> — He is the only One who controls life and death. To have anything done, He simply says to it, “Be,” and it is.</p>
+<p><strong>77:24</strong> — Woe on that day to the rejectors.</p>
+<p><strong>77:25</strong> — Did  we  not  make  the  earth  an abode?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:26</strong> — Hem diriler için hem de ölüler için?</p>
-<p><strong>77:27</strong> — Onun üzerine yüksek dağlar yerleştirdik ve size içmeniz için tatlı su sağladık.</p>
-<p><strong>77:28</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>31:14</strong> — Biz insana ebeveynlerine hürmet göstermesini tembih ettik. Annesi onu taşıdı ve yük ağırlaştıkça ağırlaştı. Sütten kesilinceye kadar iki yıl (yoğun bakımı) sürer. Bana ve ebeveynlerine minnettar ol. Nihai varış Banadır.</p>
+<p><strong>77:26</strong> — For the living and the dead?</p>
+<p><strong>77:27</strong> — We placed on it high mountains, and provided you with fresh water to drink.</p>
+<p><strong>77:28</strong> — Woe on that day to the rejectors.</p>
+<p><strong>31:14</strong> — We  enjoined  the  human  being  to honor  his  parents.  His  mother  bore him,  and  the  load  got  heavier  and heavier.  It  takes  two  years  (of  intensive  care)  until  weaning.  You  shall be  appreciative  of  Me,  and  of  your parents.  To  Me  is  the  ultimate  destiny.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>46:15</strong> — Biz insana ebeveynlerine hürmet göstermesini tembih ettik. Annesi onu zahmetle taşıdı, zahmetle doğurdu ve otuz ay boyunca yakın bakımını üstlendi. O, olgunluğa erişince ve kırk yaşına* varınca şöyle söylemelidir, “Rabbim, beni, bana ve ebeveynlerime ihsan ettiğin nimetlere minnettar olmaya ve Seni memnun edecek olan doğru işleri yapmaya yönelt. Evlatlarım da doğru kimseler olsun. Ben Sana tövbe ettim; ben bir teslimolanım.”</p>
-<p><strong>17:23</strong> — Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.</p>
-<p><strong>17:24</strong> — Ve onlar için alçak gönüllülüğün ve iyiliğin kanatlarını indir ve de ki: “Rabbim, onlara merhamet et, çünkü onlar beni bebeklikten itibaren yetiştirdiler.”</p>
-<p><strong>31:15</strong> — Eğer seni Benim yanımda herhangi bir put edinmeye zorlamaya çalışırlarsa, onlara itaat etme. Ancak bu dünyada onlara dostça davranmaya devam et. Yalnızca Bana teslim olmuş olanların yolunu takip et. Nihayetinde, hepinizin geri dönüşü Banadır, sonra Ben size yapmış olduğunuz her şeyi bildiririm.</p>
+<p><strong>46:15</strong> — We  enjoined  the  human  being  to honor his parents. His mother bore him arduously, gave birth to him arduously, and took intimate care of him  for  thirty  months.  When  he reaches  maturity, and reaches the age of forty,* he should say, “My Lord, direct me to appreciate the blessings You have bestowed upon me and upon my parents, and to do the  righteous  works  that  please You. Let my children be righteous as well. I have repented to You; I am a submitter.”</p>
+<p><strong>17:23</strong> — Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.</p>
+<p><strong>17:24</strong> — And  lower  for  them  the  wings  of humility,  and  kindness,  and  say, “My  Lord,  have  mercy  on  them,  for they have raised me from infancy.”</p>
+<p><strong>31:15</strong> — If  they  try  to  force  you  to  set  up any idols beside Me, do not obey them. But  continue  to  treat  them  amicably in this world. You shall follow only the  path  of  those  who  have  submitted  to  Me.  Ultimately,  you  all return to Me, then I will inform you of  everything you have done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>86:5</strong> — İnsan kendi yaratılışı üzerine derinlemesine düşünsün.</p>
-<p><strong>86:6</strong> — Dışarı atılan sıvıdan yaratıldı.</p>
-<p><strong>86:7</strong> — Omurga ile iç organlar arasından.</p>
-<p><strong>86:8</strong> — O elbette onu diriltmeye muktedirdir.</p>
+<p><strong>86:5</strong> — Let the human reflect on his creation.</p>
+<p><strong>86:6</strong> — He was created from ejected liquid.</p>
+<p><strong>86:7</strong> — From between the spine and the viscera.</p>
+<p><strong>86:8</strong> — He is certainly able to resurrect him.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
-<p><strong>77:13</strong> — Karar Günü’dür.</p>
-<p><strong>77:38</strong> — Bu, Karar Günü’dür. Sizi de önceki nesilleri de topladık.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+<p><strong>77:13</strong> — The Day of Decision.</p>
+<p><strong>77:38</strong> — This is the Day of Decision. We have summoned you and the previous generations.</p>
 </blockquote>
 </section>
 </div>

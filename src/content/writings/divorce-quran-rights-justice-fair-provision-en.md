@@ -110,45 +110,106 @@ In <a href="https://berkkoksal.com/writings/mizan-mixing-mastering-and-measure-i
 
 I want to think about bearing witness to the oneness of GOD not as an abstract declaration but as a responsibility to act justly when a relationship breaks. I do not want to smooth over the difficult wording of 2:228, or replace the practical demands in 2:229–237 and 65:1–7 with pleasant generalities. Nor will I invent a universal percentage for dividing assets, a civil procedure, or a final answer for every life from words that do not actually specify one. Submission to GOD includes knowing when my knowledge ends.
 
-## Summary
-
-> **2:226** — Those  who  intend  to  divorce  their wives  shall  wait  four  months  (cooling  off);  if  they  change  their  minds and  reconcile,  then  GOD  is  Forgiver, Merciful.
-
-> **2:227** — If  they  go  through  with  the  divorce, then GOD is Hearer, Knower.
-
-> **2:228** — The  divorced  women  shall  wait three menstruations (before marrying another man). It is not lawful for them to conceal what GOD creates in their wombs, if they believe in GOD and the Last Day. (In case of pregnancy), the husband’s wishes shall supersede the wife’s wishes, if he wants to remarry her. The women have rights, as well as obligations, equitably. Thus, the man’s wishes prevail (in case of pregnancy). GOD is Almighty, Most Wise.
-
-> **2:229** — Divorce  may  be  retracted  twice. The divorced woman shall be allowed to live in the same home amicably, or leave it amicably. It is not lawful for the husband to take back anything he had given her. However, the couple may fear that they may transgress GOD’s law. If there is fear that they may transgress GOD’s law, they commit no error if the wife willingly gives back whatever she chooses. These are GOD’s laws; do not transgress them. Those who transgress GOD’s laws are the unjust.
-
-> **2:230** — If he divorces her (for the third time), it is unlawful for him to remarry her, unless  she  marries  another  man, then he divorces her. The first husband can then remarry her, so long as they observe GOD’s laws. These are GOD’s laws; He explains them for people who know.
-
-> **2:231** — If you divorce the women, once they fulfill their interim (three menstruations), you shall allow them to live in the same home amicably, or let them leave amicably. Do not force them to stay against their will, as a revenge.  Anyone  who  does  this wrongs  his  own  soul.  Do  not  take GOD’s revelations in vain. Remember GOD’s blessings upon you, and that He sent down to you the scripture and wisdom to enlighten you. You shall observe GOD, and know that GOD is aware of all things.
-
-> **2:232** — If you divorce the women, once they fulfill their interim, do not prevent them  from  remarrying  their  husbands, if they reconcile amicably. This  shall  be  heeded  by  those among you who believe in GOD and the Last Day. This is purer for you, and more righteous. GOD knows, while you do not know.
-
-> **2:233** — Divorced mothers shall nurse their infants two full years, if the father so wishes. The father shall provide the mother’s food and clothing equitably. No one shall be burdened beyond his ability. No mother shall beharmed on account of her infant, nor shall the father be harmed because of his infant. (If the father dies), his inheritor shall assume these responsibilities. If the infant’s parents mutually agree to part, after due consultation, they commit no error by doing so. You commit no error by hiring nursing mothers, so long as you pay them equitably. You shall observe GOD, and know that GOD is Seer of everything you do.
-
-> **2:236** — You commit no error by divorcing the women before touching them, or before setting the dowry for them. In this case, you shall compensate them—the rich as he can afford and the poor as he can afford—an  equitable compensation. This is a duty upon the righteous.
-
-> **2:237** — If you divorce them before touching them,  but after  you had set the dowry for them, the compensation shall be half the dowry, unless they voluntarily forfeit their rights, or the party  responsible  for  causing  the divorce chooses to forfeit the dowry. To forfeit is closer to righteousness. You  shall  maintain  the  amicable relations among you. GOD is Seer of everything you do.
-
-> **2:241** — The  divorcees  also  shall  be  provided for, equitably. This is a duty upon the righteous.
-
-> **33:49** — O  you  who  believe,  if  you  married believing  women,  then  divorced them  before  having  intercourse  with them,  they  do  not  owe  you  any  waiting  interim  (before  marrying  another man).  You  shall  compensate  them equitably, and let them go amicably.
-
-> **65:1** — O  you  prophet,  when  you  people divorce  the  women,  you  shall  ensure that  a  divorce  interim  is  fulfilled. You  shall  measure  such  an  interim precisely.*  You  shall  reverence GOD  your  Lord.  Do  not  evict  them from  their  homes,  nor  shall  you make  life  miserable  for  them,  to force  them  to  leave  on  their  own, unless  they  commit  a  proven  adultery.  These  are  GOD’s  laws.  Anyone who  transgresses  GOD’s  laws  commits  an  injustice  against  himself. You  never  know;  maybe  GOD  wills something good to come out of this.
-
-> **65:2** — Once  the  interim  is  fulfilled,  you may  reconcile  with  them  equitably, or  go  through  with  the  separation equitably.  You  shall  have  two  equitable  witnesses  witness  the  divorce before  GOD.  This  is  to  enlighten those  who  believe  in  GOD  and  the Last  Day.  Anyone  who  reverences GOD, He will create an exit for him.
-
-> **65:4** — As for the women who have reached menopause,  if  you  have  any  doubts, their  interim  shall  be  three  months. As for those who do not menstruate, and  discover  that  they  are  pregnant, their  interim  ends  upon  giving  birth. Anyone  who  reverences  GOD,  He makes everything easy for him.
-
-> **65:6** — You  shall  allow  them  to  live  in  the same  home  in  which  they  lived  with you,  and  do  not  make  life  so  miserable  for  them  that  they  leave  on their  own.  If  they  are  pregnant,  you shall  spend  on  them  until  they  give birth.  If  they  nurse  the  infant,  you shall  pay  them  for  this  service.  You shall  maintain  the  amicable  relations  among  you.  If  you  disagree, you  may  hire  another  woman  to nurse the child.
-
-> **65:7** — The  rich  husband  shall  provide  support  in  accordance  with  his  means, and  the  poor  shall  provide  according  to  the  means  that  GOD  bestowed  upon  him.  GOD  does  not impose  on  any  soul  more  than  He has  given  it.  GOD  will  provide  ease after difficulty.
-
-> **4:35** — If a couple fears separation, you shall appoint an arbitrator from his family and an arbitrator from her family; if they decide to reconcile, GOD will help them get together. GOD is Omniscient, Cognizant. 
-
-> **3:18** — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:226</strong> — Those  who  intend  to  divorce  their wives  shall  wait  four  months  (cooling  off);  if  they  change  their  minds and  reconcile,  then  GOD  is  Forgiver, Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:227</strong> — If  they  go  through  with  the  divorce, then GOD is Hearer, Knower.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:228</strong> — The  divorced  women  shall  wait three menstruations (before marrying another man). It is not lawful for them to conceal what GOD creates in their wombs, if they believe in GOD and the Last Day. (In case of pregnancy), the husband’s wishes shall supersede the wife’s wishes, if he wants to remarry her. The women have rights, as well as obligations, equitably. Thus, the man’s wishes prevail (in case of pregnancy). GOD is Almighty, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:229</strong> — Divorce  may  be  retracted  twice. The divorced woman shall be allowed to live in the same home amicably, or leave it amicably. It is not lawful for the husband to take back anything he had given her. However, the couple may fear that they may transgress GOD’s law. If there is fear that they may transgress GOD’s law, they commit no error if the wife willingly gives back whatever she chooses. These are GOD’s laws; do not transgress them. Those who transgress GOD’s laws are the unjust.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:230</strong> — If he divorces her (for the third time), it is unlawful for him to remarry her, unless  she  marries  another  man, then he divorces her. The first husband can then remarry her, so long as they observe GOD’s laws. These are GOD’s laws; He explains them for people who know.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:231</strong> — If you divorce the women, once they fulfill their interim (three menstruations), you shall allow them to live in the same home amicably, or let them leave amicably. Do not force them to stay against their will, as a revenge.  Anyone  who  does  this wrongs  his  own  soul.  Do  not  take GOD’s revelations in vain. Remember GOD’s blessings upon you, and that He sent down to you the scripture and wisdom to enlighten you. You shall observe GOD, and know that GOD is aware of all things.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:232</strong> — If you divorce the women, once they fulfill their interim, do not prevent them  from  remarrying  their  husbands, if they reconcile amicably. This  shall  be  heeded  by  those among you who believe in GOD and the Last Day. This is purer for you, and more righteous. GOD knows, while you do not know.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:233</strong> — Divorced mothers shall nurse their infants two full years, if the father so wishes. The father shall provide the mother’s food and clothing equitably. No one shall be burdened beyond his ability. No mother shall beharmed on account of her infant, nor shall the father be harmed because of his infant. (If the father dies), his inheritor shall assume these responsibilities. If the infant’s parents mutually agree to part, after due consultation, they commit no error by doing so. You commit no error by hiring nursing mothers, so long as you pay them equitably. You shall observe GOD, and know that GOD is Seer of everything you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:236</strong> — You commit no error by divorcing the women before touching them, or before setting the dowry for them. In this case, you shall compensate them—the rich as he can afford and the poor as he can afford—an  equitable compensation. This is a duty upon the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:237</strong> — If you divorce them before touching them,  but after  you had set the dowry for them, the compensation shall be half the dowry, unless they voluntarily forfeit their rights, or the party  responsible  for  causing  the divorce chooses to forfeit the dowry. To forfeit is closer to righteousness. You  shall  maintain  the  amicable relations among you. GOD is Seer of everything you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:241</strong> — The  divorcees  also  shall  be  provided for, equitably. This is a duty upon the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>33:49</strong> — O  you  who  believe,  if  you  married believing  women,  then  divorced them  before  having  intercourse  with them,  they  do  not  owe  you  any  waiting  interim  (before  marrying  another man).  You  shall  compensate  them equitably, and let them go amicably.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:1</strong> — O  you  prophet,  when  you  people divorce  the  women,  you  shall  ensure that  a  divorce  interim  is  fulfilled. You  shall  measure  such  an  interim precisely.*  You  shall  reverence GOD  your  Lord.  Do  not  evict  them from  their  homes,  nor  shall  you make  life  miserable  for  them,  to force  them  to  leave  on  their  own, unless  they  commit  a  proven  adultery.  These  are  GOD’s  laws.  Anyone who  transgresses  GOD’s  laws  commits  an  injustice  against  himself. You  never  know;  maybe  GOD  wills something good to come out of this.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:2</strong> — Once  the  interim  is  fulfilled,  you may  reconcile  with  them  equitably, or  go  through  with  the  separation equitably.  You  shall  have  two  equitable  witnesses  witness  the  divorce before  GOD.  This  is  to  enlighten those  who  believe  in  GOD  and  the Last  Day.  Anyone  who  reverences GOD, He will create an exit for him.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:4</strong> — As for the women who have reached menopause,  if  you  have  any  doubts, their  interim  shall  be  three  months. As for those who do not menstruate, and  discover  that  they  are  pregnant, their  interim  ends  upon  giving  birth. Anyone  who  reverences  GOD,  He makes everything easy for him.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:6</strong> — You  shall  allow  them  to  live  in  the same  home  in  which  they  lived  with you,  and  do  not  make  life  so  miserable  for  them  that  they  leave  on their  own.  If  they  are  pregnant,  you shall  spend  on  them  until  they  give birth.  If  they  nurse  the  infant,  you shall  pay  them  for  this  service.  You shall  maintain  the  amicable  relations  among  you.  If  you  disagree, you  may  hire  another  woman  to nurse the child.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:7</strong> — The  rich  husband  shall  provide  support  in  accordance  with  his  means, and  the  poor  shall  provide  according  to  the  means  that  GOD  bestowed  upon  him.  GOD  does  not impose  on  any  soul  more  than  He has  given  it.  GOD  will  provide  ease after difficulty.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:35</strong> — If a couple fears separation, you shall appoint an arbitrator from his family and an arbitrator from her family; if they decide to reconcile, GOD will help them get together. GOD is Omniscient, Cognizant.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Four Months and an Uncomfortable Question: Decision or Anger?
 

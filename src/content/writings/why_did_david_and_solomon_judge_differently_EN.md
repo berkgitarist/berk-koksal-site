@@ -63,31 +63,59 @@ topics:
 **Date:** December 27, 2026  
 **Location:** Mersin
 
-## Summary
-
-> **21:78**
->
-> وَدَاوُۥدَ وَسُلَيْمَٰنَ إِذْ يَحْكُمَانِ فِى ٱلْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ ٱلْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَٰهِدِينَ
->
-> And  David  and  Solomon,  when  they once  ruled  with  regard  to  someone’s crop  that  was  destroyed  by  another’s  sheep,  we  witnessed  their judgment.
->
-> Ve Davut ve Süleyman, bir defasında başkasının koyunları tarafından tahrip edilmiş olan birinin ekinine ilişkin olarak hüküm verdiklerinde, onların hükmüne şahit olduk.
-
-> **21:79** — We  granted  Solomon  the  correct understanding,  though  we  endowed both  of  them  with  wisdom  and knowledge.  We  committed  the mountains  to  serve  David  in  glorifying  (God),  as  well  as  the  birds.  This is what we did.
-
-> **27:15** — We endowed  David and  Solomon with knowledge, and they said, “Praise GOD for blessing us more than  many  of  His  believing  servants.”
-
-> **38:20** — We  strengthened  his  kingship,  and endowed  him  with  wisdom  and good logic.
-
-> **38:24** — He said, “He is being unfair to you by asking to combine your sheep with his. Most people who combine their properties treat each other unfairly, except those who believe and work righteousness, and these are so few.” Afterwards, David wondered if he made the right judgment. He thought that we were testing him. He then implored his Lord for forgiveness, bowed down, and repented.*
-
-> **38:26** — O David, we have made you a ruler on earth. Therefore, you shall judge among the people equitably, and do not  follow your personal  opinion, lest it diverts you from the way of GOD. Surely, those who stray off the way of GOD incur severe retribution for forgetting the Day of Reckoning.
-
-> **4:58** — GOD  commands  you  to  give  back anything  the  people  have  entrusted to  you.  If  you  judge  among  the  people,  you  shall  judge  equitably.  The best  enlightenment  indeed  is  what GOD  recommends  for  you.  GOD  is Hearer, Seer.
-
-> **17:36** — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.
-
-> **21:47** — We will establish the scales of justice on the Day of Resurrection.  No  soul  will  suffer  the  least  injustice. Even  the  equivalent  of  a  mustard seed  will  be  accounted  for.  We  are the most efficient reckoners.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:78</strong></p>
+<p dir="rtl" lang="ar">وَدَاوُۥدَ وَسُلَيْمَٰنَ إِذْ يَحْكُمَانِ فِى ٱلْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ ٱلْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَٰهِدِينَ</p>
+<p lang="en">And  David  and  Solomon,  when  they once  ruled  with  regard  to  someone’s crop  that  was  destroyed  by  another’s  sheep,  we  witnessed  their judgment.</p>
+<p lang="tr">Ve Davut ve Süleyman, bir defasında başkasının koyunları tarafından tahrip edilmiş olan birinin ekinine ilişkin olarak hüküm verdiklerinde, onların hükmüne şahit olduk.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:79</strong> — We  granted  Solomon  the  correct understanding,  though  we  endowed both  of  them  with  wisdom  and knowledge.  We  committed  the mountains  to  serve  David  in  glorifying  (God),  as  well  as  the  birds.  This is what we did.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:15</strong> — We endowed  David and  Solomon with knowledge, and they said, “Praise GOD for blessing us more than  many  of  His  believing  servants.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:20</strong> — We  strengthened  his  kingship,  and endowed  him  with  wisdom  and good logic.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:24</strong> — He said, “He is being unfair to you by asking to combine your sheep with his. Most people who combine their properties treat each other unfairly, except those who believe and work righteousness, and these are so few.” Afterwards, David wondered if he made the right judgment. He thought that we were testing him. He then implored his Lord for forgiveness, bowed down, and repented.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:26</strong> — O David, we have made you a ruler on earth. Therefore, you shall judge among the people equitably, and do not  follow your personal  opinion, lest it diverts you from the way of GOD. Surely, those who stray off the way of GOD incur severe retribution for forgetting the Day of Reckoning.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:58</strong> — GOD  commands  you  to  give  back anything  the  people  have  entrusted to  you.  If  you  judge  among  the  people,  you  shall  judge  equitably.  The best  enlightenment  indeed  is  what GOD  recommends  for  you.  GOD  is Hearer, Seer.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:47</strong> — We will establish the scales of justice on the Day of Resurrection.  No  soul  will  suffer  the  least  injustice. Even  the  equivalent  of  a  mustard seed  will  be  accounted  for.  We  are the most efficient reckoners.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

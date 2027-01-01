@@ -42,6 +42,22 @@ export function mountReflectionAudio() {
   const play = el<HTMLButtonElement>('play'), prev = el<HTMLButtonElement>('prev'), next = el<HTMLButtonElement>('next');
   const stop = el<HTMLButtonElement>('stop'), locate = el<HTMLButtonElement>('locate');
   const controls = el<HTMLElement>('controls');
+  const header = el<HTMLElement>('header');
+  const settings = el<HTMLElement>('settings');
+  const toggle = el<HTMLButtonElement>('toggle');
+  const follow = el<HTMLInputElement>('follow');
+  const mini = el<HTMLElement>('mini');
+  const miniPlay = el<HTMLButtonElement>('mini-play'), miniStop = el<HTMLButtonElement>('mini-stop');
+  let playbackStarted = false;
+  let preparingPlayback = false;
+  let followFrame: number | undefined;
+  toggle.addEventListener('click', () => {
+    settings.hidden = !settings.hidden;
+    toggle.setAttribute('aria-expanded', String(!settings.hidden));
+  });
+  // The same playback handlers are used from both control locations.
+  miniPlay.addEventListener('click', () => play.click());
+  miniStop.addEventListener('click', () => stop.click());
   const prefix = `bk:reader:v1:`;
   const bookmarkKey = `${prefix}position:${panel.dataset.articlePath ?? location.pathname}`;
   const prefsKey = `${prefix}prefs:${lang}`;
@@ -59,7 +75,7 @@ export function mountReflectionAudio() {
   function hasVoice() { return Boolean(selectedVoice() || selectedNeural()); }
   function setNeuralStatus(text: string) { if (neuralStatus) neuralStatus.textContent = text; }
   function endPreview() { if (cancelPreview) { cancelPreview(); cancelPreview=undefined; } if(preview) preview.textContent='Örnek sesi dinle'; }
-  function invalidateAction() { actionSerial++; preparing=false; endPreview(); }
+  function invalidateAction() { actionSerial++; preparing=false; preparingPlayback=false; endPreview(); }
   function rememberPrefs() { save(prefsKey, { voice: preferredVoice, rate: rate.value }); }
   const labels = {
     idle: tr ? 'Dinlemeye hazır' : 'Ready to listen',
@@ -73,6 +89,35 @@ export function mountReflectionAudio() {
   for (const [i, s] of plan.sections.entries()) section.add(new Option(s.label, String(i)));
   position.max = String(plan.chunks.length);
   function sectionIndex(index: number) { return plan.chunks[Math.min(index, plan.chunks.length - 1)]?.section ?? 0; }
+  function cancelFollow() {
+    if (followFrame !== undefined) cancelAnimationFrame(followFrame);
+    followFrame = undefined;
+  }
+  function centerReadingBlock(block: Element, automatic = false) {
+    cancelFollow();
+    // The reading plan includes collapsed article summaries. Open ancestors so
+    // the highlighted paragraph has a real layout box before scrolling.
+    for (let p = block.parentElement; p && p !== article; p = p.parentElement) {
+      if (p.tagName === 'DETAILS') (p as HTMLDetailsElement).open = true;
+    }
+    followFrame = requestAnimationFrame(() => {
+      followFrame = undefined;
+      if (!block.isConnected || (automatic && (!follow.checked || highlighted !== block))) return;
+      const rect = block.getBoundingClientRect();
+      if (!rect.height) return;
+      const viewport = window.visualViewport;
+      const center = (viewport?.offsetTop ?? 0) + (viewport?.height ?? window.innerHeight) / 2;
+      const delta = rect.top + rect.height / 2 - center;
+      if (Math.abs(delta) < 12) return;
+      window.scrollTo({ top: Math.max(0, window.scrollY + delta), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    });
+  }
+  function syncMini(s: ReaderSnapshot) {
+    const r = header.getBoundingClientRect();
+    const inView = r.height > 0 && r.bottom > 60 && r.top < window.innerHeight - 45;
+    const active = playbackStarted && (preparingPlayback || s.status === 'playing' || s.status === 'paused' || s.status === 'error');
+    mini.hidden = !active || inView;
+  }
   function update(s: ReaderSnapshot) {
     const si = sectionIndex(s.index);
     position.value = String(s.index);
@@ -83,17 +128,32 @@ export function mountReflectionAudio() {
     if (s.status === 'error' && selectedNeural()) setNeuralStatus(`Yapay zekâ sesi başlatılamadı (${s.error}). Devam et veya cihaz sesi seç.`);
     else if (s.status !== 'playing' && !cancelPreview && !preparing) setNeuralStatus('');
     if (status.textContent !== msg) status.textContent = msg;
-    el('play-label').textContent = s.status === 'playing' ? (tr ? 'Duraklat' : 'Pause') : s.status === 'finished' ? (tr ? 'Yeniden dinle' : 'Listen again') : s.status === 'paused' || s.status === 'error' || s.index > 0 ? (tr ? 'Devam et' : 'Resume') : (tr ? 'Dinle' : 'Listen');
-    el('play-icon').textContent = s.status === 'playing' ? 'Ⅱ' : '▶';
-    play.disabled = !hasVoice();
+    const playLabel = preparingPlayback ? (tr ? 'İptal' : 'Cancel') : s.status === 'playing' ? (tr ? 'Duraklat' : 'Pause') : s.status === 'finished' ? (tr ? 'Yeniden dinle' : 'Listen again') : s.status === 'paused' || s.status === 'error' || s.index > 0 ? (tr ? 'Devam et' : 'Resume') : (tr ? 'Dinle' : 'Listen');
+    const playIcon = preparingPlayback ? '■' : s.status === 'playing' ? 'Ⅱ' : '▶';
+    el('play-label').textContent = playLabel;
+    el('play-icon').textContent = playIcon;
+    el('mini-label').textContent = playLabel;
+    el('mini-icon').textContent = playIcon;
+    el('mini-count').textContent = `${Math.round(s.index / s.total * 100)}%`;
+    play.disabled = !hasVoice() && !preparingPlayback && s.status !== 'playing';
+    miniPlay.disabled = play.disabled;
     if (preview) preview.disabled = !selectedNeural();
     if (clearModels) clearModels.disabled = !neuralAvailable;
     prev.disabled = si <= 0;
     next.disabled = si >= plan.sections.length - 1;
-    stop.disabled = s.index === 0 && s.status === 'idle';
+    stop.disabled = !preparingPlayback && s.index === 0 && s.status === 'idle';
+    miniStop.disabled = stop.disabled;
     locate.disabled = s.index >= s.total || !plan.chunks[s.index]?.block;
     const target = s.status === 'playing' ? plan.chunks[s.index]?.block ?? null : null;
-    if (target !== highlighted) { highlighted?.classList.remove('ra-reading-block'); target?.classList.add('ra-reading-block'); highlighted = target; }
+    if (target !== highlighted) {
+      cancelFollow();
+      highlighted?.classList.remove('ra-reading-block');
+      target?.classList.add('ra-reading-block');
+      highlighted = target;
+      if (target && follow.checked) centerReadingBlock(target, true);
+    }
+    if (s.status === 'finished') playbackStarted = false;
+    syncMini(s);
     save(bookmarkKey, { signature: plan.signature, index: s.status === 'finished' ? 0 : s.index });
   }
   const reader = createReflectionReader({ synth, makeUtterance: text => new SpeechSynthesisUtterance(text), chunks: plan.chunks, lang, getVoice: selectedVoice, getRate: () => Number(rate.value), onChange: update,
@@ -133,16 +193,19 @@ export function mountReflectionAudio() {
     invalidateAction();
     if (reader.snapshot().status === 'playing') { reader.pause(); return; }
     refreshVoices();
+    if (!hasVoice()) return;
+    playbackStarted = true;
     if (selectedNeural() && neural) {
-      const ticket = actionSerial; const model = selectedNeural(); preparing=true;
+      const ticket = actionSerial; const model = selectedNeural(); preparing=true; preparingPlayback=true;
+      update(reader.snapshot());
       setNeuralStatus('Ses çıkışı hazırlanıyor…');
       // unlock invokes AudioContext.resume during this click, before any network wait.
-      void neural.unlock().then(() => { if (ticket !== actionSerial || selectedNeural() !== model) { if(ticket === actionSerial) preparing=false; return; } approvedNeural=model; preparing=false; reader.play(); }, () => {
-        if(ticket!==actionSerial)return;preparing=false;setNeuralStatus('Ses çıkışı başlatılamadı. Tekrar Dinle düğmesine bas.');
+      void neural.unlock().then(() => { if (ticket !== actionSerial || selectedNeural() !== model) { if(ticket === actionSerial) { preparing=false; preparingPlayback=false; update(reader.snapshot()); } return; } approvedNeural=model; preparing=false; preparingPlayback=false; reader.play(); }, () => {
+        if(ticket!==actionSerial)return;preparing=false;preparingPlayback=false;update(reader.snapshot());setNeuralStatus('Ses çıkışı başlatılamadı. Tekrar Dinle düğmesine bas.');
       });
     } else reader.play();
   });
-  stop.addEventListener('click', () => { invalidateAction(); reader.stop(); });
+  stop.addEventListener('click', () => { playbackStarted=false; invalidateAction(); reader.stop(); });
   position.addEventListener('change', () => move(Number(position.value)));
   section.addEventListener('change', () => move(plan.sections[Number(section.value)]?.start ?? 0));
   prev.addEventListener('click', () => move(plan.sections[Math.max(0, sectionIndex(reader.snapshot().index) - 1)]?.start ?? 0));
@@ -167,18 +230,29 @@ export function mountReflectionAudio() {
   locate.addEventListener('click', () => {
     const block = plan.chunks[reader.snapshot().index]?.block;
     if (!block) return;
-    for (let p = block.parentElement; p && p !== article; p = p.parentElement) if (p.tagName === 'DETAILS') (p as HTMLDetailsElement).open = true;
-    block.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    centerReadingBlock(block);
   });
+  follow.addEventListener('change', () => {
+    if (!follow.checked) cancelFollow();
+    else if (highlighted) centerReadingBlock(highlighted, true);
+  });
+  // Keep pause/resume and stop reachable even when automatic following moves
+  // the article header offscreen. Do not pin the large settings panel.
+  const onViewportChange = () => syncMini(reader.snapshot());
+  const observer = typeof IntersectionObserver === 'function' ? new IntersectionObserver(onViewportChange, {threshold:[0, .5, 1]}) : undefined;
+  observer?.observe(header);
+  window.addEventListener('resize', onViewportChange);
+  if (!observer) window.addEventListener('scroll', onViewportChange, {passive:true});
   const saved = read(bookmarkKey);
   if (saved?.signature === plan.signature && Number.isInteger(saved.index) && saved.index > 0 && saved.index < plan.chunks.length) reader.seek(saved.index);
   nativeSynth?.addEventListener('voiceschanged', refreshVoices);
   // Some browsers deliver voice lists a little after page load.
   const voiceRetry = window.setTimeout(refreshVoices, 900);
-  function onPageHide() { invalidateAction(); reader.pause(); neural?.release(); }
-  function dispose() { onPageHide(); neural?.dispose(); clearTimeout(voiceRetry); nativeSynth?.removeEventListener('voiceschanged', refreshVoices); window.removeEventListener('pagehide', onPageHide); }
+  function onPageHide() { playbackStarted=false; invalidateAction(); reader.pause(); cancelFollow(); neural?.release(); mini.hidden=true; }
+  function dispose() { onPageHide(); neural?.dispose(); clearTimeout(voiceRetry); nativeSynth?.removeEventListener('voiceschanged', refreshVoices); window.removeEventListener('pagehide', onPageHide); observer?.disconnect(); window.removeEventListener('resize', onViewportChange); window.removeEventListener('scroll', onViewportChange); }
   window.addEventListener('pagehide', onPageHide);
   document.addEventListener('astro:before-swap', dispose, { once: true });
   refreshVoices();
   controls.hidden = false; unavailable.hidden = true;
+  syncMini(reader.snapshot());
 }

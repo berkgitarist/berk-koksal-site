@@ -76,27 +76,45 @@ Benim için bu soruların ağırlığı, kolayca taraf seçilememesinde. Bir ço
 
 Ana babadan öğrendiklerimizin hakikate eşit olmadığını [4:59’da Belirtilen Aramızdaki Sorumlular Kim?](https://berkkoksal.com/tr/writings/4-59-aramizdaki-sorumlular-kim_tr/) tefekkürümdeki otorite sorusundan ayrı tutamıyorum. Bir kişinin ailede söz sahibi olması, o kişinin sözünün sorgulanamaz olması demek değildir. Fakat sorgulama hakkı da insanı sevgisiz ve kırıcı konuşmaya davet etmez. İşte bu iki sınırın arasında, cevapları kadar soruları da önemli bir tefekkür başlıyor.
 
-## Özet
-
-> **17:23**
->
-> وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا
->
-> Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.
->
-> Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **17:24** — Ve onlar için alçak gönüllülüğün ve iyiliğin kanatlarını indir ve de ki: “Rabbim, onlara merhamet et, çünkü onlar beni bebeklikten itibaren yetiştirdiler.”
-
-> **31:15** — Eğer seni Benim yanımda herhangi bir put edinmeye zorlamaya çalışırlarsa, onlara itaat etme. Ancak bu dünyada onlara dostça davranmaya devam et. Yalnızca Bana teslim olmuş olanların yolunu takip et. Nihayetinde, hepinizin geri dönüşü Banadır, sonra Ben size yapmış olduğunuz her şeyi bildiririm.
-
-> **2:233** — Boşanmış anneler, eğer baba bunu arzu ederse, bebeklerini iki tam yıl emzirsinler. Baba, annenin yiyeceğini ve kıyafetini adil bir şekilde sağlasın. Hiç kimseye kapasitesinin üstünde yük yüklenmesin. Ne anne kendi bebeği yüzünden zarara uğrasın, ne de baba kendi bebeği yüzünden zarara uğrasın. (Eğer baba ölürse) onun mirasçısı bu sorumlulukları üstlensin. Eğer bebeğin ebeveynleri, gereken istişareyi yaptıktan sonra, karşılıklı olarak sütten kesme konusunda uzlaşırlarsa, bunu yapmakla bir hata işlemezler. Onlara adil bir şekilde ödeme yaptığınız sürece sütanneler tutmakla bir hata işlemezsiniz. TANRI’yı gözetin ve bilin ki TANRI yaptığınız her şeyi Görendir.
-
-> **4:135** — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **24:32** — Aranızdaki bekâr olanları evlenmeye gayretlendirin. Onlar, eğer yoksul iseler erkek ve kadın hizmetkârlarınız arasındaki doğru kimselerle evlenebilirler. TANRI onları O’nun lütfundan zengin edecektir. TANRI Cömerttir, Bilendir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:23</strong></p>
+<p dir="rtl" lang="ar">وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا</p>
+<p lang="en">Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.</p>
+<p lang="tr">Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:24</strong> — Ve onlar için alçak gönüllülüğün ve iyiliğin kanatlarını indir ve de ki: “Rabbim, onlara merhamet et, çünkü onlar beni bebeklikten itibaren yetiştirdiler.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>31:15</strong> — Eğer seni Benim yanımda herhangi bir put edinmeye zorlamaya çalışırlarsa, onlara itaat etme. Ancak bu dünyada onlara dostça davranmaya devam et. Yalnızca Bana teslim olmuş olanların yolunu takip et. Nihayetinde, hepinizin geri dönüşü Banadır, sonra Ben size yapmış olduğunuz her şeyi bildiririm.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:233</strong> — Boşanmış anneler, eğer baba bunu arzu ederse, bebeklerini iki tam yıl emzirsinler. Baba, annenin yiyeceğini ve kıyafetini adil bir şekilde sağlasın. Hiç kimseye kapasitesinin üstünde yük yüklenmesin. Ne anne kendi bebeği yüzünden zarara uğrasın, ne de baba kendi bebeği yüzünden zarara uğrasın. (Eğer baba ölürse) onun mirasçısı bu sorumlulukları üstlensin. Eğer bebeğin ebeveynleri, gereken istişareyi yaptıktan sonra, karşılıklı olarak sütten kesme konusunda uzlaşırlarsa, bunu yapmakla bir hata işlemezler. Onlara adil bir şekilde ödeme yaptığınız sürece sütanneler tutmakla bir hata işlemezsiniz. TANRI’yı gözetin ve bilin ki TANRI yaptığınız her şeyi Görendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>24:32</strong> — Aranızdaki bekâr olanları evlenmeye gayretlendirin. Onlar, eğer yoksul iseler erkek ve kadın hizmetkârlarınız arasındaki doğru kimselerle evlenebilirler. TANRI onları O’nun lütfundan zengin edecektir. TANRI Cömerttir, Bilendir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Ana Babaya Hürmet: Buyruğun Başladığı Yer
 

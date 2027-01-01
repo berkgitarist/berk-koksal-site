@@ -177,6 +177,13 @@ This is why 2:152 stands at the center. The verse does not leave gratitude by it
 </section>
 
 <section class="article-summary__section">
+<h3>10. Knowing That I Do Not Know in the Face of Visible and Hidden Blessings</h3>
+<blockquote>
+<p><strong>31:20</strong> — Do you not see that GOD has placed everything in the heavens and on the earth at your service and has showered His blessings upon you—visible and hidden? Yet some people argue about GOD without knowledge, without guidance, and without an enlightening scripture.</p>
+</blockquote>
+</section>
+
+<section class="article-summary__section">
 <h3>11. Gratitude, Monotheism, and the Limits of Authority</h3>
 <blockquote>
 <p><strong>39:66</strong> — Therefore, worship GOD alone and be grateful.</p>

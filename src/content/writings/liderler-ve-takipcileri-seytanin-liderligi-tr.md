@@ -97,27 +97,45 @@ Burada “Şeytanın kuklası” sözünü kullanırken dikkatli olmam gerekiyor
 
 Önceki [Şeytanın Adımları](https://berkkoksal.com/tr/writings/seytanin_adimlari_tr/) tefekkürümde sapmanın bir anda mı gerçekleştiğini sormuştum. Şimdi aynı meselenin toplumsal yüzüne bakmak istiyorum. Bir insanın hatası, ne zaman başkalarına yol göstermek iddiasına dönüşüyor? Ve arkasından gidenler, ne zaman kendi sorularını sormayı bırakıyor?
 
-## Özet
-
-> **2:166**
->
-> إِذْ تَبَرَّأَ ٱلَّذِينَ ٱتُّبِعُوا۟ مِنَ ٱلَّذِينَ ٱتَّبَعُوا۟ وَرَأَوُا۟ ٱلْعَذَابَ وَتَقَطَّعَتْ بِهِمُ ٱلْأَسْبَابُ
->
-> Those  who  were  followed  will  disown  those  who  followed  them.* They  will  see  the  retribution,  and  all ties among them will be severed.
->
-> Takip edilenler, kendilerini takip edenleri sahiplenmeyecekler.* Onlar azabı görecekler ve aralarındaki bütün bağlar koparılacak.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **14:22** — Ve şeytan, hüküm verildikten sonra, diyecek ki: “TANRI size hak olan vaadi vadetmiştir ben de size vaatte bulundum, fakat ben sözümden döndüm. Sizin üzerinizde hiçbir gücüm yoktu; ben sadece sizi davet ettim ve siz de davetimi kabul ettiniz. Bu nedenle beni suçlamayın ve sadece kendinizi suçlayın. Ne benim şikâyetim size yardımcı olabilir, ne de sizin şikâyetiniz bana yardımcı olabilir. Beni putlaştırmanızı inkâr etmiş bulunuyorum. Haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.”
-
-> **16:63** — TANRI’ya ant olsun, biz senden önceki topluluklara da (elçiler) gönderdik, fakat şeytan onların işlerini gözlerinde süsledi. Sonuç olarak, onların efendisi artık odur ve onlar acı veren bir azabı üzerlerine çekmişlerdir.
-
-> **34:21** — Onların üzerinde hiçbir zaman herhangi bir gücü olmadı. Ancak biz böylece Ahirete inananları, onun hakkında şüphe duyanlardan ayırırız.* Senin Rabbin her şeyde tam kontrol durumundadır.
-
-> **36:60** — Ey Âdemoğulları, şeytana tapmayacaksınız diye sizinle antlaşma yapmadım mı? Sizin en azılı düşmanınız odur diye?
-
-> **36:61** — Ve yalnızca Bana tapın diye? Doğru yol budur.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:166</strong></p>
+<p dir="rtl" lang="ar">إِذْ تَبَرَّأَ ٱلَّذِينَ ٱتُّبِعُوا۟ مِنَ ٱلَّذِينَ ٱتَّبَعُوا۟ وَرَأَوُا۟ ٱلْعَذَابَ وَتَقَطَّعَتْ بِهِمُ ٱلْأَسْبَابُ</p>
+<p lang="en">Those  who  were  followed  will  disown  those  who  followed  them.* They  will  see  the  retribution,  and  all ties among them will be severed.</p>
+<p lang="tr">Takip edilenler, kendilerini takip edenleri sahiplenmeyecekler.* Onlar azabı görecekler ve aralarındaki bütün bağlar koparılacak.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>14:22</strong> — Ve şeytan, hüküm verildikten sonra, diyecek ki: “TANRI size hak olan vaadi vadetmiştir ben de size vaatte bulundum, fakat ben sözümden döndüm. Sizin üzerinizde hiçbir gücüm yoktu; ben sadece sizi davet ettim ve siz de davetimi kabul ettiniz. Bu nedenle beni suçlamayın ve sadece kendinizi suçlayın. Ne benim şikâyetim size yardımcı olabilir, ne de sizin şikâyetiniz bana yardımcı olabilir. Beni putlaştırmanızı inkâr etmiş bulunuyorum. Haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:63</strong> — TANRI’ya ant olsun, biz senden önceki topluluklara da (elçiler) gönderdik, fakat şeytan onların işlerini gözlerinde süsledi. Sonuç olarak, onların efendisi artık odur ve onlar acı veren bir azabı üzerlerine çekmişlerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>34:21</strong> — Onların üzerinde hiçbir zaman herhangi bir gücü olmadı. Ancak biz böylece Ahirete inananları, onun hakkında şüphe duyanlardan ayırırız.* Senin Rabbin her şeyde tam kontrol durumundadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:60</strong> — Ey Âdemoğulları, şeytana tapmayacaksınız diye sizinle antlaşma yapmadım mı? Sizin en azılı düşmanınız odur diye?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:61</strong> — Ve yalnızca Bana tapın diye? Doğru yol budur.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Takip Edilenler Neden Takip Edenleri Sahiplenmeyecek?
 

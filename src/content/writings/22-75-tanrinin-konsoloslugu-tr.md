@@ -129,43 +129,85 @@ Bu soruları düşünürken aklımda bir başka şey de vardı. Bir elçinin şa
 
 22:75'in ilk kelimesi bile düşüncemi yönlendirmeye yeterli geliyor: Seçen kim? Sorumu oradan başlatıyorum.
 
-## Özet
-
-> **22:75**
->
-> ٱللَّهُ يَصْطَفِى مِنَ ٱلْمَلَٰٓئِكَةِ رُسُلًا وَمِنَ ٱلنَّاسِ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ
->
-> GOD  chooses  from  among  the  angels  messengers,  as  well  as  from among  the  people.  GOD  is  Hearer, Seer.
->
-> TANRI, melekler arasından da, insanlar arasından da elçiler seçer. TANRI İşitendir, Görendir.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **22:76** — O onların geçmişini ve geleceğini bilir. Bütün işlerin nihai kontrolü TANRI’ya aittir.
-
-> **42:11** — Gökleri ve yeryüzünü Başlatan. O, kendi aranızdan sizin için eşler yarattı—ve ayrıca hayvanlar için de. O böylece size çoğalmanız için gereken imkânları sağlar. O’na denk hiçbir şey yoktur. O İşitendir, Görendir.
-
-> **35:1** — Gökleri ve yeryüzünü Başlatan, melekleri iki, üç ve dört kanatlı elçiler olmak üzere görevlendiren TANRI’ya övgüler olsun. O, yaratılışı irade ettiği gibi artırır. TANRI Her Şeye Gücü Yetendir.
-
-> **42:51** — Hiçbir insan, ilham yoluyla olması veya bir bariyer arkasından olması veya O’nun irade ettiği şeyi onun aracılığıyla vahyettiği bir elçi göndermesi dışında TANRI’yla haberleşemez. O Yücedir, En Bilgedir.
-
-> **16:36** — Biz her topluluğa, “TANRI’ya tapın ve putperestlikten uzak durun” diyen bir elçi gönderdik. Devamında, bazılarına TANRI tarafından rehberlik edildi, oysa diğerleri sapmaya bırakıldı. Yeryüzünü dolaşın ve reddedenlerin akıbetlerine dikkat edin.
-
-> **21:25** — Senden önce hiçbir elçi göndermedik ki, şu vahiyle göndermiş olmayalım: “Benden başka tanrı yok; yalnızca Bana tapın.”
-
-> **5:67** — Ey elçi, Rabbinden sana vahyedileni ilet—sen bunu yapıncaya dek O’nun mesajını iletmiş olmazsın—ve TANRI seni insanlardan koruyacaktır. TANRI inkâr eden insanlara rehberlik etmez.
-
-> **5:99** — Elçinin tek görevi mesajı iletmektir ve TANRI beyan ettiğiniz ve gizlediğiniz her şeyi bilir.
-
-> **4:80** — Her kim elçiye itaat ederse TANRI’ya itaat etmektedir. Yüz çevirenlere gelince, biz seni onların bekçisi olarak göndermedik.
-
-> **4:165** — Müjdeyi de uyarıları da iletmek üzere elçiler. Böylece, bütün bu elçiler onlara geldikten sonra, TANRI ile karşı karşıya geldiklerinde insanların hiçbir bahanesi olmayacaktır. TANRI Kudretlidir, En Bilgedir.
-
-> **2:186** — Benim kullarım sana Beni sorduklarında, Ben her zaman yakınım. Bana dua ettiklerinde Ben onların dualarını yanıtlarım. İnsanlar da rehberlik edilmek için Bana yanıt versinler ve Bana inansınlar.
-
-> **22:78** — TANRI uğrunda, O’nun uğrunda çaba sarf etmeniz gerektiği gibi çaba sarf edin. O sizi seçti ve dininizi—babanız İbrahim’in dinini—uygulamada size hiçbir zorluk yüklemedi. Sizi başlangıçta “Teslimolanlar” diye adlandıran odur. Böylece, elçi aranızda bir şahitlik görevi görsün ve siz insanlar arasında şahitlik görevi görün. Bu nedenle, İletişim Dualarını (Namazı) gözetin ve zorunlu bağışı (Zekâtı) verin ve TANRI’ya sımsıkı tutunun; O sizin Rabbinizdir, en iyi Rab ve en iyi Destekçi.
-
-> **6:164** — De ki: “Her şeyin Rabbi O iken, efendi olarak TANRI’dan başkasını mı arayayım? Hiçbir nefis, kendi işleri dışında fayda görmez ve hiç kimse başkasının yükünü yüklenmez. En nihayetinde Rabbinize geri dönersiniz, ardından O, bütün ihtilaflarınıza dair sizi bilgilendirir.”
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:75</strong></p>
+<p dir="rtl" lang="ar">ٱللَّهُ يَصْطَفِى مِنَ ٱلْمَلَٰٓئِكَةِ رُسُلًا وَمِنَ ٱلنَّاسِ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ</p>
+<p lang="en">GOD  chooses  from  among  the  angels  messengers,  as  well  as  from among  the  people.  GOD  is  Hearer, Seer.</p>
+<p lang="tr">TANRI, melekler arasından da, insanlar arasından da elçiler seçer. TANRI İşitendir, Görendir.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:76</strong> — O onların geçmişini ve geleceğini bilir. Bütün işlerin nihai kontrolü TANRI’ya aittir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:11</strong> — Gökleri ve yeryüzünü Başlatan. O, kendi aranızdan sizin için eşler yarattı—ve ayrıca hayvanlar için de. O böylece size çoğalmanız için gereken imkânları sağlar. O’na denk hiçbir şey yoktur. O İşitendir, Görendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:1</strong> — Gökleri ve yeryüzünü Başlatan, melekleri iki, üç ve dört kanatlı elçiler olmak üzere görevlendiren TANRI’ya övgüler olsun. O, yaratılışı irade ettiği gibi artırır. TANRI Her Şeye Gücü Yetendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:51</strong> — Hiçbir insan, ilham yoluyla olması veya bir bariyer arkasından olması veya O’nun irade ettiği şeyi onun aracılığıyla vahyettiği bir elçi göndermesi dışında TANRI’yla haberleşemez. O Yücedir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:36</strong> — Biz her topluluğa, “TANRI’ya tapın ve putperestlikten uzak durun” diyen bir elçi gönderdik. Devamında, bazılarına TANRI tarafından rehberlik edildi, oysa diğerleri sapmaya bırakıldı. Yeryüzünü dolaşın ve reddedenlerin akıbetlerine dikkat edin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:25</strong> — Senden önce hiçbir elçi göndermedik ki, şu vahiyle göndermiş olmayalım: “Benden başka tanrı yok; yalnızca Bana tapın.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:67</strong> — Ey elçi, Rabbinden sana vahyedileni ilet—sen bunu yapıncaya dek O’nun mesajını iletmiş olmazsın—ve TANRI seni insanlardan koruyacaktır. TANRI inkâr eden insanlara rehberlik etmez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:99</strong> — Elçinin tek görevi mesajı iletmektir ve TANRI beyan ettiğiniz ve gizlediğiniz her şeyi bilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:80</strong> — Her kim elçiye itaat ederse TANRI’ya itaat etmektedir. Yüz çevirenlere gelince, biz seni onların bekçisi olarak göndermedik.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:165</strong> — Müjdeyi de uyarıları da iletmek üzere elçiler. Böylece, bütün bu elçiler onlara geldikten sonra, TANRI ile karşı karşıya geldiklerinde insanların hiçbir bahanesi olmayacaktır. TANRI Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:186</strong> — Benim kullarım sana Beni sorduklarında, Ben her zaman yakınım. Bana dua ettiklerinde Ben onların dualarını yanıtlarım. İnsanlar da rehberlik edilmek için Bana yanıt versinler ve Bana inansınlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:78</strong> — TANRI uğrunda, O’nun uğrunda çaba sarf etmeniz gerektiği gibi çaba sarf edin. O sizi seçti ve dininizi—babanız İbrahim’in dinini—uygulamada size hiçbir zorluk yüklemedi. Sizi başlangıçta “Teslimolanlar” diye adlandıran odur. Böylece, elçi aranızda bir şahitlik görevi görsün ve siz insanlar arasında şahitlik görevi görün. Bu nedenle, İletişim Dualarını (Namazı) gözetin ve zorunlu bağışı (Zekâtı) verin ve TANRI’ya sımsıkı tutunun; O sizin Rabbinizdir, en iyi Rab ve en iyi Destekçi.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:164</strong> — De ki: “Her şeyin Rabbi O iken, efendi olarak TANRI’dan başkasını mı arayayım? Hiçbir nefis, kendi işleri dışında fayda görmez ve hiç kimse başkasının yükünü yüklenmez. En nihayetinde Rabbinize geri dönersiniz, ardından O, bütün ihtilaflarınıza dair sizi bilgilendirir.”</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Bir Kapı, Bir Mektup, Bir Gönderen
 

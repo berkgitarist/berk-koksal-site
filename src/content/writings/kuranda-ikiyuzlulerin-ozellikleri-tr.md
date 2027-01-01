@@ -109,31 +109,55 @@ Bu nedenle bir insanın alnına 'ikiyüzlü' damgası vurmak için yazmıyorum. 
 
 Önceki [Şeytanın Adımları](https://berkkoksal.com/tr/writings/seytanin_adimlari_tr/) tefekkürümde yanlış yöne gidişin nasıl adım adım oluşabildiğini, [4:59'da Belirtilen Aramızdaki Sorumlular Kim?](https://berkkoksal.com/tr/writings/4-59-aramizdaki-sorumlular-kim_tr/) yazımda ise insan otoritesinin sınırını düşünmüştüm. Burada iki soru birleşiyor: İnsan kendi davranışını güzelleştirip başkalarını da buna ikna etmeye başladığında ne olur? Ve bir başkasının samimiyetini ölçerken kendi bilgimin sınırını unutur muyum?
 
-## Özet
-
-> **2:8**
->
-> وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ
->
-> Then there are those who say, “We believe in GOD and the Last Day,” while they are not believers.
->
-> Sonra inanan olmadıkları hâlde “Biz TANRI’ya ve Son Gün’e inanıyoruz” diyenler vardır.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **2:9** — Onlar TANRI’yı ve inananları aldatmaya çalışırken, farkında olmadan sadece kendilerini aldatırlar.
-
-> **2:11** — Onlara “Kötülük yapmayın.” denildiğinde, “Ama biz doğru olanlarız!” derler.
-
-> **4:142** — İkiyüzlüler TANRI’yı aldattıklarını sanırlar, fakat onları oyalayan O’dur. İletişim Duaları (Namazları) için kalktıklarında tembel bir şekilde kalkarlar. Bunun nedeni, onların insanlar önünde sadece gösteriş yapmaları ve TANRI’yı nadiren düşünmeleridir.
-
-> **9:67** — İkiyüzlü erkekler ve ikiyüzlü kadınlar birbirlerine aittir − kötülüğü savunup doğruluğa engel olurlar ve onlar cimridirler. Onlar TANRI’yı unuttular, bu yüzden O da onları unuttu. İkiyüzlüler tam olarak kötüdürler.
-
-> **63:1** — İkiyüzlüler sana geldiklerinde, “Şahitlik ederiz ki sen TANRI’nın elçisisin”* derler. TANRI, senin O’nun elçisi olduğunu bilir ve TANRI şahitlik eder ki ikiyüzlüler yalancıdır.
-
-> **9:101** — Çevrenizdeki Araplar arasında ikiyüzlüler vardır. Ayrıca şehir sakinleri arasında da ikiyüzlülüğe alışmış olanlar vardır. Sen onları bilmezsin, ama biz onları biliriz. Onlar için azabı ikiye katlayacağız, sonra sonunda korkunç bir azaba bırakılacaklardır.
-
-> **4:146** — Sadece tövbe edenler, kendilerini düzeltenler, TANRI’ya sımsıkı tutunanlar ve dinlerini mutlak şekilde yalnızca TANRI’ya adayanlar, inananlarla beraber sayılacaklardır. TANRI inananları büyük bir mükâfatla nimetlendirecektir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:8</strong></p>
+<p dir="rtl" lang="ar">وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ</p>
+<p lang="en">Then there are those who say, “We believe in GOD and the Last Day,” while they are not believers.</p>
+<p lang="tr">Sonra inanan olmadıkları hâlde “Biz TANRI’ya ve Son Gün’e inanıyoruz” diyenler vardır.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:9</strong> — Onlar TANRI’yı ve inananları aldatmaya çalışırken, farkında olmadan sadece kendilerini aldatırlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:11</strong> — Onlara “Kötülük yapmayın.” denildiğinde, “Ama biz doğru olanlarız!” derler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:142</strong> — İkiyüzlüler TANRI’yı aldattıklarını sanırlar, fakat onları oyalayan O’dur. İletişim Duaları (Namazları) için kalktıklarında tembel bir şekilde kalkarlar. Bunun nedeni, onların insanlar önünde sadece gösteriş yapmaları ve TANRI’yı nadiren düşünmeleridir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:67</strong> — İkiyüzlü erkekler ve ikiyüzlü kadınlar birbirlerine aittir − kötülüğü savunup doğruluğa engel olurlar ve onlar cimridirler. Onlar TANRI’yı unuttular, bu yüzden O da onları unuttu. İkiyüzlüler tam olarak kötüdürler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>63:1</strong> — İkiyüzlüler sana geldiklerinde, “Şahitlik ederiz ki sen TANRI’nın elçisisin”* derler. TANRI, senin O’nun elçisi olduğunu bilir ve TANRI şahitlik eder ki ikiyüzlüler yalancıdır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:101</strong> — Çevrenizdeki Araplar arasında ikiyüzlüler vardır. Ayrıca şehir sakinleri arasında da ikiyüzlülüğe alışmış olanlar vardır. Sen onları bilmezsin, ama biz onları biliriz. Onlar için azabı ikiye katlayacağız, sonra sonunda korkunç bir azaba bırakılacaklardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:146</strong> — Sadece tövbe edenler, kendilerini düzeltenler, TANRI’ya sımsıkı tutunanlar ve dinlerini mutlak şekilde yalnızca TANRI’ya adayanlar, inananlarla beraber sayılacaklardır. TANRI inananları büyük bir mükâfatla nimetlendirecektir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 <div style="margin: 36px 0 44px; padding: 24px; background: #f3faf6; border-radius: 18px; color: #166b46;">
   <p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em;">

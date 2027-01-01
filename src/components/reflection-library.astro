@@ -64,7 +64,7 @@ const copy = tr ? {
   badge: "Yazılar", heading: "KURAN Tefekkür Kütüphanesi",
   intro: "KURAN, zikir, maneviyat, müzik ve çağdaş yaşam üzerine makaleler ve tefekkürler.",
   languageNote: "Türkçe özgün metinler • İngilizce çeviriler de mevcut",
-  discover: "Kütüphaneyi keşfet", search: "Tefekkür ara", placeholder: "Başlık, konu, kelime veya ayet (49:12)",
+  discover: "Kütüphaneyi keşfet", compactFilters: "Filtreler", compactReset: "Temizle", compactRandom: "Rastgele", filterMenu: "Filtreler ve araştırma seçenekleri", search: "Tefekkür ara", placeholder: "Başlık, konu, kelime veya ayet (49:12)",
   searchHelp: "Başlık, açıklama, etiket, konu ve kayıtlı ayet referanslarında ara. Örnek: 49:12, 17:23-24 veya sure Hucurat.",
   articles: "Tefekkür", topics: "Konu", bilingual: "İki dilde eser",
   filterTitle: "Konulara göre keşfet", topicHint: "Birden fazla konu seçebilirsin; sonuçlar seçilen tüm konuları içerir. Sayılar tüm arşive aittir.",
@@ -83,7 +83,7 @@ const copy = tr ? {
   badge: "Writings", heading: "Quran Reflections Library",
   intro: "Articles and reflections on the Quran, remembrance, spirituality, music and contemporary life.",
   languageNote: "Originally written in Turkish • Translated into English",
-  discover: "Explore the library", search: "Search reflections", placeholder: "Title, topic, keyword or verse (49:12)",
+  discover: "Explore the library", compactFilters: "Filters", compactReset: "Clear", compactRandom: "Random", filterMenu: "Filters and research options", search: "Search reflections", placeholder: "Title, topic, keyword or verse (49:12)",
   searchHelp: "Search titles, descriptions, tags, topics and indexed verse references. Examples: 49:12, 17:23-24 or surah Al-Hujurat.",
   articles: "Reflections", topics: "Topics", bilingual: "Bilingual works",
   filterTitle: "Explore by topic", topicHint: "Choose multiple topics to find reflections matching all selected topics. Counts refer to the full archive.",
@@ -136,11 +136,11 @@ const copy = tr ? {
 
 
     <section aria-labelledby="library-discover-title" class="writings-content-section library-discover">
-      <div class="library-panel rounded-[1.75rem] border border-accent/20 bg-accent/5 p-5 md:p-8">
+      <div class="library-panel rounded-2xl border border-accent/20 bg-accent/5">
         <div class="library-panel-header">
-          <div>
+          <div class="library-title-group">
             <p class="library-eyebrow">{copy.archive} / {lang.toUpperCase()}</p>
-            <h2 id="library-discover-title" class="mt-2 font-heading text-2xl font-bold text-maintext md:text-3xl">{copy.discover}</h2>
+            <h2 id="library-discover-title" class="library-compact-title">{copy.discover}</h2>
           </div>
           <dl class="library-stats">
             <div><dt>{copy.articles}</dt><dd>{articles.length}</dd></div>
@@ -150,82 +150,88 @@ const copy = tr ? {
         </div>
         <div data-library-controls hidden>
           <form class="library-search-form" role="search" data-library-form>
-            <label for="reflection-search" class="library-label">{copy.search}</label>
+            <label for="reflection-search" class="sr-only">{copy.search}</label>
             <div class="library-search-row">
               <div class="library-input-wrap">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
                 <input id="reflection-search" data-library-search type="search" maxlength="240" autocomplete="off" placeholder={copy.placeholder} aria-describedby="library-search-help" />
               </div>
-              <button type="button" data-library-reset class="library-reset">{copy.reset}</button>
+              <div class="library-toolbar-actions">
+                <button type="button" data-library-compact-toggle class="library-reset library-filter-toggle" aria-expanded="false" aria-controls="reflection-library-options" aria-label={copy.filterMenu} title={copy.filterMenu}>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="var(--color-background)"/><circle cx="15" cy="12" r="2" fill="var(--color-background)"/><circle cx="9" cy="17" r="2" fill="var(--color-background)"/></svg>
+                  <span>{copy.compactFilters}</span><span data-library-compact-count class="library-compact-count" hidden></span><svg class="library-filter-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+                </button>
+                <button type="button" class="library-reset research-random" data-library-random aria-label={copy.random} title={copy.randomHint} aria-describedby="library-random-hint">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h2c5 0 9 14 14 14h2m-4-4 4 4-4 4M3 19h2c2 0 4-3 5-5m4-4c1-3 3-5 5-5h2m-4-4 4 4-4 4"/></svg>
+                  {copy.compactRandom}
+                </button>
+                <button type="button" data-library-reset class="library-reset" aria-label={copy.reset} title={copy.reset}>{copy.compactReset}</button>
+              </div>
             </div>
-            <p id="library-search-help" class="library-help">{copy.searchHelp}</p>
             <p data-library-query-error hidden class="library-query-error" role="status">{copy.invalid}</p>
           </form>
-          <details class="library-topics" data-library-topics open>
-            <summary><span>{copy.filterTitle}</span><span class="library-selected-count" data-library-selected hidden></span></summary>
-            <p class="library-help mt-2">{copy.topicHint}</p>
-            <div class="library-chips" role="group" aria-label={copy.filterTitle}>
-              <button type="button" data-library-topic="" aria-pressed="true" class="library-chip">{copy.allTopics}</button>
-              {topicCounts.map((topic) => (
-                <button type="button" data-library-topic={topic.id} aria-pressed="false" class="library-chip">
-                  {topic.label}<span class="library-chip-count">{topic.count}</span>
-                </button>
-              ))}
-            </div>
-          </details>
-          <details class="library-topics library-research" data-library-research>
-            <summary><span>{copy.advanced}</span><span data-library-research-count class="library-selected-count" hidden></span></summary>
-            <p class="library-help mt-2">{copy.scopeHint}</p>
-            <div class="research-grid mt-4">
-              <label class="research-field">
-                <span class="library-label">{copy.scope}</span>
-                <select data-library-scope>
-                  <option value="all">{copy.allRefs}</option>
-                  <option value="primary">{copy.primary}</option>
-                  <option value="related">{copy.related}</option>
-                </select>
-              </label>
-              <label class="research-field">
-                <span class="library-label">{copy.surah}</span>
-                <select data-library-surah>
-                  <option value="">{copy.allSurahs}</option>
-                  {REFLECTION_SURAHS.map((surah) => (
-                    <option value={String(surah.number)} data-surah-label={`${surah.number}. ${surah[lang]}`}>
-                      {`${surah.number}. ${surah[lang]} (${referenceCounts.surahs.get(surah.number) ?? 0})`}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label class="research-field">
-                <span class="library-label">{copy.verse}</span>
-                <select data-library-verse data-all-label={copy.allVerses} data-disabled-label={copy.chooseSurah} disabled>
-                  <option value="">{copy.chooseSurah}</option>
-                </select>
-              </label>
-              <label class="research-field">
-                <span class="library-label">{copy.period}</span>
-                <select data-library-period>
-                  <option value="">{copy.allPeriods}</option>
-                  {archivePeriods.map(([period, count]) => <option value={period}>{periodLabel(period)} ({count})</option>)}
-                </select>
-              </label>
-              <label class="research-field">
-                <span class="library-label">{copy.sort}</span>
-                <select data-library-sort>
-                  <option value="newest">{copy.newest}</option>
-                  <option value="oldest">{copy.oldest}</option>
-                </select>
-              </label>
-            </div>
-          </details>
-          <div class="research-actions">
-            <button type="button" class="library-reset research-random" data-library-random aria-describedby="library-random-hint">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h2c5 0 9 14 14 14h2m-4-4 4 4-4 4M3 19h2c2 0 4-3 5-5m4-4c1-3 3-5 5-5h2m-4-4 4 4-4 4"/></svg>
-              {copy.random}
-            </button>
-            <p class="library-help" id="library-random-hint">{copy.randomHint}</p>
+          <div id="reflection-library-options" class="library-options" data-library-compact-panel hidden>
+            <p id="library-search-help" class="library-help">{copy.searchHelp}</p>
+            <p id="library-random-hint" class="library-help">{copy.randomHint}</p>
+            <details class="library-topics" data-library-topics open>
+              <summary><span>{copy.filterTitle}</span><span class="library-selected-count" data-library-selected hidden></span></summary>
+              <p class="library-help mt-2">{copy.topicHint}</p>
+              <div class="library-chips" role="group" aria-label={copy.filterTitle}>
+                <button type="button" data-library-topic="" aria-pressed="true" class="library-chip">{copy.allTopics}</button>
+                {topicCounts.map((topic) => (
+                  <button type="button" data-library-topic={topic.id} aria-pressed="false" class="library-chip">
+                    {topic.label}<span class="library-chip-count">{topic.count}</span>
+                  </button>
+                ))}
+              </div>
+            </details>
+            <details class="library-topics library-research" data-library-research>
+              <summary><span>{copy.advanced}</span><span data-library-research-count class="library-selected-count" hidden></span></summary>
+              <p class="library-help mt-2">{copy.scopeHint}</p>
+              <div class="research-grid mt-4">
+                <label class="research-field">
+                  <span class="library-label">{copy.scope}</span>
+                  <select data-library-scope>
+                    <option value="all">{copy.allRefs}</option>
+                    <option value="primary">{copy.primary}</option>
+                    <option value="related">{copy.related}</option>
+                  </select>
+                </label>
+                <label class="research-field">
+                  <span class="library-label">{copy.surah}</span>
+                  <select data-library-surah>
+                    <option value="">{copy.allSurahs}</option>
+                    {REFLECTION_SURAHS.map((surah) => (
+                      <option value={String(surah.number)} data-surah-label={`${surah.number}. ${surah[lang]}`}>
+                        {`${surah.number}. ${surah[lang]} (${referenceCounts.surahs.get(surah.number) ?? 0})`}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label class="research-field">
+                  <span class="library-label">{copy.verse}</span>
+                  <select data-library-verse data-all-label={copy.allVerses} data-disabled-label={copy.chooseSurah} disabled>
+                    <option value="">{copy.chooseSurah}</option>
+                  </select>
+                </label>
+                <label class="research-field">
+                  <span class="library-label">{copy.period}</span>
+                  <select data-library-period>
+                    <option value="">{copy.allPeriods}</option>
+                    {archivePeriods.map(([period, count]) => <option value={period}>{periodLabel(period)} ({count})</option>)}
+                  </select>
+                </label>
+                <label class="research-field">
+                  <span class="library-label">{copy.sort}</span>
+                  <select data-library-sort>
+                    <option value="newest">{copy.newest}</option>
+                    <option value="oldest">{copy.oldest}</option>
+                  </select>
+                </label>
+              </div>
+            </details>
+            <ReflectionFulltext lang={lang} />
           </div>
-          <ReflectionFulltext lang={lang} />
         </div>
         <noscript><p class="library-help mt-4">{copy.noScript}</p></noscript>
       </div>
@@ -386,7 +392,54 @@ const copy = tr ? {
 
 <script>
   import { initReflectionLibrary } from "../utils/reflection-library-client";
-  document.querySelectorAll<HTMLElement>("[data-reflection-library]").forEach(initReflectionLibrary);
+  document.querySelectorAll<HTMLElement>("[data-reflection-library]").forEach((root) => {
+    initReflectionLibrary(root);
+    if (root.dataset.libraryReady !== "true" || root.dataset.compactLibraryReady === "true") return;
+    const toggle = root.querySelector<HTMLButtonElement>("[data-library-compact-toggle]");
+    const panel = root.querySelector<HTMLElement>("[data-library-compact-panel]");
+    const count = root.querySelector<HTMLElement>("[data-library-compact-count]");
+    if (!toggle || !panel || !count) return;
+    root.dataset.compactLibraryReady = "true";
+
+    const selected = root.querySelector<HTMLElement>("[data-library-selected]");
+    const research = root.querySelector<HTMLElement>("[data-library-research-count]");
+    const fulltextStatus = root.querySelector<HTMLElement>("[data-fulltext-status]");
+    const topics = root.querySelector<HTMLDetailsElement>("[data-library-topics]");
+    const fulltextPanel = root.querySelector<HTMLDetailsElement>("[data-fulltext-panel]");
+    const activeNumber = (node: HTMLElement | null) =>
+      node && !node.hidden ? Number(node.textContent?.match(/\d+/)?.[0] ?? 0) : 0;
+    const updateCount = () => {
+      const textActive = Boolean(new URL(window.location.href).searchParams.get("text")?.trim());
+      const total = activeNumber(selected) + activeNumber(research) + Number(textActive);
+      count.textContent = String(total);
+      count.hidden = total === 0;
+      return total;
+    };
+    const setExpanded = (expanded: boolean) => {
+      panel.hidden = !expanded;
+      toggle.setAttribute("aria-expanded", String(expanded));
+    };
+    toggle.addEventListener("click", () => setExpanded(panel.hidden));
+
+    // Keep active filters visible in the compact toolbar, even when its panel is closed.
+    const observer = new MutationObserver(updateCount);
+    for (const node of [selected, research, fulltextStatus]) {
+      if (node) observer.observe(node, { attributes: true, attributeFilter: ["hidden"], childList: true, characterData: true, subtree: true });
+    }
+    // The existing library client restores URL filters first. Reveal them on deep links
+    // and browser back/forward, while respecting manual collapse during normal use.
+    const restoreCompact = () => {
+      if (updateCount() > 0) {
+        setExpanded(true);
+        if (topics && activeNumber(selected) > 0) topics.open = true;
+        if (fulltextPanel && new URL(window.location.href).searchParams.get("text")?.trim()) fulltextPanel.open = true;
+      }
+    };
+    restoreCompact();
+    window.addEventListener("popstate", restoreCompact);
+    root.addEventListener("submit", () => requestAnimationFrame(updateCount));
+    root.addEventListener("click", () => requestAnimationFrame(updateCount));
+  });
 
   const navLinks = Array.from(
     document.querySelectorAll<HTMLAnchorElement>("[data-writing-nav-link]"),
@@ -503,7 +556,6 @@ const copy = tr ? {
   .research-field select option { color:var(--color-maintext); background:var(--color-background); }
   .research-field select:disabled, .research-random:disabled { opacity:.5; cursor:not-allowed; }
   .research-field select:focus-visible, .library-research summary:focus-visible { outline:2px solid var(--color-accent); outline-offset:3px; }
-  .research-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem 1rem; margin-top:1rem; }
   .research-random { display:inline-flex; align-items:center; gap:.5rem; }
   .research-match { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .65rem; margin:0 .4rem .5rem; }
   .research-match span { border:1px solid color-mix(in srgb,var(--color-accent),transparent 65%); border-radius:.7rem; background:color-mix(in srgb,var(--color-background),var(--color-accent) 8%); padding:.35rem .65rem; font-size:.75rem; color:var(--color-maintext); overflow-wrap:anywhere; }
@@ -515,24 +567,37 @@ const copy = tr ? {
 
 
   [data-library-card][hidden], [data-library-nav][hidden], [data-library-controls][hidden],
-  [data-library-empty][hidden], [data-library-selected][hidden], [data-library-research-count][hidden] { display: none !important; }
+  [data-library-empty][hidden], [data-library-selected][hidden], [data-library-research-count][hidden],
+  [data-library-compact-panel][hidden], [data-library-compact-count][hidden] { display: none !important; }
   .library-discover { margin-top: 0.25rem; margin-bottom: 1rem; }
   .library-panel {
+    padding: .85rem 1rem;
     background: linear-gradient(135deg, color-mix(in srgb, var(--color-background), var(--color-accent) 8%), color-mix(in srgb, var(--color-background), var(--color-accent) 3%));
     box-shadow: inset 0 1px 0 color-mix(in srgb, var(--color-accent), transparent 88%);
   }
-  .library-panel-header { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-  .library-eyebrow { color: var(--color-accent); font-size: .66rem; font-weight: 750; letter-spacing: .23em; text-transform: uppercase; }
-  .library-stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .55rem; flex: 0 1 24rem; }
-  .library-stats > div { display:flex; flex-direction: column-reverse; gap:.3rem; padding: .7rem .85rem; border-left:1px solid color-mix(in srgb,var(--color-accent),transparent 75%); }
-  .library-stats dt { color: var(--color-subtext); font-size: .7rem; line-height:1.25; }
-  .library-stats dd { font: 700 1.55rem/1.1 var(--font-heading); color: var(--color-maintext); font-variant-numeric: tabular-nums; }
-  .library-search-form { margin-top: 1.5rem; }
+  .library-panel-header { display:flex; justify-content:space-between; align-items:center; gap:.5rem 1rem; flex-wrap:wrap; }
+  .library-title-group { display:flex; align-items:baseline; gap:.65rem; flex-wrap:wrap; min-width:0; }
+  .library-eyebrow { color:var(--color-accent); font-size:.63rem; font-weight:750; letter-spacing:.16em; text-transform:uppercase; white-space:nowrap; }
+  .library-compact-title { color:var(--color-maintext); font-family:var(--font-heading, sans-serif); font-size:1.1rem; font-weight:700; line-height:1.3; margin:0; }
+  .library-stats { display:flex; align-items:center; flex-wrap:wrap; gap:.35rem .9rem; margin:0; }
+  .library-stats > div { display:flex; flex-direction:row-reverse; align-items:baseline; gap:.3rem; white-space:nowrap; }
+  .library-stats dt { color:var(--color-subtext); font-size:.72rem; line-height:1.25; }
+  .library-stats dd { color:var(--color-maintext); font-size:.9rem; line-height:1.1; font-weight:700; font-variant-numeric:tabular-nums; margin:0; }
+  .library-search-form { margin-top:.65rem; }
   .library-label { display: block; font-size:.82rem; font-weight:650; margin-bottom:.45rem; color:var(--color-maintext); }
-  .library-search-row { display:flex; gap:.65rem; align-items:stretch; }
+  .library-search-row { display:flex; gap:.5rem; align-items:stretch; }
+  .library-toolbar-actions { display:flex; align-items:stretch; gap:.4rem; flex:0 0 auto; }
+  .library-toolbar-actions .library-reset { display:inline-flex; align-items:center; justify-content:center; gap:.35rem; white-space:nowrap; min-height:2.75rem; padding:.45rem .7rem; }
+  .library-toolbar-actions svg { flex-shrink:0; }
+  .library-filter-toggle[aria-expanded="true"] { border-color:var(--color-accent); background:color-mix(in srgb,var(--color-accent) 18%,var(--color-background)); }
+  .library-filter-chevron { transition:transform .2s ease; }
+  .library-filter-toggle[aria-expanded="true"] .library-filter-chevron { transform:rotate(180deg); }
+  .library-compact-count { color:var(--color-accent); font-size:.73rem; font-variant-numeric:tabular-nums; }
+  .library-options { margin-top:.85rem; border-top:1px solid color-mix(in srgb,var(--color-accent),transparent 78%); padding-top:.6rem; }
+  .library-options > .library-topics:first-of-type { margin-top:.75rem; padding-top:.65rem; }
   .library-input-wrap { position:relative; flex:1; min-width:0; }
   .library-input-wrap svg { position:absolute; left: .9rem; top:50%; transform:translateY(-50%); width:1.15rem; height:1.15rem; color:var(--color-accent); pointer-events:none; }
-  .library-input-wrap input { width:100%; min-height:3.2rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 60%); border-radius: .9rem; background: color-mix(in srgb,var(--color-background),var(--color-accent) 4%); color:var(--color-maintext); padding:.75rem .9rem .75rem 2.7rem; font:inherit; font-size:.94rem; }
+  .library-input-wrap input { width:100%; min-height:2.75rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 60%); border-radius: .9rem; background: color-mix(in srgb,var(--color-background),var(--color-accent) 4%); color:var(--color-maintext); padding:.5rem .75rem .5rem 2.5rem; font:inherit; font-size:.88rem; }
   .library-input-wrap input::placeholder { color:var(--color-subtext); opacity:.85; }
   .library-reset { min-height: 2.7rem; padding:.5rem 1rem; border:1px solid color-mix(in srgb,var(--color-accent),transparent 67%); background:color-mix(in srgb,var(--color-background),var(--color-accent) 9%); border-radius:.85rem; color:var(--color-maintext); font-weight:650; font-size:.78rem; cursor:pointer; }
   .library-help { margin-top:.55rem; color:var(--color-subtext); font-size:.76rem; line-height:1.55; }
@@ -545,15 +610,24 @@ const copy = tr ? {
   .library-chip[aria-pressed="true"] { color:var(--color-maintext); border-color:var(--color-accent); background:color-mix(in srgb,var(--color-background),var(--color-accent) 22%); box-shadow: inset 0 0 0 1px color-mix(in srgb,var(--color-accent),transparent 60%); }
   .library-chip:hover, .library-reset:hover { border-color:var(--color-accent); color:var(--color-maintext); }
   .library-chip:focus-visible, .library-reset:focus-visible, .library-input-wrap input:focus-visible, .library-topics summary:focus-visible { outline:2px solid var(--color-accent); outline-offset:3px; }
-  @media(max-width:640px) {
-    .library-panel-header { gap:.8rem; }
-    .library-stats { flex:1 1 100%; }
-    .library-stats > div { padding:.5rem .55rem; }
-    .library-stats dd { font-size:1.35rem; }
+  @media(max-width:720px) {
+    .library-panel { padding:.7rem .8rem; }
+    .library-panel-header { gap:.45rem; }
+    .library-title-group { gap:.4rem; }
+    .library-stats { gap:.35rem .75rem; }
     .library-search-row { flex-direction:column; }
-    .library-search-row .library-reset { align-self:flex-start; }
+    .library-toolbar-actions { width:100%; flex-wrap:wrap; }
+    .library-toolbar-actions .library-reset { flex:1 1 auto; }
     .library-chip { min-height:2.65rem; }
   }
+  @media(max-width:380px) {
+    .library-toolbar-actions .library-reset { padding-inline:.45rem; font-size:.72rem; }
+    .library-toolbar-actions svg { width:15px; }
+    .library-filter-chevron { display:none; }
+    .library-stats { gap:.3rem .6rem; }
+    .library-stats dt { font-size:.67rem; }
+  }
+  @media(prefers-reduced-motion:reduce) { .library-filter-chevron { transition:none; } }
 
   :global(html) {
     scroll-behavior: smooth;

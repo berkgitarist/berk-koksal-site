@@ -100,27 +100,61 @@ topics:
 
 **Yer:** Mersin
 
-## Özet
-
-> **43:40** — Sen sağırlara işittirebilir misin; körlerin ya da çok uzak sapanların görmelerini sağlayabilir misin?
-
-> **10:42** — Onlardan bazıları seni dinlerler, fakat anlayamıyor olmalarına rağmen sağırlara işittirebilir misin?
-
-> **27:80** — Onlar dönüp gittiklerinde, sen ne ölülere ne de sağırlara çağrıyı işittirebilirsin.
-
-> **27:81** — Ne de körlere, sapkınlıklarından çıkarıp yol gösterebilirsin. Seni ancak, vahiylerimize inanan ve teslimolan olmaya karar verenler işiteceklerdir.
-
-> **22:46** — Yeryüzünü dolaşmadılar mı, sonrasında anlamak için akıllarını ve işitmek için kulaklarını kullanmadılar mı? Doğrusu, gerçek körlük gözlerin körlüğü değil, ancak göğüslerin içindeki kalplerin körlüğüdür.
-
-> **80:3** — Nereden biliyorsun? Belki kendini arındırır.
-
-> **80:4** — Ya da dikkate alıp mesajdan faydalanabilir.
-
-> **16:125** — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.
-
-> **88:21** — Sen hatırlat, çünkü senin vazifen bu hatırlatmayı iletmektir.
-
-> **88:22** — Senin onlar üzerinde hiçbir gücün yoktur.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>43:40</strong> — Sen sağırlara işittirebilir misin; körlerin ya da çok uzak sapanların görmelerini sağlayabilir misin?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:42</strong> — Onlardan bazıları seni dinlerler, fakat anlayamıyor olmalarına rağmen sağırlara işittirebilir misin?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:80</strong> — Onlar dönüp gittiklerinde, sen ne ölülere ne de sağırlara çağrıyı işittirebilirsin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:81</strong> — Ne de körlere, sapkınlıklarından çıkarıp yol gösterebilirsin. Seni ancak, vahiylerimize inanan ve teslimolan olmaya karar verenler işiteceklerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:46</strong> — Yeryüzünü dolaşmadılar mı, sonrasında anlamak için akıllarını ve işitmek için kulaklarını kullanmadılar mı? Doğrusu, gerçek körlük gözlerin körlüğü değil, ancak göğüslerin içindeki kalplerin körlüğüdür.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>80:3</strong> — Nereden biliyorsun? Belki kendini arındırır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>80:4</strong> — Ya da dikkate alıp mesajdan faydalanabilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>88:21</strong> — Sen hatırlat, çünkü senin vazifen bu hatırlatmayı iletmektir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>88:22</strong> — Senin onlar üzerinde hiçbir gücün yoktur.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

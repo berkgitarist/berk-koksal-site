@@ -103,39 +103,91 @@ Place: Mersin
 
 Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
 
-## Summary
-
-> **98:7** — Those who believed and led a righteous life are the best creatures. 
-
-> **98:5** — All that was asked of them was to worship  GOD,  devoting  the  religion absolutely  to  Him  alone,  observe the  contact  prayers  (Salat),  and  give the  obligatory  charity  (Zakat).  Such is the perfect religion. 
-
-> **98:6** — Those  who  disbelieved  among  the people  of  the  scripture,  and  the  idol worshipers,  have  incurred  the  fire of  Gehenna  forever.  They  are  the worst creatures. 
-
-> **98:8** — Their  reward  at  their  Lord  is  the gardens  of  Eden  with  flowing streams,  wherein  they  abide  forever. GOD is pleased with them, and they are  pleased  with  Him.  Such  is  the reward  for  those  who  reverence their Lord. 
-
-> **95:4** — We created man in the best design. 
-
-> **95:5** — Then turned him into the lowliest of the lowly. 
-
-> **95:6** — Except those who believe and lead a righteous life; they receive a reward that is well deserved.
-
-> **49:13** — O people, we created you from the same  male  and  female,  and  rendered you distinct peoples and tribes, that you may recognize one another. The best among you in the sight of GOD is the most righteous. GOD is Omniscient, Cognizant. 
-
-> **53:32** — They avoid gross sins and transgressions,  except  for  minor  offenses. Your Lord’s forgiveness is immense. He has been fully aware of you since He initiated you from the earth, and while you were embryos in your mothers’ bellies. Therefore, do not exalt yourselves; He is fully aware of the righteous.
-
-> **3:18** — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.
-
-> **4:135** — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.
-
-> **17:36** — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.
-
-> **2:177** — Righteousness  is  not  turning  your faces  towards  the  east  or  the  west. Righteous  are  those  who  believe  in GOD,  the  Last  Day,  the  angels,  the scripture,  and  the  prophets;  and they  give  the  money,  cheerfully, to  the  relatives,  the  orphans,  the needy,  the  traveling  alien,  the  beggars,  and  to  free  the  slaves;  and  they observe  the  Contact  Prayers  (Salat) and  give  the  obligatory  charity (Zakat);  and  they  keep  their  word whenever  they  make  a  promise;  and they steadfastly persevere in the face  of  persecution,  hardship,  and war.  These  are  the  truthful;  these are the righteous.
-
-> **25:70** — Exempted  are  those  who  repent, believe, and lead a righteous life. GOD  transforms  their  sins  into credits. GOD is Forgiver,  Most Merciful.
-
-> **99:7** — Whoever does an atom’s weight of good will see it. 
-
-> **99:8** — And whoever does an atom’s  weight of evil will see it.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:7</strong> — Those who believed and led a righteous life are the best creatures.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:5</strong> — All that was asked of them was to worship  GOD,  devoting  the  religion absolutely  to  Him  alone,  observe the  contact  prayers  (Salat),  and  give the  obligatory  charity  (Zakat).  Such is the perfect religion.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:6</strong> — Those  who  disbelieved  among  the people  of  the  scripture,  and  the  idol worshipers,  have  incurred  the  fire of  Gehenna  forever.  They  are  the worst creatures.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:8</strong> — Their  reward  at  their  Lord  is  the gardens  of  Eden  with  flowing streams,  wherein  they  abide  forever. GOD is pleased with them, and they are  pleased  with  Him.  Such  is  the reward  for  those  who  reverence their Lord.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>95:4</strong> — We created man in the best design.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>95:5</strong> — Then turned him into the lowliest of the lowly.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>95:6</strong> — Except those who believe and lead a righteous life; they receive a reward that is well deserved.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:13</strong> — O people, we created you from the same  male  and  female,  and  rendered you distinct peoples and tribes, that you may recognize one another. The best among you in the sight of GOD is the most righteous. GOD is Omniscient, Cognizant.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:32</strong> — They avoid gross sins and transgressions,  except  for  minor  offenses. Your Lord’s forgiveness is immense. He has been fully aware of you since He initiated you from the earth, and while you were embryos in your mothers’ bellies. Therefore, do not exalt yourselves; He is fully aware of the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:177</strong> — Righteousness  is  not  turning  your faces  towards  the  east  or  the  west. Righteous  are  those  who  believe  in GOD,  the  Last  Day,  the  angels,  the scripture,  and  the  prophets;  and they  give  the  money,  cheerfully, to  the  relatives,  the  orphans,  the needy,  the  traveling  alien,  the  beggars,  and  to  free  the  slaves;  and  they observe  the  Contact  Prayers  (Salat) and  give  the  obligatory  charity (Zakat);  and  they  keep  their  word whenever  they  make  a  promise;  and they steadfastly persevere in the face  of  persecution,  hardship,  and war.  These  are  the  truthful;  these are the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:70</strong> — Exempted  are  those  who  repent, believe, and lead a righteous life. GOD  transforms  their  sins  into credits. GOD is Forgiver,  Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>99:7</strong> — Whoever does an atom’s weight of good will see it.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>99:8</strong> — And whoever does an atom’s  weight of evil will see it.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 Peace be upon you.
 

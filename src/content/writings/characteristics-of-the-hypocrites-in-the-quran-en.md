@@ -108,31 +108,55 @@ I do not want this article to become a way of placing a permanent label on anoth
 
 In my earlier reflection, [The Steps of Satan](https://berkkoksal.com/writings/the_steps_of_satan_en/), I considered how a human being may move toward wrongdoing step by step. In [Who Are 'Those in Charge Among You' in 4:59?](https://berkkoksal.com/writings/who-are-those-in-charge-among-you-4-59_en/), I questioned the limits of human authority. The two questions meet here. What happens when a person begins to decorate wrongdoing with convincing language? And when I scrutinize the sincerity of others, do I forget how little I can actually know of their hearts?
 
-## Summary
-
-> **2:8**
->
-> وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ
->
-> Then there are those who say, “We believe in GOD and the Last Day,” while they are not believers.
->
-> Sonra inanan olmadıkları hâlde “Biz TANRI’ya ve Son Gün’e inanıyoruz” diyenler vardır.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **2:9** — In trying to deceive GOD and those who  believe,  they  only  deceive themselves without perceiving.
-
-> **2:11** — When they are told, “Do not commit  evil,”  they  say,  “But  we  are righteous!”
-
-> **4:142** — The  hypocrites  think  that  they  are deceiving  GOD,  but  He  is  the  One who  leads  them  on.  When  they  get up  for  the  Contact  Prayer  (Salat), they  get  up  lazily.  That  is  because they  only  show  off  in  front  of  the people,  and  rarely  do  they  think  of GOD.
-
-> **9:67** — The  hypocrite  men  and  the  hypocrite  women  belong  with  each other  − they advocate evil  and prohibit  righteousness,  and  they  are stingy. They forgot GOD, so He forgot them. The hypocrites are truly wicked.
-
-> **63:1** — When  the  hypocrites  come  to  you they  say,  “We  bear  witness  that  you are  the  messenger  of  GOD.”*  GOD knows  that  you  are  His  messenger, and  GOD  bears  witness  that  the hypocrites are liars.
-
-> **9:101** — Among  the  Arabs  around  you,  there are  hypocrites.  Also,  among  the  city dwellers,  there  are  those  who  are accustomed  to  hypocrisy.  You  do not  know  them,  but  we  know  them. We  will  double  the  retribution  for them,  then  they  end  up  committed to a terrible retribution.
-
-> **4:146** — Only  those  who  repent,  reform, hold fast to GOD, and devote their religion absolutely to GOD alone, will be counted with the believers. GOD will bless the believers with a great recompense.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:8</strong></p>
+<p dir="rtl" lang="ar">وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ</p>
+<p lang="en">Then there are those who say, “We believe in GOD and the Last Day,” while they are not believers.</p>
+<p lang="tr">Sonra inanan olmadıkları hâlde “Biz TANRI’ya ve Son Gün’e inanıyoruz” diyenler vardır.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:9</strong> — In trying to deceive GOD and those who  believe,  they  only  deceive themselves without perceiving.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:11</strong> — When they are told, “Do not commit  evil,”  they  say,  “But  we  are righteous!”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:142</strong> — The  hypocrites  think  that  they  are deceiving  GOD,  but  He  is  the  One who  leads  them  on.  When  they  get up  for  the  Contact  Prayer  (Salat), they  get  up  lazily.  That  is  because they  only  show  off  in  front  of  the people,  and  rarely  do  they  think  of GOD.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:67</strong> — The  hypocrite  men  and  the  hypocrite  women  belong  with  each other  − they advocate evil  and prohibit  righteousness,  and  they  are stingy. They forgot GOD, so He forgot them. The hypocrites are truly wicked.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>63:1</strong> — When  the  hypocrites  come  to  you they  say,  “We  bear  witness  that  you are  the  messenger  of  GOD.”*  GOD knows  that  you  are  His  messenger, and  GOD  bears  witness  that  the hypocrites are liars.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:101</strong> — Among  the  Arabs  around  you,  there are  hypocrites.  Also,  among  the  city dwellers,  there  are  those  who  are accustomed  to  hypocrisy.  You  do not  know  them,  but  we  know  them. We  will  double  the  retribution  for them,  then  they  end  up  committed to a terrible retribution.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:146</strong> — Only  those  who  repent,  reform, hold fast to GOD, and devote their religion absolutely to GOD alone, will be counted with the believers. GOD will bless the believers with a great recompense.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Does Saying 'I Believe' Make a Person a Believer?
 

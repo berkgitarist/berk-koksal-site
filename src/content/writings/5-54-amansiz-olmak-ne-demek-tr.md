@@ -107,59 +107,141 @@ Daha önce <a href="https://berkkoksal.com/tr/writings/kotuluge_en_guzel_karsili
 
 Makalede ele aldığım ayetleri diğer ilgili ayetlerle birlikte düşünerek, TANRI'nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini araştırmak istiyorum. Savunmasız kalmayı öven bir sonuç aramıyorum. Ama güçlü olmanın karşı tarafı değersizleştirmek anlamına geldiği bir düşünceyi de ayetlerin üzerine yerleştirmeyeceğim. Asıl mesele, direnilmesi gereken yerde direnirken adaletin terazisini elimden düşürmemek.
 
-## Özet
-
-> **5:54** — Ey inananlar, eğer dininizden dönerseniz, o zaman TANRI, sevdiği ve O’nu seven insanları sizin yerinize geçirecektir. Onlar inananlara karşı yumuşak başlı, inkârcılara karşı ise amansız olacaklardır ve hiçbir suçlamadan korkmadan TANRI uğrunda çaba sarf edeceklerdir. İşte TANRI’nın lütfu böyledir; O, irade ettiği kimseye onu ihsan eder. TANRI Cömerttir, Her Şeyi Bilendir.
-
-> **17:36** — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.
-
-> **9:73** — Ey peygamber, inkârcılara ve ikiyüzlülere karşı mücadele et ve onlarla uğraşırken amansız ol. Onların varış noktası Cehennemdir; ne sefil bir mesken!
-
-> **66:9** — Ey peygamber, inkârcılara ve ikiyüzlülere karşı mücadele et ve onlara karşı amansız ol. Onların meskeni Cehennem’dir ayrıca sefil bir varış noktası.
-
-> **9:123** — Ey inananlar, size saldıran inkârcılarla savaşın − sizi amansız bulsunlar − ve bilin ki TANRI, doğrularla beraberdir.
-
-> **2:190** — TANRI uğrunda, size saldıranlara karşı savaşabilirsiniz; fakat saldırganlık yapmayın. TANRI saldırganları sevmez.
-
-> **2:193** — Baskıyı ortadan kaldırmak ve TANRI’ya özgürce tapınmak için de onlarla savaşabilirsiniz. Eğer vazgeçerlerse, siz saldırmayın; yalnızca saldırganlara karşı saldırıya izin verilir.
-
-> **9:4** — Eğer puta tapanlar sizinle bir barış antlaşması imzalar ve onu ihlal etmezlerse, size karşı başkalarıyla da birleşmezlerse, onlarla olan antlaşmanızı bitiş tarihine kadar yerine getirin. TANRI doğruları sever.
-
-> **9:6** — Eğer puta tapanlardan biri senden güvenli geçiş isterse, ona güvenli geçiş sağla ki TANRI’nın sözünü işitebilsin, sonra onu kendi güvenlik yerine geri gönder. Bunun nedeni onların bilmeyen insanlar olmasıdır.
-
-> **48:29** — Muhammed—TANRI’nın elçisi—ve onunla beraber olanlar, inkârcılara karşı haşin ve amansızdırlar, fakat kendi aralarında nazik ve şefkatlidirler. Onları, TANRI’nın nimetlerini ve onayını ararken rükû ve secde ediyor hâlde görürsün. Secde etmenin sayesinde onların işaretleri yüzlerindedir. Bu, Tevrat’taki örneğin aynısıdır. Onların İncil’deki örnekleri ise boy atıp güçlenen ve çiftçileri hoşnut eden bitkilere benzer. O, böylece inkârcıları öfkelendirir. TANRI, aralarından inanan ve doğru bir hayat sürenlere bağışlanma ve büyük bir mükâfat vadeder.
-
-> **66:6** — Ey inananlar, kendinizi ve ailelerinizi, yakıtı insanlar ve taşlar olan Cehennem Ateşi’nden koruyun. Onun bekçiliğini yapanlar TANRI’ya asla itaatsizlik etmeyen amansız ve güçlü meleklerdir; kendilerine yapmaları emredilen ne varsa onu yaparlar.
-
-> **60:8** — TANRI, din yüzünden sizinle savaşmayan ve sizi yurtlarınızdan çıkarmayan kimseleri dost edinmenizi yasaklamaz. Onları dost edinebilirsiniz ve onlara karşı adil davranabilirsiniz. TANRI adil olanları sever.
-
-> **60:9** — TANRI sadece, din yüzünden sizinle savaşanları, sizi yurtlarınızdan çıkaranları ve sizi sürgün etmek için başkalarıyla birleşenleri dost edinmenizi yasaklar. Onları dost edinmeyin. Onları dost edinenler haddi aşanlardır.
-
-> **2:256** — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.
-
-> **3:159** — Onlara karşı şefkatli olman TANRI’dan gelen merhametti. Onlara karşı haşin ve katı yürekli olsaydın seni terk ederlerdi. Bu nedenle onları affet; onlar için bağışlanma dile ve onlara danış. Bir karar verdiğinde planını yerine getir ve TANRI’ya güven. TANRI, O’na güvenenleri sever.*
-
-> **5:8** — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **4:135** — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **6:108** — Cehaletten TANRI’ya saygısızlık edip sövmesinler diye TANRI’nın yanında edindikleri putlara sövmeyin.  Biz her grubun işlerini kendi gözlerinde süsledik. En nihayetinde onlar Rablerine geri dönerler, sonra da O, yapmış oldukları her şeyi onlara haber verir.
-
-> **49:11** — Ey inananlar, hiçbir halk başka bir halkla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Hiçbir kadın da başka bir kadınla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Birbirinizle alay da etmeyin veya birbirinizin isimlerini eğlence konusu da yapmayın. İmana eriştikten sonra kötülüğe geri dönüş gerçekten de çok kötüdür. Kim bundan sonra tövbe etmezse, işte bunlar haddi aşanlardır.
-
-> **16:125** — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.
-
-> **16:126** — Ve eğer cezalandırırsanız, denk bir ceza uygulayın. Ancak (intikam yerine) sabra başvurursanız, bu sabreden kimseler için daha iyi olur.
-
-> **42:40** — Her ne kadar bir haksızlığın adil karşılığı denk bir ceza olsa da, affedenler ve doğruluğu sürdürenler TANRI tarafından ödüllendirilirler. O haksız olanları sevmez.
-
-> **8:61** — Eğer onlar barışa başvurursa, sen de başvur ve TANRI’ya güvenip dayan. O İşitendir, Her Şeyi Bilendir.
-
-> **41:34** — İyi yanıt ile kötü yanıt eşit değildir. Sen mümkün olan en güzel yanıtı vermeye başvur. Böylece, vaktiyle düşmanın olan o kişi senin en iyi dostun olabilir.
-
-> **9:31** — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.
-
-> **3:18** — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:54</strong> — Ey inananlar, eğer dininizden dönerseniz, o zaman TANRI, sevdiği ve O’nu seven insanları sizin yerinize geçirecektir. Onlar inananlara karşı yumuşak başlı, inkârcılara karşı ise amansız olacaklardır ve hiçbir suçlamadan korkmadan TANRI uğrunda çaba sarf edeceklerdir. İşte TANRI’nın lütfu böyledir; O, irade ettiği kimseye onu ihsan eder. TANRI Cömerttir, Her Şeyi Bilendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:73</strong> — Ey peygamber, inkârcılara ve ikiyüzlülere karşı mücadele et ve onlarla uğraşırken amansız ol. Onların varış noktası Cehennemdir; ne sefil bir mesken!</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>66:9</strong> — Ey peygamber, inkârcılara ve ikiyüzlülere karşı mücadele et ve onlara karşı amansız ol. Onların meskeni Cehennem’dir ayrıca sefil bir varış noktası.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:123</strong> — Ey inananlar, size saldıran inkârcılarla savaşın − sizi amansız bulsunlar − ve bilin ki TANRI, doğrularla beraberdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:190</strong> — TANRI uğrunda, size saldıranlara karşı savaşabilirsiniz; fakat saldırganlık yapmayın. TANRI saldırganları sevmez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:193</strong> — Baskıyı ortadan kaldırmak ve TANRI’ya özgürce tapınmak için de onlarla savaşabilirsiniz. Eğer vazgeçerlerse, siz saldırmayın; yalnızca saldırganlara karşı saldırıya izin verilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:4</strong> — Eğer puta tapanlar sizinle bir barış antlaşması imzalar ve onu ihlal etmezlerse, size karşı başkalarıyla da birleşmezlerse, onlarla olan antlaşmanızı bitiş tarihine kadar yerine getirin. TANRI doğruları sever.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:6</strong> — Eğer puta tapanlardan biri senden güvenli geçiş isterse, ona güvenli geçiş sağla ki TANRI’nın sözünü işitebilsin, sonra onu kendi güvenlik yerine geri gönder. Bunun nedeni onların bilmeyen insanlar olmasıdır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>48:29</strong> — Muhammed—TANRI’nın elçisi—ve onunla beraber olanlar, inkârcılara karşı haşin ve amansızdırlar, fakat kendi aralarında nazik ve şefkatlidirler. Onları, TANRI’nın nimetlerini ve onayını ararken rükû ve secde ediyor hâlde görürsün. Secde etmenin sayesinde onların işaretleri yüzlerindedir. Bu, Tevrat’taki örneğin aynısıdır. Onların İncil’deki örnekleri ise boy atıp güçlenen ve çiftçileri hoşnut eden bitkilere benzer. O, böylece inkârcıları öfkelendirir. TANRI, aralarından inanan ve doğru bir hayat sürenlere bağışlanma ve büyük bir mükâfat vadeder.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>66:6</strong> — Ey inananlar, kendinizi ve ailelerinizi, yakıtı insanlar ve taşlar olan Cehennem Ateşi’nden koruyun. Onun bekçiliğini yapanlar TANRI’ya asla itaatsizlik etmeyen amansız ve güçlü meleklerdir; kendilerine yapmaları emredilen ne varsa onu yaparlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:8</strong> — TANRI, din yüzünden sizinle savaşmayan ve sizi yurtlarınızdan çıkarmayan kimseleri dost edinmenizi yasaklamaz. Onları dost edinebilirsiniz ve onlara karşı adil davranabilirsiniz. TANRI adil olanları sever.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:9</strong> — TANRI sadece, din yüzünden sizinle savaşanları, sizi yurtlarınızdan çıkaranları ve sizi sürgün etmek için başkalarıyla birleşenleri dost edinmenizi yasaklar. Onları dost edinmeyin. Onları dost edinenler haddi aşanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:256</strong> — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:159</strong> — Onlara karşı şefkatli olman TANRI’dan gelen merhametti. Onlara karşı haşin ve katı yürekli olsaydın seni terk ederlerdi. Bu nedenle onları affet; onlar için bağışlanma dile ve onlara danış. Bir karar verdiğinde planını yerine getir ve TANRI’ya güven. TANRI, O’na güvenenleri sever.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:108</strong> — Cehaletten TANRI’ya saygısızlık edip sövmesinler diye TANRI’nın yanında edindikleri putlara sövmeyin.  Biz her grubun işlerini kendi gözlerinde süsledik. En nihayetinde onlar Rablerine geri dönerler, sonra da O, yapmış oldukları her şeyi onlara haber verir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:11</strong> — Ey inananlar, hiçbir halk başka bir halkla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Hiçbir kadın da başka bir kadınla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Birbirinizle alay da etmeyin veya birbirinizin isimlerini eğlence konusu da yapmayın. İmana eriştikten sonra kötülüğe geri dönüş gerçekten de çok kötüdür. Kim bundan sonra tövbe etmezse, işte bunlar haddi aşanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:126</strong> — Ve eğer cezalandırırsanız, denk bir ceza uygulayın. Ancak (intikam yerine) sabra başvurursanız, bu sabreden kimseler için daha iyi olur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:40</strong> — Her ne kadar bir haksızlığın adil karşılığı denk bir ceza olsa da, affedenler ve doğruluğu sürdürenler TANRI tarafından ödüllendirilirler. O haksız olanları sevmez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>8:61</strong> — Eğer onlar barışa başvurursa, sen de başvur ve TANRI’ya güvenip dayan. O İşitendir, Her Şeyi Bilendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>41:34</strong> — İyi yanıt ile kötü yanıt eşit değildir. Sen mümkün olan en güzel yanıtı vermeye başvur. Böylece, vaktiyle düşmanın olan o kişi senin en iyi dostun olabilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Amansızlıktan Önce Hangi Sevgi Var?
 

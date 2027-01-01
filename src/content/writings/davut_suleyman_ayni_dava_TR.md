@@ -62,31 +62,59 @@ topics:
 **Tarih:** 27.12.2026  
 **Yer:** Mersin
 
-## Özet
-
-> **21:78**
->
-> وَدَاوُۥدَ وَسُلَيْمَٰنَ إِذْ يَحْكُمَانِ فِى ٱلْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ ٱلْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَٰهِدِينَ
->
-> And  David  and  Solomon,  when  they once  ruled  with  regard  to  someone’s crop  that  was  destroyed  by  another’s  sheep,  we  witnessed  their judgment.
->
-> Ve Davut ve Süleyman, bir defasında başkasının koyunları tarafından tahrip edilmiş olan birinin ekinine ilişkin olarak hüküm verdiklerinde, onların hükmüne şahit olduk.
-
-> **21:79** — Biz Süleyman’a doğru anlayışı bahşettik; gerçi ikisini de bilgelikle ve bilgiyle donattık. Dağları, ayrıca kuşları da (Tanrı’yı) yüceltmede Davut’a hizmet etmeleri için görevlendirdik. Yaptığımız budur.
-
-> **27:15** — Biz Davut’u ve Süleyman’ı bilgiyle donattık ve onlar dediler ki: “Bizi O’nun inanan kullarının birçoğundan daha fazla nimetlendirdiği için TANRI’ya övgüler olsun.”
-
-> **38:20** — Onun krallığını güçlendirdik, onu bilgelikle ve sağlam bir mantıkla donattık.
-
-> **38:24** — Dedi ki: “Senin koyunlarını onunkiyle birleştirmeyi isteyerek sana haksızlık ediyor. Mallarını birleştiren insanların çoğu birbirlerine haksızca davranır; inanan ve doğruluğa çalışanlar hariç, bunlar da pek azdır.” Devamında Davut, doğru hüküm verip vermediğini merak etti. Bizim onu test ettiğimizi düşündü. Ardından Rabbine bağışlanma için yalvardı, rükû etti ve tövbe etti.*
-
-> **38:26** — Ey Davut, seni yeryüzünde bir hükümdar yaptık. Bu nedenle, insanlar arasında adil bir şekilde hüküm ver ve seni TANRI’nın yolundan saptırmaması için şahsi görüşünü takip etme. Şüphesiz, TANRI’nın yolundan sapanlar, Hesap Günü’nü unuttukları için şiddetli azabı üzerlerine çekerler.
-
-> **4:58** — TANRI size, insanların size emanet ettiği her şeyi geri vermenizi emreder. Eğer insanlar arasında hüküm verirseniz, adil bir şekilde hüküm vereceksiniz. Gerçekten de en iyi aydınlatma, TANRI’nın size önerdiğidir. TANRI İşitendir, Görendir.
-
-> **17:36** — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.
-
-> **21:47** — Biz Diriliş Günü’nde adalet terazileri kuracağız. Hiçbir nefis en ufak haksızlığa uğramayacaktır. Bir hardal çekirdeğinin değeri bile hesaba katılacak. Biz en etkin hesap görenleriz.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:78</strong></p>
+<p dir="rtl" lang="ar">وَدَاوُۥدَ وَسُلَيْمَٰنَ إِذْ يَحْكُمَانِ فِى ٱلْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ ٱلْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَٰهِدِينَ</p>
+<p lang="en">And  David  and  Solomon,  when  they once  ruled  with  regard  to  someone’s crop  that  was  destroyed  by  another’s  sheep,  we  witnessed  their judgment.</p>
+<p lang="tr">Ve Davut ve Süleyman, bir defasında başkasının koyunları tarafından tahrip edilmiş olan birinin ekinine ilişkin olarak hüküm verdiklerinde, onların hükmüne şahit olduk.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:79</strong> — Biz Süleyman’a doğru anlayışı bahşettik; gerçi ikisini de bilgelikle ve bilgiyle donattık. Dağları, ayrıca kuşları da (Tanrı’yı) yüceltmede Davut’a hizmet etmeleri için görevlendirdik. Yaptığımız budur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:15</strong> — Biz Davut’u ve Süleyman’ı bilgiyle donattık ve onlar dediler ki: “Bizi O’nun inanan kullarının birçoğundan daha fazla nimetlendirdiği için TANRI’ya övgüler olsun.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:20</strong> — Onun krallığını güçlendirdik, onu bilgelikle ve sağlam bir mantıkla donattık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:24</strong> — Dedi ki: “Senin koyunlarını onunkiyle birleştirmeyi isteyerek sana haksızlık ediyor. Mallarını birleştiren insanların çoğu birbirlerine haksızca davranır; inanan ve doğruluğa çalışanlar hariç, bunlar da pek azdır.” Devamında Davut, doğru hüküm verip vermediğini merak etti. Bizim onu test ettiğimizi düşündü. Ardından Rabbine bağışlanma için yalvardı, rükû etti ve tövbe etti.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:26</strong> — Ey Davut, seni yeryüzünde bir hükümdar yaptık. Bu nedenle, insanlar arasında adil bir şekilde hüküm ver ve seni TANRI’nın yolundan saptırmaması için şahsi görüşünü takip etme. Şüphesiz, TANRI’nın yolundan sapanlar, Hesap Günü’nü unuttukları için şiddetli azabı üzerlerine çekerler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:58</strong> — TANRI size, insanların size emanet ettiği her şeyi geri vermenizi emreder. Eğer insanlar arasında hüküm verirseniz, adil bir şekilde hüküm vereceksiniz. Gerçekten de en iyi aydınlatma, TANRI’nın size önerdiğidir. TANRI İşitendir, Görendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:47</strong> — Biz Diriliş Günü’nde adalet terazileri kuracağız. Hiçbir nefis en ufak haksızlığa uğramayacaktır. Bir hardal çekirdeğinin değeri bile hesaba katılacak. Biz en etkin hesap görenleriz.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

@@ -73,29 +73,50 @@ It is tempting to settle the mystery with a confident alternative ending. Withou
 
 In my earlier essay, [The Names Taught to Adam: What Did the Angels Not Know?](https://berkkoksal.com/writings/names_taught_to_adam_en/), I reflected on the names Adam learned and the limits of what we can know. Here I return to the same narrative at a more vulnerable moment. Why are the words Adam receives placed beside redemption? Are words merely information, or do the passages also call me to examine how truth is spoken, responsibility is acknowledged, and guidance is followed? I want to pursue those questions without forcing the verse to say what it has not said.
 
-## Summary
-
-> **2:37**
->
-> فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَـٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ
->
-> Then, Adam received from his Lord words, whereby He redeemed him. He is the Redeemer, Most Merciful.
->
-> Sonra Âdem Rabbinden kelimeler aldı, O böylelikle onu kurtardı. O Kurtarıcıdır, En Merhametlidir.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **7:23** — They said, "Our Lord, we have wronged our souls, and unless You forgive us and have mercy on us, we will be losers."
-
-> **20:115** — We tested Adam in the past, but he forgot, and we found him indecisive.
-
-> **20:121** — They ate from it, whereupon their bodies became visible to them, and they tried to cover themselves with the leaves of Paradise. Adam thus disobeyed his Lord, and fell.
-
-> **20:122** — Subsequently, his Lord chose him, redeemed him, and guided him.
-
-> **2:38** — We said, "Go down therefrom, all of you. When guidance comes to you from Me, those who follow My guidance will have no fear, nor will they grieve.
-
-> **3:135** — If they fall in sin or wrong their souls, they remember GOD and ask forgiveness for their sins—and who forgives the sins except GOD—and they do not persist in sins, knowingly.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:37</strong></p>
+<p dir="rtl" lang="ar">فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَـٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ</p>
+<p lang="en">Then, Adam received from his Lord words, whereby He redeemed him. He is the Redeemer, Most Merciful.</p>
+<p lang="tr">Sonra Âdem Rabbinden kelimeler aldı, O böylelikle onu kurtardı. O Kurtarıcıdır, En Merhametlidir.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:23</strong> — They said, "Our Lord, we have wronged our souls, and unless You forgive us and have mercy on us, we will be losers."</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:115</strong> — We tested Adam in the past, but he forgot, and we found him indecisive.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:121</strong> — They ate from it, whereupon their bodies became visible to them, and they tried to cover themselves with the leaves of Paradise. Adam thus disobeyed his Lord, and fell.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:122</strong> — Subsequently, his Lord chose him, redeemed him, and guided him.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:38</strong> — We said, "Go down therefrom, all of you. When guidance comes to you from Me, those who follow My guidance will have no fear, nor will they grieve.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:135</strong> — If they fall in sin or wrong their souls, they remember GOD and ask forgiveness for their sins—and who forgives the sins except GOD—and they do not persist in sins, knowingly.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. If the Words Had Not Been Received: What the Verse Does and Does Not Say
 

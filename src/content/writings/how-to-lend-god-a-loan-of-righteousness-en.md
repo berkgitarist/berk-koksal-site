@@ -89,27 +89,45 @@ I do not want to settle the question by calling it a poetic metaphor and moving 
 
 In my earlier reflection, <a href="https://berkkoksal.com/writings/what-is-the-covenant-with-god_en/" target="_blank" rel="noopener noreferrer">What Is the Covenant Made with GOD?</a>, I considered the distance between professing loyalty and living it. In <a href="https://berkkoksal.com/writings/loving-god-alone-en/" target="_blank" rel="noopener noreferrer">Loving GOD Alone</a>, I questioned the place of our attachments. Now those questions meet something tangible: the money I earn, the things I keep, what I am reluctant to share, and what I expect when I give.
 
-## Summary
-
-> **2:245**
->
-> مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً وَٱللَّهُ يَقْبِضُ وَيَبْسُطُ وَإِلَيْهِ تُرْجَعُونَ
->
-> Who would lend GOD a loan of righteousness, to have it repaid to them multiplied manifold? GOD is the One who provides and withholds, and to Him you will be returned.
->
-> Kim TANRI’ya, kat kat çoğaltılarak geri ödenmek üzere bir doğruluk borcu verir? Rızkı sağlayan da kısıtlayan da TANRI’dır ve siz O’na geri döndürüleceksiniz.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **5:12** — GOD  had  taken  a  covenant  from  the Children  of  Israel,  and  we  raised among  them  twelve  patriarchs.  And GOD said, “I am with you, so long as you  observe  the  Contact  Prayers (Salat),  give  the  obligatory  charity (Zakat),  and  believe  in  My  messengers  and  respect  them,  and  continue  to  lend  GOD  a    loan    of righteousness.  I  will  then  remit  your sins,  and  admit  you  into  gardens with  flowing  streams.  Anyone  who disbelieves  after  this,  has  indeed strayed off the right path.”
-
-> **57:18** — Surely,  the  charitable  men  and women, have loaned GOD a loan of goodness.  They  will  receive  their reward  multiplied  manifold;  they have  deserved  a  generous  recompense.
-
-> **73:20** — Your  Lord  knows  that  you  meditate during  two-thirds  of  the  night,  or half of it, or one-third of it, and so do some of those who believed with you.  GOD  has  designed  the  night and the day, and He knows that you cannot  always  do  this.  He  has  pardoned  you.  Instead,  you  shall  read what  you  can  of  the  Quran.  He knows that some of you may be ill, others  may  be  traveling  in  pursuit  of GOD’s  provisions,  and  others  may be striving in the cause of GOD. You shall  read  what  you  can  of  it,  and observe  the  contact  prayers  (Salat), give  the  obligatory  charity  (Zakat), and lend GOD a loan of righteousness.  Whatever  good  you  send ahead  on  behalf  of  your  souls,  you will  find  it  at  GOD  far  better  and generously  rewarded.  And  implore GOD for forgiveness. GOD is Forgiver, Most Merciful. 
-
-> **2:262** — Those who spend their money in the cause of GOD, then do not follow their charity with insult or harm, will receive their recompense from their Lord; they have nothing to fear, nor will they grieve.
-
-> **22:37** — Neither their meat, nor their blood reaches GOD. What reaches Him is your righteousness. He has subdued them for you, that you may show your  appreciation  by  glorifying GOD for guiding you. Give good news to the charitable.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:245</strong></p>
+<p dir="rtl" lang="ar">مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً وَٱللَّهُ يَقْبِضُ وَيَبْسُطُ وَإِلَيْهِ تُرْجَعُونَ</p>
+<p lang="en">Who would lend GOD a loan of righteousness, to have it repaid to them multiplied manifold? GOD is the One who provides and withholds, and to Him you will be returned.</p>
+<p lang="tr">Kim TANRI’ya, kat kat çoğaltılarak geri ödenmek üzere bir doğruluk borcu verir? Rızkı sağlayan da kısıtlayan da TANRI’dır ve siz O’na geri döndürüleceksiniz.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:12</strong> — GOD  had  taken  a  covenant  from  the Children  of  Israel,  and  we  raised among  them  twelve  patriarchs.  And GOD said, “I am with you, so long as you  observe  the  Contact  Prayers (Salat),  give  the  obligatory  charity (Zakat),  and  believe  in  My  messengers  and  respect  them,  and  continue  to  lend  GOD  a    loan    of righteousness.  I  will  then  remit  your sins,  and  admit  you  into  gardens with  flowing  streams.  Anyone  who disbelieves  after  this,  has  indeed strayed off the right path.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:18</strong> — Surely,  the  charitable  men  and women, have loaned GOD a loan of goodness.  They  will  receive  their reward  multiplied  manifold;  they have  deserved  a  generous  recompense.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>73:20</strong> — Your  Lord  knows  that  you  meditate during  two-thirds  of  the  night,  or half of it, or one-third of it, and so do some of those who believed with you.  GOD  has  designed  the  night and the day, and He knows that you cannot  always  do  this.  He  has  pardoned  you.  Instead,  you  shall  read what  you  can  of  the  Quran.  He knows that some of you may be ill, others  may  be  traveling  in  pursuit  of GOD’s  provisions,  and  others  may be striving in the cause of GOD. You shall  read  what  you  can  of  it,  and observe  the  contact  prayers  (Salat), give  the  obligatory  charity  (Zakat), and lend GOD a loan of righteousness.  Whatever  good  you  send ahead  on  behalf  of  your  souls,  you will  find  it  at  GOD  far  better  and generously  rewarded.  And  implore GOD for forgiveness. GOD is Forgiver, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:262</strong> — Those who spend their money in the cause of GOD, then do not follow their charity with insult or harm, will receive their recompense from their Lord; they have nothing to fear, nor will they grieve.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:37</strong> — Neither their meat, nor their blood reaches GOD. What reaches Him is your righteousness. He has subdued them for you, that you may show your  appreciation  by  glorifying GOD for guiding you. Give good news to the charitable.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Lending to GOD: The Question That Disrupts the Ordinary Meaning of Debt
 

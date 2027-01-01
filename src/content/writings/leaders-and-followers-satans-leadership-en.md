@@ -98,27 +98,45 @@ I need to be careful with the expression “Satan's puppets.” A puppet does no
 
 In [The Steps of Satan](https://berkkoksal.com/writings/the_steps_of_satan_en/), I asked whether great deviation always begins with one great leap. Here I am asking what happens when a person's deviation becomes an invitation to others. At what point does a personal error become an authoritative instruction? And at what point do followers stop asking where the road actually leads?
 
-## Summary
-
-> **2:166**
->
-> إِذْ تَبَرَّأَ ٱلَّذِينَ ٱتُّبِعُوا۟ مِنَ ٱلَّذِينَ ٱتَّبَعُوا۟ وَرَأَوُا۟ ٱلْعَذَابَ وَتَقَطَّعَتْ بِهِمُ ٱلْأَسْبَابُ
->
-> Those  who  were  followed  will  disown  those  who  followed  them.* They  will  see  the  retribution,  and  all ties among them will be severed.
->
-> Takip edilenler, kendilerini takip edenleri sahiplenmeyecekler.* Onlar azabı görecekler ve aralarındaki bütün bağlar koparılacak.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **14:22** — And  the  devil  will  say, after  the judgment had been issued, “GOD has promised you the truthful promise, and I promised you, but I broke my promise. I had no power over you; I simply invited you, and you accepted  my  invitation.  Therefore, do not blame me, and blame only yourselves. My complaining cannot help you, nor can your complaining help me. I have disbelieved in your idolizing  me.  The  transgressors have  incurred  a  painful  retribution.”
-
-> **16:63** — By GOD, we have sent (messengers) to communities before you, but the devil adorned their works in their eyes. Consequently, he is now their lord, and they have incurred a painful retribution.
-
-> **34:21** — He  never  had  any  power  over  them. But  we  thus  distinguish  those  who believe  in  the  Hereafter  from  those who  are  doubtful  about  it.*  Your Lord is in full control of all things.
-
-> **36:60** — Did  I  not  covenant  with  you,  O Children of Adam, that you shall not worship the devil? That he is your most ardent enemy?
-
-> **36:61** — And  that  you  shall  worship  Me alone? This is the right path.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:166</strong></p>
+<p dir="rtl" lang="ar">إِذْ تَبَرَّأَ ٱلَّذِينَ ٱتُّبِعُوا۟ مِنَ ٱلَّذِينَ ٱتَّبَعُوا۟ وَرَأَوُا۟ ٱلْعَذَابَ وَتَقَطَّعَتْ بِهِمُ ٱلْأَسْبَابُ</p>
+<p lang="en">Those  who  were  followed  will  disown  those  who  followed  them.* They  will  see  the  retribution,  and  all ties among them will be severed.</p>
+<p lang="tr">Takip edilenler, kendilerini takip edenleri sahiplenmeyecekler.* Onlar azabı görecekler ve aralarındaki bütün bağlar koparılacak.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>14:22</strong> — And  the  devil  will  say, after  the judgment had been issued, “GOD has promised you the truthful promise, and I promised you, but I broke my promise. I had no power over you; I simply invited you, and you accepted  my  invitation.  Therefore, do not blame me, and blame only yourselves. My complaining cannot help you, nor can your complaining help me. I have disbelieved in your idolizing  me.  The  transgressors have  incurred  a  painful  retribution.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:63</strong> — By GOD, we have sent (messengers) to communities before you, but the devil adorned their works in their eyes. Consequently, he is now their lord, and they have incurred a painful retribution.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>34:21</strong> — He  never  had  any  power  over  them. But  we  thus  distinguish  those  who believe  in  the  Hereafter  from  those who  are  doubtful  about  it.*  Your Lord is in full control of all things.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:60</strong> — Did  I  not  covenant  with  you,  O Children of Adam, that you shall not worship the devil? That he is your most ardent enemy?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:61</strong> — And  that  you  shall  worship  Me alone? This is the right path.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Why Will Those Who Were Followed Disown Their Followers?
 

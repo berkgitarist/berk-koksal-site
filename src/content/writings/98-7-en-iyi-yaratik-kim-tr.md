@@ -103,39 +103,91 @@ Yer: Mersin
 
 Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
 
-## Özet
-
-> **98:7** — İnanmış ve doğru bir hayat sürmüş olanlar, yaratıkların en iyileridir.
-
-> **98:5** — Onlardan tek istenen, dini mutlak şekilde yalnızca O’na adayarak TANRI’ya tapmaları, iletişim dualarını (Namazı) gözetmeleri ve zorunlu bağışı (Zekâtı) vermeleriydi. İşte mükemmel din budur.
-
-> **98:6** — Kutsal yazı halkından inkâr etmiş olanlar ve puta tapanlar, Cehennem’in ateşini sonsuza dek üzerlerine çekmişlerdir. Onlar yaratıkların en kötüleridir.
-
-> **98:8** — Rableri katındaki ödül, akan nehirler bulunan Aden bahçeleridir; onun içinde sonsuza dek kalacaklardır. TANRI onlardan hoşnuttur ve onlar da O’ndan hoşnuttur. İşte Rablerine derin saygı duyanların ödülü böyledir.
-
-> **95:4** — Biz insanı en güzel biçimde yarattık.
-
-> **95:5** — Sonra da onu aşağıların en aşağısına çevirdik.
-
-> **95:6** — İnanan ve doğru bir hayat sürenler hariç; onlar tamamen hak edilmiş olan bir mükâfat alırlar.
-
-> **49:13** — Ey insanlar, sizi aynı erkek ve dişiden yarattık ve sizi farklı milletler ve kabileler kıldık ki  birbirinizi tanıyasınız. TANRI nazarında içinizden en iyiniz, en doğru olandır. TANRI Her Şeyi Bilendir, Haberdardır.
-
-> **53:32** — Onlar, küçük suçlar dışında, büyük günahlardan ve ihlallerden kaçınırlar. Rabbinin bağışlaması engindir. Sizi yeryüzünden başlattığından beri ve annelerinizin karnında embriyo hâlindeyken bile O sizin tamamen farkınızdaydı. Bu nedenle, kendi kendinizi yükseltmeyin; O, doğruların tamamen farkındadır.
-
-> **3:18** — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.
-
-> **4:135** — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **17:36** — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.
-
-> **2:177** — Doğruluk, yüzünüzü doğu ya da batı istikametine çevirmeniz değildir. Doğrular TANRI’ya, Son Gün’e, meleklere, kutsal yazıya ve peygamberlere inananlardır; onlar akrabalar, yetimler, muhtaçlar, yolculuk hâlindeki yabancılar, dilenciler için ve kölelerin özgür bırakılması için içten gelerek para harcayanlardır; onlar İletişim Dualarını (Namazı) gözetir ve zorunlu bağışı (Zekâtı) verirler; onlar bir söz verdiklerinde sözlerini tutarlar; onlar zulüm, zorluk ve savaş karşısında kararlılıkla sebat ederler. İşte doğru sözlüler bunlardır; doğrular bunlardır.
-
-> **25:70** — Muaf tutulanlar, tövbe eden, inanan ve doğru bir hayat süren kimselerdir. TANRI onların günahlarını sevaplara dönüştürür. TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **99:7** — Kim bir atom ağırlığı kadar iyilik yaparsa onu görecektir.
-
-> **99:8** — Ve kim bir atom ağırlığı kadar kötülük yaparsa onu görecektir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:7</strong> — İnanmış ve doğru bir hayat sürmüş olanlar, yaratıkların en iyileridir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:5</strong> — Onlardan tek istenen, dini mutlak şekilde yalnızca O’na adayarak TANRI’ya tapmaları, iletişim dualarını (Namazı) gözetmeleri ve zorunlu bağışı (Zekâtı) vermeleriydi. İşte mükemmel din budur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:6</strong> — Kutsal yazı halkından inkâr etmiş olanlar ve puta tapanlar, Cehennem’in ateşini sonsuza dek üzerlerine çekmişlerdir. Onlar yaratıkların en kötüleridir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>98:8</strong> — Rableri katındaki ödül, akan nehirler bulunan Aden bahçeleridir; onun içinde sonsuza dek kalacaklardır. TANRI onlardan hoşnuttur ve onlar da O’ndan hoşnuttur. İşte Rablerine derin saygı duyanların ödülü böyledir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>95:4</strong> — Biz insanı en güzel biçimde yarattık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>95:5</strong> — Sonra da onu aşağıların en aşağısına çevirdik.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>95:6</strong> — İnanan ve doğru bir hayat sürenler hariç; onlar tamamen hak edilmiş olan bir mükâfat alırlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:13</strong> — Ey insanlar, sizi aynı erkek ve dişiden yarattık ve sizi farklı milletler ve kabileler kıldık ki  birbirinizi tanıyasınız. TANRI nazarında içinizden en iyiniz, en doğru olandır. TANRI Her Şeyi Bilendir, Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:32</strong> — Onlar, küçük suçlar dışında, büyük günahlardan ve ihlallerden kaçınırlar. Rabbinin bağışlaması engindir. Sizi yeryüzünden başlattığından beri ve annelerinizin karnında embriyo hâlindeyken bile O sizin tamamen farkınızdaydı. Bu nedenle, kendi kendinizi yükseltmeyin; O, doğruların tamamen farkındadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:177</strong> — Doğruluk, yüzünüzü doğu ya da batı istikametine çevirmeniz değildir. Doğrular TANRI’ya, Son Gün’e, meleklere, kutsal yazıya ve peygamberlere inananlardır; onlar akrabalar, yetimler, muhtaçlar, yolculuk hâlindeki yabancılar, dilenciler için ve kölelerin özgür bırakılması için içten gelerek para harcayanlardır; onlar İletişim Dualarını (Namazı) gözetir ve zorunlu bağışı (Zekâtı) verirler; onlar bir söz verdiklerinde sözlerini tutarlar; onlar zulüm, zorluk ve savaş karşısında kararlılıkla sebat ederler. İşte doğru sözlüler bunlardır; doğrular bunlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:70</strong> — Muaf tutulanlar, tövbe eden, inanan ve doğru bir hayat süren kimselerdir. TANRI onların günahlarını sevaplara dönüştürür. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>99:7</strong> — Kim bir atom ağırlığı kadar iyilik yaparsa onu görecektir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>99:8</strong> — Ve kim bir atom ağırlığı kadar kötülük yaparsa onu görecektir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 Selam üzerinize olsun.
 

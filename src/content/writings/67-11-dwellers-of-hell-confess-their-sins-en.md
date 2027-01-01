@@ -99,55 +99,131 @@ topics:
 
 **Place:** Mersin
 
-## Summary
-
-> **67:11** — Thus, they confessed their sins. Woe to the dwellers of Hell.
-
-> **67:8** — It  almost  explodes  from  rage. Whenever a group is thrown therein, its guards would ask them, “Did you not receive a warner?” 
-
-> **67:9** — They would answer, “Yes indeed; a warner did come to us, but we disbelieved  and  said,  ‘GOD  did  not reveal  anything.  You are totally astray.’ ”
-
-> **67:10** — They also say, “If we heard or understood, we would not be among the dwellers of Hell!”
-
-> **9:102** — There  are  others  who  have  confessed  their  sins;  they  have  mixed good  deeds  with  bad  deeds.  GOD will  redeem  them,  for  GOD  is  Forgiver, Most Merciful.
-
-> **40:11** — They  will  say,  “Our  Lord,  you  have put us to death twice, * and You gave us two lives; now we have confessed our sins. Is there any way out?”
-
-> **4:17** — Repentance is acceptable by GOD from those who fall in sin out of ignorance,  then  repent  immediately thereafter.  GOD  redeems  them. GOD is Omniscient, Most Wise. 
-
-> **4:18** — Not acceptable is the repentance of those who commit sins until death comes to them, then say, “Now I repent.”  Nor  is  it  acceptable  from those who die as disbelievers. For these,  we  have  prepared  a  painful retribution.
-
-> **6:27** — If only you could see them when they face the hellfire! They would say then, “Woe to us. Oh, we wish we could go back, and never reject our Lord’s revelations, and join the believers.”
-
-> **6:28** — As a matter of fact, (they only say this because) their secrets have been exposed. If they go back, they will commit exactly the same crimes.* They are liars.
-
-> **23:106** — They  will  say,  “Our  Lord,  our  wickedness  overwhelmed  us,  and  we were people gone astray.
-
-> **23:107** — “Our  Lord,  take  us  out  of  this;  if  we return  (to  our  old  behavior),  then  we are really wicked.”
-
-> **35:37** — They  will  scream  therein,  “Our Lord,  if  you  get  us  out  of  here,  we will  work  righteousness,  instead  of the  works  we  used  to  do.”  Did  we not  give  you  a  life-long  chance,  with continuous  reminders  for  those  who would  take  heed?  Did  you  not  receive  the  warner?  Therefore,  taste (the  consequences).  The  transgressors will have no one to help them.
-
-> **33:67** — They  will  also  say,  “Our  Lord,  we have  obeyed  our  masters  and  leaders, but they led us astray.
-
-> **36:65** — On  that  day  we  will  seal  their mouths; their hands and feet will bear witness to everything they had done.
-
-> **18:49** — The record will be shown, and you will see the guilty fearful of its contents. They will say, “Woe to us. How come this book leaves nothing, small or large, without counting it?” They will find everything they had done brought forth. Your Lord is never unjust towards anyone.
-
-> **74:42** — “What brought you to this retribution?”
-
-> **74:43** — They will say, “We did not observe the contact prayers (Salat).
-
-> **74:44** — “We did not feed the poor.
-
-> **74:45** — “We blundered with the blunderers.
-
-> **74:46** — “We disbelieved in the Day of Judgment.
-
-> **74:47** — “Until certainty came to us now.”
-
-> **39:53** — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”
-
-> **39:54** — You shall obey your Lord, and submit to Him totally, before the retribution  overtakes  you,  then  you cannot be helped.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:11</strong> — Thus, they confessed their sins. Woe to the dwellers of Hell.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:8</strong> — It  almost  explodes  from  rage. Whenever a group is thrown therein, its guards would ask them, “Did you not receive a warner?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:9</strong> — They would answer, “Yes indeed; a warner did come to us, but we disbelieved  and  said,  ‘GOD  did  not reveal  anything.  You are totally astray.’ ”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:10</strong> — They also say, “If we heard or understood, we would not be among the dwellers of Hell!”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:102</strong> — There  are  others  who  have  confessed  their  sins;  they  have  mixed good  deeds  with  bad  deeds.  GOD will  redeem  them,  for  GOD  is  Forgiver, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>40:11</strong> — They  will  say,  “Our  Lord,  you  have put us to death twice, * and You gave us two lives; now we have confessed our sins. Is there any way out?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:17</strong> — Repentance is acceptable by GOD from those who fall in sin out of ignorance,  then  repent  immediately thereafter.  GOD  redeems  them. GOD is Omniscient, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:18</strong> — Not acceptable is the repentance of those who commit sins until death comes to them, then say, “Now I repent.”  Nor  is  it  acceptable  from those who die as disbelievers. For these,  we  have  prepared  a  painful retribution.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:27</strong> — If only you could see them when they face the hellfire! They would say then, “Woe to us. Oh, we wish we could go back, and never reject our Lord’s revelations, and join the believers.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:28</strong> — As a matter of fact, (they only say this because) their secrets have been exposed. If they go back, they will commit exactly the same crimes.* They are liars.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:106</strong> — They  will  say,  “Our  Lord,  our  wickedness  overwhelmed  us,  and  we were people gone astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:107</strong> — “Our  Lord,  take  us  out  of  this;  if  we return  (to  our  old  behavior),  then  we are really wicked.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:37</strong> — They  will  scream  therein,  “Our Lord,  if  you  get  us  out  of  here,  we will  work  righteousness,  instead  of the  works  we  used  to  do.”  Did  we not  give  you  a  life-long  chance,  with continuous  reminders  for  those  who would  take  heed?  Did  you  not  receive  the  warner?  Therefore,  taste (the  consequences).  The  transgressors will have no one to help them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>33:67</strong> — They  will  also  say,  “Our  Lord,  we have  obeyed  our  masters  and  leaders, but they led us astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:65</strong> — On  that  day  we  will  seal  their mouths; their hands and feet will bear witness to everything they had done.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>18:49</strong> — The record will be shown, and you will see the guilty fearful of its contents. They will say, “Woe to us. How come this book leaves nothing, small or large, without counting it?” They will find everything they had done brought forth. Your Lord is never unjust towards anyone.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:42</strong> — “What brought you to this retribution?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:43</strong> — They will say, “We did not observe the contact prayers (Salat).</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:44</strong> — “We did not feed the poor.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:45</strong> — “We blundered with the blunderers.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:46</strong> — “We disbelieved in the Day of Judgment.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:47</strong> — “Until certainty came to us now.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:54</strong> — You shall obey your Lord, and submit to Him totally, before the retribution  overtakes  you,  then  you cannot be helped.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

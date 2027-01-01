@@ -122,71 +122,60 @@ Kuran'da dünya hayatının oyun, gösteriş ve geçici bir illüzyon olarak anl
 
 Bu tefekkürde amacım, merak ettiğim bilimsel ve felsefi soruları susturmak değil; onların insanın hayatına, iradesine, adaletine ve TANRI'ya teslimiyetine dair neyi açıklayabildiğini, neyi açıklayamadığını sorgulamak. Kuran'ın ortaya koyduğu gerçekliğin ışığında varsayım ile bilgi, geçicilik ile yokluk, yaratılmış olan ile mutlak Hak arasındaki ayrımı korumak istiyorum.
 
-## Özet
-
-**29:64**
-
-<blockquote data-verse="29:64" data-language="ar">
-<p lang="ar" dir="rtl">وَمَا هَٰذِهِ ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَهْوٌ وَلَعِبٌ وَإِنَّ ٱلدَّارَ ٱلْـَٔاخِرَةَ لَهِىَ ٱلْحَيَوَانُ لَوْ كَانُوا۟ يَعْلَمُونَ</p>
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p><strong>29:64</strong></p>
+<blockquote data-language="ar" data-verse="29:64">
+<p dir="rtl" lang="ar">وَمَا هَٰذِهِ ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَهْوٌ وَلَعِبٌ وَإِنَّ ٱلدَّارَ ٱلْـَٔاخِرَةَ لَهِىَ ٱلْحَيَوَانُ لَوْ كَانُوا۟ يَعْلَمُونَ</p>
 </blockquote>
-
-<blockquote data-verse="29:64" data-language="en">
+<blockquote data-language="en" data-verse="29:64">
 <p lang="en">This  worldly  life  is no more than vanity and play, while the abode of the Hereafter is the real life, if they only knew.</p>
 </blockquote>
-
-<blockquote data-verse="29:64" data-language="tr">
+<blockquote data-language="tr" data-verse="29:64">
 <p lang="tr">Bu dünyevi hayat bir gösteriş ve oyundan fazlası değildir, oysa Ahiret yurdu gerçek hayattır, bir bilselerdi.</p>
 </blockquote>
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-<blockquote data-verse="40:39" data-language="tr">
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+<blockquote data-language="tr" data-verse="40:39">
 <p lang="tr"><strong>40:39</strong> — “Ey halkım, bu ilk hayat geçici bir illüzyondur, oysa Ahiret ebedî kalma yeridir.”</p>
 </blockquote>
-
-<blockquote data-verse="44:38" data-language="tr">
+<blockquote data-language="tr" data-verse="44:38">
 <p lang="tr"><strong>44:38</strong> — Biz gökleri ve yeryüzünü ve aralarındaki her şeyi, sırf oyun olsun diye yaratmadık.</p>
 </blockquote>
-
-<blockquote data-verse="44:39" data-language="tr">
+<blockquote data-language="tr" data-verse="44:39">
 <p lang="tr"><strong>44:39</strong> — Onları spesifik bir amaç için yarattık, ama onların çoğu bilmez.</p>
 </blockquote>
-
-<blockquote data-verse="45:22" data-language="tr">
+<blockquote data-language="tr" data-verse="45:22">
 <p lang="tr"><strong>45:22</strong> — TANRI gökleri ve yeryüzünü spesifik bir amaç için yarattı; her nefse kazandığı ne varsa en ufak bir haksızlık olmadan karşılığını vermek için.*</p>
 </blockquote>
-
-<blockquote data-verse="67:2" data-language="tr">
+<blockquote data-language="tr" data-verse="67:2">
 <p lang="tr"><strong>67:2</strong> — Ölümü ve hayatı, aranızdan daha iyisini yapacak olanları ayırt etmek amacıyla yaratan O’dur.* O Kudretlidir, Bağışlayandır.</p>
 </blockquote>
-
-<blockquote data-verse="76:3" data-language="tr">
+<blockquote data-language="tr" data-verse="76:3">
 <p lang="tr"><strong>76:3</strong> — Ona iki yolu da gösterdik, sonra o, ya minnettardır ya da nankör.</p>
 </blockquote>
-
-<blockquote data-verse="81:29" data-language="tr">
+<blockquote data-language="tr" data-verse="81:29">
 <p lang="tr"><strong>81:29</strong> — Her ne irade ederseniz, kâinatın Rabbi TANRI’nın iradesine göredir.</p>
 </blockquote>
-
-<blockquote data-verse="17:36" data-language="tr">
+<blockquote data-language="tr" data-verse="17:36">
 <p lang="tr"><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
 </blockquote>
-
-<blockquote data-verse="23:17" data-language="tr">
+<blockquote data-language="tr" data-verse="23:17">
 <p lang="tr"><strong>23:17</strong> — Üstünüzde katmanlar hâlinde yedi evreni yarattık ve onların içindeki tek bir yaratıktan bile asla habersiz değiliz.</p>
 </blockquote>
-
-<blockquote data-verse="23:115" data-language="tr">
+<blockquote data-language="tr" data-verse="23:115">
 <p lang="tr"><strong>23:115</strong> — “Sizi boşuna yarattığımızı; bize geri döndürülmeyeceğinizi mi sandınız?”</p>
 </blockquote>
-
-<blockquote data-verse="22:62" data-language="tr">
+<blockquote data-language="tr" data-verse="22:62">
 <p lang="tr"><strong>22:62</strong> — Şu bir gerçektir ki, TANRI Hak’tır, oysa O’nun yanı sıra herhangi bir put edinmek bir yalan teşkil eder ve TANRI Yücedir, En Üstündür.</p>
 </blockquote>
-
-<blockquote data-verse="28:88" data-language="tr">
+<blockquote data-language="tr" data-verse="28:88">
 <p lang="tr"><strong>28:88</strong> — TANRI’nın yanında başka bir tanrıya tapma. O’nun yanında başka tanrı yoktur. O’nun huzuru hariç her şey helak olur. Bütün hükümranlık O’na aittir ve siz O’na geri döndürüleceksiniz.</p>
 </blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Matrix'te mi yaşıyoruz? Geçici olan, gerçek dışı mıdır?
 

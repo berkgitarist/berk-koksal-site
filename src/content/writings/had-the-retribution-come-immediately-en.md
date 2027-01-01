@@ -79,9 +79,14 @@ topics:
 
 The central purpose of this article is to reflect on the verses alongside other related verses, and to explore, with sincerity and depth, what bearing witness to GOD's oneness means in human life in terms of knowledge, justice, truthfulness, and submission.
 
-## Summary
-
-This reflection on 29:53 approaches retribution that does not arrive immediately as an occasion to face my own responsibility before waiting for others to be called to account. Considering the value of respite in light of 18:58 and 35:45 brings forward the need not to treat the continuation of life as a certificate of innocence or immunity. Holding on to hope in mercy, not postponing repentance, correcting wrongdoing, and respecting the rights of those who have been wronged belong within the same moral responsibility. Knowledge, testimony, and religious authority are considered within this framework too: bearing witness to the oneness of GOD without making my own judgment absolute. At the center of the article is a personal question: Am I living the time I have been given as a guarantee that I need not change, or with an awareness of the value of turning toward what is right?
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>This reflection on 29:53 approaches retribution that does not arrive immediately as an occasion to face my own responsibility before waiting for others to be called to account. Considering the value of respite in light of 18:58 and 35:45 brings forward the need not to treat the continuation of life as a certificate of innocence or immunity. Holding on to hope in mercy, not postponing repentance, correcting wrongdoing, and respecting the rights of those who have been wronged belong within the same moral responsibility. Knowledge, testimony, and religious authority are considered within this framework too: bearing witness to the oneness of GOD without making my own judgment absolute. At the center of the article is a personal question: Am I living the time I have been given as a guarantee that I need not change, or with an awareness of the value of turning toward what is right?</p>
+</section>
+</div>
+</details>
 
 ## Introduction
 

@@ -73,27 +73,45 @@ What concerns me is not merely the beauty of these images. Verse 2:26 speaks abo
 
 In [If a Thousand Artificial Witnesses Tell the Same Lie, Does Truth Change?](https://berkkoksal.com/writings/a_thousand_artificial_witnesses_same_lie_en/), I considered the difference between repetition and reliable testimony. In [Leaders and Followers](https://berkkoksal.com/writings/leaders-and-followers-satans-leadership-en/), I examined the responsibility that does not disappear when one person follows another. These concerns meet here. When I seek the meaning of an allegory, am I listening to the scripture, or simply finding a more impressive voice for an opinion I already wanted to hold?
 
-## Summary
-
-> **2:26**
->
-> ۞ إِنَّ ٱللَّهَ لَا يَسْتَحْىِۦٓ أَن يَضْرِبَ مَثَلًۭا مَّا بَعُوضَةًۭ فَمَا فَوْقَهَا ۚ فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ فَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۖ وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ فَيَقُولُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَـٰذَا مَثَلًۭا ۘ يُضِلُّ بِهِۦ كَثِيرًۭا وَيَهْدِى بِهِۦ كَثِيرًۭا ۚ وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَـٰسِقِينَ
->
-> GOD does not shy away from citing any kind of allegory,* from the tiny mosquito and greater. As for those who believe, they know that it is the truth from their Lord. As for those who disbelieve, they say, "What did GOD mean by such an allegory?" He misleads many thereby, and guides many thereby. But He never misleads thereby except the wicked,
->
-> TANRI küçücük sivrisinekten daha büyüğüne kadar her türlü alegoriden* bahsetmekten çekinmez. İnananlara gelince, bunun Rablerinden gelen bir hakikat olduğunu bilirler. İnkâr edenlere gelince, onlar “TANRI böyle bir alegori ile ne demek istedi?” derler. O, bununla birçoğunu saptırır ve bununla birçoğuna rehberlik eder. Ancak O, asla kötüler dışındakileri bununla yoldan çıkarmaz,
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **2:27** — who violate GOD's covenant after pledging to uphold it, sever what GOD has commanded to be joined, and commit evil. These are the losers.
-
-> **3:7** — He sent down to you this scripture, containing straightforward verses—which constitute the essence of the scripture—as well as multiple-meaning or allegorical verses. Those who harbor doubts in their hearts will pursue the multiple-meaning verses to create confusion, and to extricate a certain meaning. None knows the true meaning thereof except GOD and those well founded in knowledge. They say, "We believe in this—all of it comes from our Lord." Only those who possess intelligence will take heed.
-
-> **29:41** — The allegory of those who accept other masters beside GOD is that of the spider and her home; the flimsiest of all homes is the home of the spider, if they only knew.*
-
-> **29:43** — We cite these examples for the people, and none appreciate them except the knowledgeable.*
-
-> **74:31** — We appointed angels to be guardians of Hell, and we assigned their number (19) (1) to disturb the disbelievers, (2) to convince the Christians and Jews (that this is a divine scripture), (3) to strengthen the faith of the faithful, (4) to remove all traces of doubt from the hearts of Christians, Jews, as well as the believers, and (5) to expose those who harbor doubt in their hearts, and the disbelievers; they will say, "What did GOD mean by this allegory?" GOD thus sends astray whomever He wills, and guides whomever He wills. None knows the soldiers of your Lord except He. This is a reminder for the people.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:26</strong></p>
+<p dir="rtl" lang="ar">۞ إِنَّ ٱللَّهَ لَا يَسْتَحْىِۦٓ أَن يَضْرِبَ مَثَلًۭا مَّا بَعُوضَةًۭ فَمَا فَوْقَهَا ۚ فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ فَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۖ وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ فَيَقُولُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَـٰذَا مَثَلًۭا ۘ يُضِلُّ بِهِۦ كَثِيرًۭا وَيَهْدِى بِهِۦ كَثِيرًۭا ۚ وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَـٰسِقِينَ</p>
+<p lang="en">GOD does not shy away from citing any kind of allegory,* from the tiny mosquito and greater. As for those who believe, they know that it is the truth from their Lord. As for those who disbelieve, they say, "What did GOD mean by such an allegory?" He misleads many thereby, and guides many thereby. But He never misleads thereby except the wicked,</p>
+<p lang="tr">TANRI küçücük sivrisinekten daha büyüğüne kadar her türlü alegoriden* bahsetmekten çekinmez. İnananlara gelince, bunun Rablerinden gelen bir hakikat olduğunu bilirler. İnkâr edenlere gelince, onlar “TANRI böyle bir alegori ile ne demek istedi?” derler. O, bununla birçoğunu saptırır ve bununla birçoğuna rehberlik eder. Ancak O, asla kötüler dışındakileri bununla yoldan çıkarmaz,</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:27</strong> — who violate GOD's covenant after pledging to uphold it, sever what GOD has commanded to be joined, and commit evil. These are the losers.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:7</strong> — He sent down to you this scripture, containing straightforward verses—which constitute the essence of the scripture—as well as multiple-meaning or allegorical verses. Those who harbor doubts in their hearts will pursue the multiple-meaning verses to create confusion, and to extricate a certain meaning. None knows the true meaning thereof except GOD and those well founded in knowledge. They say, "We believe in this—all of it comes from our Lord." Only those who possess intelligence will take heed.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>29:41</strong> — The allegory of those who accept other masters beside GOD is that of the spider and her home; the flimsiest of all homes is the home of the spider, if they only knew.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>29:43</strong> — We cite these examples for the people, and none appreciate them except the knowledgeable.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:31</strong> — We appointed angels to be guardians of Hell, and we assigned their number (19) (1) to disturb the disbelievers, (2) to convince the Christians and Jews (that this is a divine scripture), (3) to strengthen the faith of the faithful, (4) to remove all traces of doubt from the hearts of Christians, Jews, as well as the believers, and (5) to expose those who harbor doubt in their hearts, and the disbelievers; they will say, "What did GOD mean by this allegory?" GOD thus sends astray whomever He wills, and guides whomever He wills. None knows the soldiers of your Lord except He. This is a reminder for the people.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Why a Mosquito at the Center of the Question?
 

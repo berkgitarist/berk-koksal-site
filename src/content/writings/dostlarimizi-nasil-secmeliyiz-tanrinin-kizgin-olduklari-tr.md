@@ -98,29 +98,50 @@ Bir dostu hayatıma alırken nelere dikkat etmeliyim? Bana iyi davranmasına mı
 
 Önceki <a href="https://berkkoksal.com/tr/writings/yalniz-tanriyi-sevmek-tr/" target="_blank" rel="noopener noreferrer">Yalnız TANRI'yı Sevmek</a> tefekkürümde sevginin ne zaman TANRI'nın yerini alan bir bağlılığa dönüştüğünü düşünmüştüm. <a href="https://berkkoksal.com/tr/writings/kotuluge_en_guzel_karsilik_tr/" target="_blank" rel="noopener noreferrer">Kötülüğe En Güzel Karşılık</a> yazısında da kötülük karşısında adaleti kaybetmeden iyi kalabilmeyi sorgulamıştım. Dostluk, bu iki soruyu günlük hayatın içine taşıyor. Çünkü insan, yakın olduğu kişilerin yalnız sözlerini değil, zamanla bakışını ve alışkanlıklarını da hayatına alabiliyor. Bu nedenle doğru soru yalnızca kiminle arkadaş olabileceğim değil; **arkadaşlığın beni kime dönüştürdüğü** olabilir.
 
-## Özet
-
-> **60:13**
->
-> يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا۟ مِنَ ٱلْـَٔاخِرَةِ كَمَا يَئِسَ ٱلْكُفَّارُ مِنْ أَصْحَٰبِ ٱلْقُبُورِ
->
-> O  you  who  believe,  do  not  befriend people  with  whom  GOD  is  angry, and  who  are  hopelessly  stuck  in  disbelief;  they  are  just  as  hopeless  as the  disbelievers  who  are  already  in the graves.
->
-> Ey inananlar, TANRI’nın kızgın olduğu ve umutsuzca inkâra saplanmışlar ile arkadaşlık etmeyin; onlar, hâlihazırda kabirlerde olan inkârcılar kadar umutsuzdurlar.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **58:14** — TANRI’nın kızgın olduğu insanları dost edinenlere dikkat ettin mi? Onlar ne sizdendir, ne de onlardandır. Onlar bilerek yalan yere yemin ederler!
-
-> **60:8** — TANRI, din yüzünden sizinle savaşmayan ve sizi yurtlarınızdan çıkarmayan kimseleri dost edinmenizi yasaklamaz. Onları dost edinebilirsiniz ve onlara karşı adil davranabilirsiniz. TANRI adil olanları sever.
-
-> **60:9** — TANRI sadece, din yüzünden sizinle savaşanları, sizi yurtlarınızdan çıkaranları ve sizi sürgün etmek için başkalarıyla birleşenleri dost edinmenizi yasaklar. Onları dost edinmeyin. Onları dost edinenler haddi aşanlardır.
-
-> **25:28** — “Ah, yazıklar olsun bana, keşke o kişiyi dost edinmeseydim.
-
-> **43:67** — O gün yakın dostlar, doğrular hariç, birbirlerine düşman olacaklardır.
-
-> **5:8** — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:13</strong></p>
+<p dir="rtl" lang="ar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا۟ مِنَ ٱلْـَٔاخِرَةِ كَمَا يَئِسَ ٱلْكُفَّارُ مِنْ أَصْحَٰبِ ٱلْقُبُورِ</p>
+<p lang="en">O  you  who  believe,  do  not  befriend people  with  whom  GOD  is  angry, and  who  are  hopelessly  stuck  in  disbelief;  they  are  just  as  hopeless  as the  disbelievers  who  are  already  in the graves.</p>
+<p lang="tr">Ey inananlar, TANRI’nın kızgın olduğu ve umutsuzca inkâra saplanmışlar ile arkadaşlık etmeyin; onlar, hâlihazırda kabirlerde olan inkârcılar kadar umutsuzdurlar.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>58:14</strong> — TANRI’nın kızgın olduğu insanları dost edinenlere dikkat ettin mi? Onlar ne sizdendir, ne de onlardandır. Onlar bilerek yalan yere yemin ederler!</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:8</strong> — TANRI, din yüzünden sizinle savaşmayan ve sizi yurtlarınızdan çıkarmayan kimseleri dost edinmenizi yasaklamaz. Onları dost edinebilirsiniz ve onlara karşı adil davranabilirsiniz. TANRI adil olanları sever.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:9</strong> — TANRI sadece, din yüzünden sizinle savaşanları, sizi yurtlarınızdan çıkaranları ve sizi sürgün etmek için başkalarıyla birleşenleri dost edinmenizi yasaklar. Onları dost edinmeyin. Onları dost edinenler haddi aşanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:28</strong> — “Ah, yazıklar olsun bana, keşke o kişiyi dost edinmeseydim.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>43:67</strong> — O gün yakın dostlar, doğrular hariç, birbirlerine düşman olacaklardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Dostluk Bir İsim Değil, Yön Meselesidir
 

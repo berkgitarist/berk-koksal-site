@@ -19,6 +19,7 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "25-53-tuz-yasamin-olcusu"
 ---
 
 # [25:53] Salt: From the Seas to Our Cells, the Measure of Life and the Meaning of Gratitude
@@ -48,73 +49,155 @@ Have you ever considered how large a place a pinch of salt occupies in our lives
 Throughout this reflection, I distinguish scientific observations from what the verses themselves state. I want to use knowledge to look more carefully at creation, not to make a verse say something it does not say.
 
 <details class="article-summary">
-<summary>Summary</summary>
+<summary><strong>Summary:</strong></summary>
 <div class="article-summary__content">
-<div class="article-summary__section">
-
-> **25:53**
->
-> وَهُوَ ٱلَّذِى مَرَجَ ٱلْبَحْرَيْنِ هَٰذَا عَذْبٌ فُرَاتٌ وَهَٰذَا مِلْحٌ أُجَاجٌ وَجَعَلَ بَيْنَهُمَا بَرْزَخًا وَحِجْرًا مَّحْجُورًا
->
-> He is the One who merges the two seas;  one  is  fresh  and  palatable, while the other is salty and undrinkable. And He separated them with a formidable,  inviolable  barrier  (evaporation).
-
-> **35:12** — The two seas are not the same; one is fresh and delicious, while the other is salty and undrinkable. From each of them you eat tender meat, and extract jewelry to wear. And you see the ships sailing through them, seeking His provisions, that you may be appreciative.
-
-> **27:61** — Who is the One who made the earth habitable,  caused  rivers  to  run through it, placed on it mountains, and created a barrier between the two waters? Is it another god with GOD? Indeed, most of them do not know.
-
-> **67:30** — Say,  “What  if  your  water  sinks  away, who  will  provide  you  with  pure water?”
-
-> **55:19** — He  separates  the  two  seas  where they meet.
-
-> **55:20** — A  barrier  is  placed  between  them,  to prevent them from transgressing.
-
-> **56:68** — Have  you  noted  the  water  you drink?
-
-> **56:69** — Did  you  send  it  down  from  the  clouds, or did we?
-
-> **56:70** — If we will, we can make it salty. You should be thankful.
-
-> **23:18** — We send down from the sky water, in exact measure, then we store it in the ground. Certainly, we can let it escape.
-
-> **45:12** — GOD  is  the  One  who  committed  the sea  in  your  service,  so  that  the  ships can  roam  it  in  accordance  with  His laws.  You  thus  seek  His  provisions, that you may be appreciative.
-
-> **45:13** — He  committed  in  your  service  everything  in  the  heavens  and  the earth;  all  from  Him.  These  are proofs for people who reflect.
-
-> **21:30** — Do  the  unbelievers  not  realize  that the  heaven  and  the  earth  used  to  be one  solid  mass  that  we  exploded into  existence?  And  from  water  we made  all  living  things.  Would  they believe?
-
-> **51:20** — The earth is full of signs for those who are certain.
-
-> **51:21** — And within yourselves; can you see?
-
-> **16:78** — GOD brought you out of your mothers’ bellies knowing nothing, and He gave you the hearing, the eyesight, and the brains, that you may be appreciative.
-
-> **25:2** — The  One  to  whom  belongs  all  sovereignty  of  the  heavens  and  the earth.  He  never  had  a  son,  nor  does He  have  any  partners  in  sovereignty. He  created  everything  in  exact measure;  He  precisely  designed  everything.*
-
-> **16:18** — If you count GOD’s blessings, you cannot  possibly  encompass  them. GOD is Forgiver, Most Merciful. 
-
-> **16:8** — And  (He  created)  the  horses,  the mules, and the donkeys for you to ride, and for  luxury.  Additionally, He creates what you do not know.
-
-> **16:114** — Therefore,  you  shall  eat  from GOD’s provisions everything that is lawful and good, and be appreciative  of  GOD’s  blessings,  if  you do worship Him alone.
-
-> **7:31** — O children of Adam, you shall be clean and dress nicely when you go to the masjid. And eat and drink moderately;  Surely,  He  does  not love the gluttons.
-
-> **55:7** — He  constructed  the  sky  and  established the law.
-
-> **55:8** — You shall not transgress the law. 
-
-> **55:9** — You  shall  establish  justice;  do  not violate the law.
-
-> **17:36** — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.
-
-> **10:106** — “You  shall  not  worship  beside  GOD what  possesses  no  power  to  benefit you or harm you. If you do, you will be a transgressor.”
-
-> **10:107** — If  GOD  touches  you  with  a  hardship,  none  can  relieve  it  except  He. And  when  He  blesses  you,  no  force can  prevent  His  grace.  He  bestows it  upon  whomever  He  chooses  from among  His  servants.  He  is  the  Forgiver, Most Merciful. 
-
-> **13:28** — They  are  the  ones  whose  hearts rejoice  in  remembering  GOD.  Absolutely,  by  remembering  GOD,  the hearts rejoice.
-
-> **56:74** — You shall glorify the name of your Lord, the Great.
-
-</div>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:53</strong></p>
+<p dir="rtl" lang="ar">وَهُوَ ٱلَّذِى مَرَجَ ٱلْبَحْرَيْنِ هَٰذَا عَذْبٌ فُرَاتٌ وَهَٰذَا مِلْحٌ أُجَاجٌ وَجَعَلَ بَيْنَهُمَا بَرْزَخًا وَحِجْرًا مَّحْجُورًا</p>
+<p lang="en">He is the One who merges the two seas;  one  is  fresh  and  palatable, while the other is salty and undrinkable. And He separated them with a formidable,  inviolable  barrier  (evaporation).</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:12</strong> — The two seas are not the same; one is fresh and delicious, while the other is salty and undrinkable. From each of them you eat tender meat, and extract jewelry to wear. And you see the ships sailing through them, seeking His provisions, that you may be appreciative.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:61</strong> — Who is the One who made the earth habitable,  caused  rivers  to  run through it, placed on it mountains, and created a barrier between the two waters? Is it another god with GOD? Indeed, most of them do not know.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:30</strong> — Say,  “What  if  your  water  sinks  away, who  will  provide  you  with  pure water?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:19</strong> — He  separates  the  two  seas  where they meet.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:20</strong> — A  barrier  is  placed  between  them,  to prevent them from transgressing.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:68</strong> — Have  you  noted  the  water  you drink?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:69</strong> — Did  you  send  it  down  from  the  clouds, or did we?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:70</strong> — If we will, we can make it salty. You should be thankful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:18</strong> — We send down from the sky water, in exact measure, then we store it in the ground. Certainly, we can let it escape.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>45:12</strong> — GOD  is  the  One  who  committed  the sea  in  your  service,  so  that  the  ships can  roam  it  in  accordance  with  His laws.  You  thus  seek  His  provisions, that you may be appreciative.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>45:13</strong> — He  committed  in  your  service  everything  in  the  heavens  and  the earth;  all  from  Him.  These  are proofs for people who reflect.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:30</strong> — Do  the  unbelievers  not  realize  that the  heaven  and  the  earth  used  to  be one  solid  mass  that  we  exploded into  existence?  And  from  water  we made  all  living  things.  Would  they believe?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:20</strong> — The earth is full of signs for those who are certain.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:21</strong> — And within yourselves; can you see?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:78</strong> — GOD brought you out of your mothers’ bellies knowing nothing, and He gave you the hearing, the eyesight, and the brains, that you may be appreciative.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:2</strong> — The  One  to  whom  belongs  all  sovereignty  of  the  heavens  and  the earth.  He  never  had  a  son,  nor  does He  have  any  partners  in  sovereignty. He  created  everything  in  exact measure;  He  precisely  designed  everything.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:18</strong> — If you count GOD’s blessings, you cannot  possibly  encompass  them. GOD is Forgiver, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:8</strong> — And  (He  created)  the  horses,  the mules, and the donkeys for you to ride, and for  luxury.  Additionally, He creates what you do not know.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:114</strong> — Therefore,  you  shall  eat  from GOD’s provisions everything that is lawful and good, and be appreciative  of  GOD’s  blessings,  if  you do worship Him alone.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:31</strong> — O children of Adam, you shall be clean and dress nicely when you go to the masjid. And eat and drink moderately;  Surely,  He  does  not love the gluttons.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:7</strong> — He  constructed  the  sky  and  established the law.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:8</strong> — You shall not transgress the law.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:9</strong> — You  shall  establish  justice;  do  not violate the law.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:106</strong> — “You  shall  not  worship  beside  GOD what  possesses  no  power  to  benefit you or harm you. If you do, you will be a transgressor.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:107</strong> — If  GOD  touches  you  with  a  hardship,  none  can  relieve  it  except  He. And  when  He  blesses  you,  no  force can  prevent  His  grace.  He  bestows it  upon  whomever  He  chooses  from among  His  servants.  He  is  the  Forgiver, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>13:28</strong> — They  are  the  ones  whose  hearts rejoice  in  remembering  GOD.  Absolutely,  by  remembering  GOD,  the hearts rejoice.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:74</strong> — You shall glorify the name of your Lord, the Great.</p>
+</blockquote>
+</section>
 </div>
 </details>
 

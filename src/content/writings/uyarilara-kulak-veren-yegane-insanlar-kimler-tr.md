@@ -74,21 +74,46 @@ Bir insanı defalarca uyardığımda ve hiçbir değişiklik görmediğimde, akl
 
 Bu tefekkürün amacı, 35:18 ayetini ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk, teslimiyet ve insanın kendi sorumluluğu açısından günlük hayatta ne anlama geldiğini samimiyetle araştırmaktır.
 
-## Özet
-
-> **35:18** — Hiçbir nefis, bir başka nefsin günahlarını yüklenemez. Eğer günahlarla yüklenmiş bir nefis, kendi yükünün bir kısmını yüklenmesi için bir başkasına yalvarsa, hiçbir başka nefis ondan herhangi bir kısmı taşıyamaz, akraba olsalar bile. Senin uyarılarına kulak veren yegâne insanlar, mahremiyetlerinde yalnızken dahi Rablerine derin saygı duyanlar ve İletişim Dualarını (Namazı) gözetenlerdir. Kim nefsini arındırırsa bunu kendi iyiliği için yapar. Son varış TANRI’yadır.
-
-> **36:11** — Sen sadece bu mesaja bağlı kalanlar ve En Lütufkâra—mahremiyetlerinde yalnız olduklarında dahi—derin saygı duyanlar tarafından dikkate alınacaksın. Onlara bağışlanmanın ve cömert bir mükâfatın müjdesini ver.
-
-> **35:23** — Sen bir uyarıcıdan fazlası değilsin.
-
-> **39:18** — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.
-
-> **50:33** — Onlar, mahremiyetlerinde, En Lütufkâra derin saygı duydular ve canıgönülden geldiler.
-
-> **51:55** — Ve hatırlat, zira o hatırlatma inananlara fayda sağlar.
-
-> **6:48** — Biz elçileri hem müjdeleyiciler hem de uyarıcılar olmaları dışında göndermeyiz. İnanan ve kendilerini düzeltenlerin korkacakları hiçbir şey yoktur, onlar üzülmeyecekler de.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:18</strong> — Hiçbir nefis, bir başka nefsin günahlarını yüklenemez. Eğer günahlarla yüklenmiş bir nefis, kendi yükünün bir kısmını yüklenmesi için bir başkasına yalvarsa, hiçbir başka nefis ondan herhangi bir kısmı taşıyamaz, akraba olsalar bile. Senin uyarılarına kulak veren yegâne insanlar, mahremiyetlerinde yalnızken dahi Rablerine derin saygı duyanlar ve İletişim Dualarını (Namazı) gözetenlerdir. Kim nefsini arındırırsa bunu kendi iyiliği için yapar. Son varış TANRI’yadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:11</strong> — Sen sadece bu mesaja bağlı kalanlar ve En Lütufkâra—mahremiyetlerinde yalnız olduklarında dahi—derin saygı duyanlar tarafından dikkate alınacaksın. Onlara bağışlanmanın ve cömert bir mükâfatın müjdesini ver.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:23</strong> — Sen bir uyarıcıdan fazlası değilsin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>50:33</strong> — Onlar, mahremiyetlerinde, En Lütufkâra derin saygı duydular ve canıgönülden geldiler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:55</strong> — Ve hatırlat, zira o hatırlatma inananlara fayda sağlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:48</strong> — Biz elçileri hem müjdeleyiciler hem de uyarıcılar olmaları dışında göndermeyiz. İnanan ve kendilerini düzeltenlerin korkacakları hiçbir şey yoktur, onlar üzülmeyecekler de.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Uyarıya Kulak Vermenin Beklenmedik Ölçüsü
 

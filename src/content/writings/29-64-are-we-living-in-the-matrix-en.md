@@ -122,71 +122,60 @@ The Quran's description of worldly life as play, vanity, and a temporary illusio
 
 My purpose is not to silence scientific and philosophical questions that interest me, but to examine what they can and cannot explain about human life, will, justice, and submission to GOD. In the light of the reality presented by the Quran, I want to preserve the distinction between assumption and knowledge, transience and nonexistence, and created existence and the absolute Truth.
 
-## Summary
-
-**29:64**
-
-<blockquote data-verse="29:64" data-language="ar">
-<p lang="ar" dir="rtl">وَمَا هَٰذِهِ ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَهْوٌ وَلَعِبٌ وَإِنَّ ٱلدَّارَ ٱلْـَٔاخِرَةَ لَهِىَ ٱلْحَيَوَانُ لَوْ كَانُوا۟ يَعْلَمُونَ</p>
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p><strong>29:64</strong></p>
+<blockquote data-language="ar" data-verse="29:64">
+<p dir="rtl" lang="ar">وَمَا هَٰذِهِ ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَهْوٌ وَلَعِبٌ وَإِنَّ ٱلدَّارَ ٱلْـَٔاخِرَةَ لَهِىَ ٱلْحَيَوَانُ لَوْ كَانُوا۟ يَعْلَمُونَ</p>
 </blockquote>
-
-<blockquote data-verse="29:64" data-language="en">
+<blockquote data-language="en" data-verse="29:64">
 <p lang="en">This  worldly  life  is no more than vanity and play, while the abode of the Hereafter is the real life, if they only knew.</p>
 </blockquote>
-
-<blockquote data-verse="29:64" data-language="tr">
+<blockquote data-language="tr" data-verse="29:64">
 <p lang="tr">Bu dünyevi hayat bir gösteriş ve oyundan fazlası değildir, oysa Ahiret yurdu gerçek hayattır, bir bilselerdi.</p>
 </blockquote>
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-<blockquote data-verse="40:39" data-language="en">
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+<blockquote data-language="en" data-verse="40:39">
 <p lang="en"><strong>40:39</strong> — “O my people, this first life is a temporary illusion, while the Hereafter is the eternal abode.”</p>
 </blockquote>
-
-<blockquote data-verse="44:38" data-language="en">
+<blockquote data-language="en" data-verse="44:38">
 <p lang="en"><strong>44:38</strong> — We did not create the heavens and the earth, and everything between them, just to play.</p>
 </blockquote>
-
-<blockquote data-verse="44:39" data-language="en">
+<blockquote data-language="en" data-verse="44:39">
 <p lang="en"><strong>44:39</strong> — We created them for a specific purpose, but most of them do not know.</p>
 </blockquote>
-
-<blockquote data-verse="45:22" data-language="en">
+<blockquote data-language="en" data-verse="45:22">
 <p lang="en"><strong>45:22</strong> — GOD  created  the  heavens  and  the earth for a specific purpose, in order  to  pay  each  soul  for  whatever it  earned,  without  the  least  injustice.*</p>
 </blockquote>
-
-<blockquote data-verse="67:2" data-language="en">
+<blockquote data-language="en" data-verse="67:2">
 <p lang="en"><strong>67:2</strong> — The One who created death and life for the purpose of distinguishing those among you who would do better.* He is the Almighty, the Forgiving.</p>
 </blockquote>
-
-<blockquote data-verse="76:3" data-language="en">
+<blockquote data-language="en" data-verse="76:3">
 <p lang="en"><strong>76:3</strong> — We  showed  him  the  two  paths,  then, he  is  either  appreciative,  or  unappreciative.</p>
 </blockquote>
-
-<blockquote data-verse="81:29" data-language="en">
+<blockquote data-language="en" data-verse="81:29">
 <p lang="en"><strong>81:29</strong> — Whatever you will is in accordance with the will of GOD, Lord of the universe.</p>
 </blockquote>
-
-<blockquote data-verse="17:36" data-language="en">
+<blockquote data-language="en" data-verse="17:36">
 <p lang="en"><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
 </blockquote>
-
-<blockquote data-verse="23:17" data-language="en">
+<blockquote data-language="en" data-verse="23:17">
 <p lang="en"><strong>23:17</strong> — We created above you seven universes in layers, and we are never unaware of a single creature in them.</p>
 </blockquote>
-
-<blockquote data-verse="23:115" data-language="en">
+<blockquote data-language="en" data-verse="23:115">
 <p lang="en"><strong>23:115</strong> — “Did you think that we created you in vain; that you were not to be returned to us?”</p>
 </blockquote>
-
-<blockquote data-verse="22:62" data-language="en">
+<blockquote data-language="en" data-verse="22:62">
 <p lang="en"><strong>22:62</strong> — It  is  a  fact  that  GOD  is  the  Truth, while  the  setting  up  of  any  idols  beside  Him  constitutes  a  falsehood, and  that  GOD  is  the  Most  High,  the Supreme.</p>
 </blockquote>
-
-<blockquote data-verse="28:88" data-language="en">
+<blockquote data-language="en" data-verse="28:88">
 <p lang="en"><strong>28:88</strong> — You shall not worship beside GOD any other god. There is no other god beside Him. Everything perishes except His presence. To Him belongs all sovereignty, and to Him you will be returned.</p>
 </blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Are We Living in the Matrix? Is Everything Temporary Unreal?
 

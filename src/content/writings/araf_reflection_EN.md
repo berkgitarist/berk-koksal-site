@@ -62,25 +62,44 @@ topics:
 **Date:** December 05, 2026  
 **Place:** Mersin
 
-## Summary
-
-> **7:46**
->
-> وَبَيْنَهُمَا حِجَابٌ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ
->
-> A  barrier  separates  them,  while  the Purgatory*  is  occupied  by  people who  recognize  each  side  by  their looks. They will  call  the dwellers of Paradise:  “Peace  be  upon  you.” They  did  not  enter  (Paradise) through wishful thinking.
->
-> Araf,* tarafların her birini görünüşlerinden tanıyan insanlarla doluyken, bir bariyer onları ayırmaktadır. Cennet sakinlerine seslenecekler: “Esenlik üzerinize olsun.” Onlar (Cennete) hüsnükuruntulardan girmediler.
-
-> **7:47** — When  they  turn  their  eyes  towards the  dwellers  of  Hell,  they  will  say, “Our  Lord,  do  not  put  us  with  these wicked people.”
-
-> **7:48** — The  dwellers  of  the  Purgatory  will call  on  people  they  recognize  by their  looks,  saying,  “Your  great numbers  did  not  avail  you  in  any way, nor did your arrogance.
-
-> **7:49** — “Are  those  the  people  you  swore that  GOD  will  never  touch  them with mercy?” (The people in the Purgatory  will  then  be  told,)  “Enter Paradise;  you  have  nothing  to  fear, nor will you grieve.”
-
-> **6:12** — Say, “To whom belongs everything in the heavens and the earth?” Say, “To  GOD.”  He  has  decreed  that mercy is His attribute. He will surely summon you all on  the  Day of Resurrection,  which  is  inevitable. The ones who lose their souls are those who disbelieve.
-
-> **21:47** — We will establish the scales of justice on the Day of Resurrection.  No  soul  will  suffer  the  least  injustice. Even  the  equivalent  of  a  mustard seed  will  be  accounted  for.  We  are the most efficient reckoners.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:46</strong></p>
+<p dir="rtl" lang="ar">وَبَيْنَهُمَا حِجَابٌ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ</p>
+<p lang="en">A  barrier  separates  them,  while  the Purgatory*  is  occupied  by  people who  recognize  each  side  by  their looks. They will  call  the dwellers of Paradise:  “Peace  be  upon  you.” They  did  not  enter  (Paradise) through wishful thinking.</p>
+<p lang="tr">Araf,* tarafların her birini görünüşlerinden tanıyan insanlarla doluyken, bir bariyer onları ayırmaktadır. Cennet sakinlerine seslenecekler: “Esenlik üzerinize olsun.” Onlar (Cennete) hüsnükuruntulardan girmediler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:47</strong> — When  they  turn  their  eyes  towards the  dwellers  of  Hell,  they  will  say, “Our  Lord,  do  not  put  us  with  these wicked people.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:48</strong> — The  dwellers  of  the  Purgatory  will call  on  people  they  recognize  by their  looks,  saying,  “Your  great numbers  did  not  avail  you  in  any way, nor did your arrogance.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:49</strong> — “Are  those  the  people  you  swore that  GOD  will  never  touch  them with mercy?” (The people in the Purgatory  will  then  be  told,)  “Enter Paradise;  you  have  nothing  to  fear, nor will you grieve.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:12</strong> — Say, “To whom belongs everything in the heavens and the earth?” Say, “To  GOD.”  He  has  decreed  that mercy is His attribute. He will surely summon you all on  the  Day of Resurrection,  which  is  inevitable. The ones who lose their souls are those who disbelieve.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:47</strong> — We will establish the scales of justice on the Day of Resurrection.  No  soul  will  suffer  the  least  injustice. Even  the  equivalent  of  a  mustard seed  will  be  accounted  for.  We  are the most efficient reckoners.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

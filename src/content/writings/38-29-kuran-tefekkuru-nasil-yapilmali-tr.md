@@ -100,49 +100,116 @@ Daha önce <a href="https://berkkoksal.com/tr/writings/bulmak-baska-anlamak-bask
 
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI'nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır. Tefekkürü sihirli bir rahatlama yöntemi veya insanları sınıflandırma aracı olarak görmüyorum. Ayetin açık ifadesi ile benim sorumu ayırarak, hem manevi hem insani sorumluluğu görünür kılmaya çalışıyorum.
 
-## Özet
-
-> **38:29** — Bu, sana indirdiğimiz bir metindir, kutsaldır—belki onun ayetleri üzerine derinlemesine düşünürler. Akıl sahibi olanlar dikkate alacaklardır.
-
-> **47:24** — Neden Kuran’ı dikkatlice incelemiyorlar? Zihinleri üzerinde kilitler mi var?
-
-> **4:82** — Neden Kuran’ı dikkatlice incelemiyorlar? Eğer o TANRI’dan başka birinden olsaydı, onda çok sayıda çelişki bulmuş olurlardı.*
-
-> **17:36** — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.
-
-> **39:18** — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.
-
-> **3:7** — O, anlaşılması kolay—kutsal yazının özünü oluşturan—ayetleri de, çok anlamlı veya alegorik ayetleri de içeren bu kutsal yazıyı sana indirdi. Kalplerinde şüphe barındıranlar, karışıklık meydana getirmek ve belirli bir anlamı çekip çıkarmak için çok anlamlı ayetlerin peşine düşerler. Bunların doğru anlamını, TANRI ve bilgide sağlam temelli olan kimselerin dışında hiç kimse bilmez. Onlar derler ki: “Biz buna inanıyoruz—hepsi Rabbimizden gelir.” Sadece akıl sahibi olanlar dikkate alacaklardır.
-
-> **2:32** — Onlar, “Sana yücelik olsun. Senin bize öğrettiğinden başka bizim hiçbir bilgimiz yok. Sen Her Şeyi Bilensin, En Bilgesin.” dediler.
-
-> **18:54** — Biz bu Kuran’da her türden örneği verdik, fakat insan en tartışmacı yaratıktır.
-
-> **25:43** — Kendi egosu tanrısı olan kişiyi gördün mü? Onun savunucusu mu olacaksın?
-
-> **2:44** — Kutsal yazıyı okumanıza rağmen, kendinizi unutup insanları doğru kimseler olmaya mı teşvik ediyorsunuz? Anlamıyor musunuz?
-
-> **59:18** — Ey inananlar, TANRI’ya derin saygı duyun ve her nefis yarın için önden göndermiş olduğunu bir gözden geçirsin. TANRI’ya derin saygı duyun; TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **49:6** — Ey inananlar, eğer kötü bir kişi size herhangi bir haber getirirse öncelikle araştırın, yoksa cahillikten bazı insanlara adaletsizlik yaparsınız, sonra da yaptığınız şey için üzgün ve pişman olursunuz.
-
-> **49:11** — Ey inananlar, hiçbir halk başka bir halkla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Hiçbir kadın da başka bir kadınla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Birbirinizle alay da etmeyin veya birbirinizin isimlerini eğlence konusu da yapmayın. İmana eriştikten sonra kötülüğe geri dönüş gerçekten de çok kötüdür. Kim bundan sonra tövbe etmezse, işte bunlar haddi aşanlardır.
-
-> **49:12** — Ey inananlar, herhangi bir suizandan kaçının, zira suizanın çok azı bile günahtır. Birbirinizin casusluğunu yapmayın, birbirinizi arkadan çekiştirmeyin de; bu, ölmüş kardeşinizin etini yemek kadar iğrençtir. Siz bundan kesinlikle iğrenirsiniz. TANRI’yı gözetin. TANRI Kurtarıcıdır, En Merhametlidir.
-
-> **4:135** — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **16:125** — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.
-
-> **3:159** — Onlara karşı şefkatli olman TANRI’dan gelen merhametti. Onlara karşı haşin ve katı yürekli olsaydın seni terk ederlerdi. Bu nedenle onları affet; onlar için bağışlanma dile ve onlara danış. Bir karar verdiğinde planını yerine getir ve TANRI’ya güven. TANRI, O’na güvenenleri sever.*
-
-> **9:31** — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.
-
-> **3:18** — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.
-
-> **61:2** — Ey inananlar, yapıyor olmadığınız şeyleri neden söylüyorsunuz?
-
-> **61:3** — TANRI nazarında en iğrenç olanı, yapıyor olmadığınız şeyleri söylemenizdir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:29</strong> — Bu, sana indirdiğimiz bir metindir, kutsaldır—belki onun ayetleri üzerine derinlemesine düşünürler. Akıl sahibi olanlar dikkate alacaklardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>47:24</strong> — Neden Kuran’ı dikkatlice incelemiyorlar? Zihinleri üzerinde kilitler mi var?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:82</strong> — Neden Kuran’ı dikkatlice incelemiyorlar? Eğer o TANRI’dan başka birinden olsaydı, onda çok sayıda çelişki bulmuş olurlardı.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:7</strong> — O, anlaşılması kolay—kutsal yazının özünü oluşturan—ayetleri de, çok anlamlı veya alegorik ayetleri de içeren bu kutsal yazıyı sana indirdi. Kalplerinde şüphe barındıranlar, karışıklık meydana getirmek ve belirli bir anlamı çekip çıkarmak için çok anlamlı ayetlerin peşine düşerler. Bunların doğru anlamını, TANRI ve bilgide sağlam temelli olan kimselerin dışında hiç kimse bilmez. Onlar derler ki: “Biz buna inanıyoruz—hepsi Rabbimizden gelir.” Sadece akıl sahibi olanlar dikkate alacaklardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:32</strong> — Onlar, “Sana yücelik olsun. Senin bize öğrettiğinden başka bizim hiçbir bilgimiz yok. Sen Her Şeyi Bilensin, En Bilgesin.” dediler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>18:54</strong> — Biz bu Kuran’da her türden örneği verdik, fakat insan en tartışmacı yaratıktır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:43</strong> — Kendi egosu tanrısı olan kişiyi gördün mü? Onun savunucusu mu olacaksın?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:44</strong> — Kutsal yazıyı okumanıza rağmen, kendinizi unutup insanları doğru kimseler olmaya mı teşvik ediyorsunuz? Anlamıyor musunuz?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>59:18</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve her nefis yarın için önden göndermiş olduğunu bir gözden geçirsin. TANRI’ya derin saygı duyun; TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:6</strong> — Ey inananlar, eğer kötü bir kişi size herhangi bir haber getirirse öncelikle araştırın, yoksa cahillikten bazı insanlara adaletsizlik yaparsınız, sonra da yaptığınız şey için üzgün ve pişman olursunuz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:11</strong> — Ey inananlar, hiçbir halk başka bir halkla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Hiçbir kadın da başka bir kadınla dalga geçmesin, çünkü onlar kendilerinden daha iyi olabilirler. Birbirinizle alay da etmeyin veya birbirinizin isimlerini eğlence konusu da yapmayın. İmana eriştikten sonra kötülüğe geri dönüş gerçekten de çok kötüdür. Kim bundan sonra tövbe etmezse, işte bunlar haddi aşanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:12</strong> — Ey inananlar, herhangi bir suizandan kaçının, zira suizanın çok azı bile günahtır. Birbirinizin casusluğunu yapmayın, birbirinizi arkadan çekiştirmeyin de; bu, ölmüş kardeşinizin etini yemek kadar iğrençtir. Siz bundan kesinlikle iğrenirsiniz. TANRI’yı gözetin. TANRI Kurtarıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:159</strong> — Onlara karşı şefkatli olman TANRI’dan gelen merhametti. Onlara karşı haşin ve katı yürekli olsaydın seni terk ederlerdi. Bu nedenle onları affet; onlar için bağışlanma dile ve onlara danış. Bir karar verdiğinde planını yerine getir ve TANRI’ya güven. TANRI, O’na güvenenleri sever.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>61:2</strong> — Ey inananlar, yapıyor olmadığınız şeyleri neden söylüyorsunuz?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>61:3</strong> — TANRI nazarında en iğrenç olanı, yapıyor olmadığınız şeyleri söylemenizdir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Okumak mı, Ayetin Önünde Durmak mı?
 

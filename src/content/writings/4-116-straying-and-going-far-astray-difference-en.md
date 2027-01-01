@@ -79,31 +79,71 @@ topics:
 
 **Place:** Mersin
 
-## Summary
-
-> **4:116** — GOD  does  not  forgive  idol  worship (if  maintained  until  death),*  and  He forgives  lesser  offenses  for  whomever  He  wills.  Anyone  who  idolizes any  idol  beside  GOD  has  strayed  far astray.
-
-> **2:16** — It is they who bought the straying, at the expense of guidance. Such trade never prospers,  nor  do  they  receive any guidance.
-
-> **4:60** — Have  you  noted  those  who  claim that  they  believe  in  what  was  revealed  to  you,  and  in  what  was revealed  before  you,  then  uphold the  unjust  laws  of  their  idols?  They were  commanded  to  reject  such laws.  Indeed, it  is the devil’s  wish  to lead them far astray.
-
-> **4:136** — O you who believe, you shall believe in  GOD  and  His  messenger,  and  the scripture  He  has  revealed  through His  messenger,  and  the  scripture He  has  revealed  before  that.  Anyone  who  refuses  to believe in GOD, and His angels, and His scriptures, and  His  messengers,  and  the  Last Day, has indeed strayed far astray.
-
-> **4:167** — Surely,  those  who  disbelieve  and repel  from  the  way  of  GOD  have strayed far astray.
-
-> **22:12** — He idolizes beside GOD what possesses no power to harm him or benefit him; such is the real straying.
-
-> **67:29** — Say,  “He  is  the  Most  Gracious;  we believe  in  Him,  and  we  trust  in  Him. You  will surely  find out who is really far astray.” 
-
-> **7:60** — The leaders among his people said, “We see that you are far astray.”
-
-> **7:61** — He said, “O my people, I am not astray; I am a messenger from the Lord of the universe.
-
-> **7:149** — Finally,  when  they  regretted  their action,  and  realized  that  they  had gone  astray,  they  said,  “Unless  our Lord  redeems  us  with  His  mercy, and forgives us, we will be losers.”
-
-> **16:125** — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.
-
-> **39:53** — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:116</strong> — GOD  does  not  forgive  idol  worship (if  maintained  until  death),*  and  He forgives  lesser  offenses  for  whomever  He  wills.  Anyone  who  idolizes any  idol  beside  GOD  has  strayed  far astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:16</strong> — It is they who bought the straying, at the expense of guidance. Such trade never prospers,  nor  do  they  receive any guidance.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:60</strong> — Have  you  noted  those  who  claim that  they  believe  in  what  was  revealed  to  you,  and  in  what  was revealed  before  you,  then  uphold the  unjust  laws  of  their  idols?  They were  commanded  to  reject  such laws.  Indeed, it  is the devil’s  wish  to lead them far astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:136</strong> — O you who believe, you shall believe in  GOD  and  His  messenger,  and  the scripture  He  has  revealed  through His  messenger,  and  the  scripture He  has  revealed  before  that.  Anyone  who  refuses  to believe in GOD, and His angels, and His scriptures, and  His  messengers,  and  the  Last Day, has indeed strayed far astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:167</strong> — Surely,  those  who  disbelieve  and repel  from  the  way  of  GOD  have strayed far astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:12</strong> — He idolizes beside GOD what possesses no power to harm him or benefit him; such is the real straying.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:29</strong> — Say,  “He  is  the  Most  Gracious;  we believe  in  Him,  and  we  trust  in  Him. You  will surely  find out who is really far astray.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:60</strong> — The leaders among his people said, “We see that you are far astray.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:61</strong> — He said, “O my people, I am not astray; I am a messenger from the Lord of the universe.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:149</strong> — Finally,  when  they  regretted  their action,  and  realized  that  they  had gone  astray,  they  said,  “Unless  our Lord  redeems  us  with  His  mercy, and forgives us, we will be losers.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

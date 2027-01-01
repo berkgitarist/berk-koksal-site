@@ -94,27 +94,45 @@ Bu yazıda arzuya düşmanlık etmeye çalışmıyorum. Ayetler bana her arzunun
 
 Önceki tefekkürlerimde sabırsız insanı, egoyu, gerçek zenginliği, TANRI’ya güveni ve yalnız TANRI’yı en çok sevmeyi ayrı ayrı düşündüm. Bu kez bunların ortasında duran daha yalın bir soruya dönmek istiyorum: **İnsanın arzuladığı şey nedir?**
 
-## Özet
-
-> **53:24**
->
-> أَمْ لِلْإِنسَٰنِ مَا تَمَنَّىٰ
->
-> What is it that the human being desires?
->
-> İnsanın arzuladığı şey nedir?
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **53:25** — Ahiret ve bu dünya, ikisi de TANRI’ya aittir.
-
-> **53:39** — Her insan kendi işlerinden sorumludur.
-
-> **53:40** — Ve herkesin işleri gösterilecektir.
-
-> **53:41** — Sonra böylesi işler için onlara karşılığı tam olarak ödenecektir.
-
-> **53:42** — Son varış Rabbinedir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:24</strong></p>
+<p dir="rtl" lang="ar">أَمْ لِلْإِنسَٰنِ مَا تَمَنَّىٰ</p>
+<p lang="en">What is it that the human being desires?</p>
+<p lang="tr">İnsanın arzuladığı şey nedir?</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:25</strong> — Ahiret ve bu dünya, ikisi de TANRI’ya aittir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:39</strong> — Her insan kendi işlerinden sorumludur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:40</strong> — Ve herkesin işleri gösterilecektir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:41</strong> — Sonra böylesi işler için onlara karşılığı tam olarak ödenecektir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:42</strong> — Son varış Rabbinedir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Arzunun Kendisiyle Yüzleşmek: Ben Gerçekte Ne İstiyorum?
 

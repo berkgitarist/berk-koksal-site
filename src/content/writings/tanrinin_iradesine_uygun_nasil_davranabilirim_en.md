@@ -86,155 +86,155 @@ The purpose of this reflection is to contemplate 1:1 together with related verse
 <h3>1. Whose Name Stands at the Beginning?</h3>
 <blockquote>
 <p><strong>1:1</strong></p>
-<p>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
-<p><em>In the name of GOD, Most Gracious, Most Merciful.*</em></p>
-<p>En Lütufkâr, En Merhametli TANRI’nın adıyla.*</p>
+<p lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+<p lang="en"><em>In the name of GOD, Most Gracious, Most Merciful.*</em></p>
+<p lang="tr">En Lütufkâr, En Merhametli TANRI’nın adıyla.*</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>2. Saying “You Alone” Means Examining Whom I Serve</h3>
 <blockquote>
-<p><strong>1:5</strong> — Yalnızca Sana taparız. Yalnızca Senden yardım isteriz.</p>
-<p><strong>6:162</strong> — De ki: “İletişim Dualarım (Namazım), tapınma uygulamalarım, hayatım ve ölümüm; hepsi mutlak şekilde yalnızca kâinatın Rabbi TANRI’ya adanmıştır.</p>
+<p><strong>1:5</strong> — You alone we worship. You alone we ask for help.</p>
+<p><strong>6:162</strong> — Say,  “My  Contact  Prayers  (Salat), my  worship  practices,  my  life  and my  death,  are  all  devoted  absolutely to  GOD  alone,  the  Lord  of  the  universe.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>3. Asking for Guidance Is Not Claiming to Have Arrived</h3>
 <blockquote>
-<p><strong>1:6</strong> — Bize doğru yolda rehberlik et;</p>
-<p><strong>14:1</strong> — A.L.R.* Bir kutsal yazı ki insanları karanlıktan aydınlığa—Rablerinin iradesine uygun olarak—çıkarıp Kudretlinin, Övgüye Layık Olanın yoluna iletmek amacıyla sana vahyettik.</p>
-<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+<p><strong>1:6</strong> — Guide us in the right path;</p>
+<p><strong>14:1</strong> — A.L.R.* A scripture that we revealed  to  you,  in  order  to  lead  the people  out  of  darkness  into  the light—in  accordance  with  the  will  of their  Lord—to  the  path  of  the  Almighty, the Praiseworthy.</p>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>4. Witnessing Oneness Where Knowledge Meets Justice</h3>
 <blockquote>
-<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>5. What Did I Do Before Calling It Knowledge?</h3>
 <blockquote>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
-<p><strong>49:6</strong> — Ey inananlar, eğer kötü bir kişi size herhangi bir haber getirirse öncelikle araştırın, yoksa cahillikten bazı insanlara adaletsizlik yaparsınız, sonra da yaptığınız şey için üzgün ve pişman olursunuz.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+<p><strong>49:6</strong> — O you who believe, if a wicked person brings any news to you, you shall first investigate, lest you commit injustice towards some people, out of ignorance, then become sorry and remorseful for what you have done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>6. Being Vindicated Is Not the Same as Being Just</h3>
 <blockquote>
-<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>7. Can I Be Fair to Someone I Dislike?</h3>
 <blockquote>
-<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>8. The Small Compromises That Corrupt Truthful Speech</h3>
 <blockquote>
-<p><strong>2:42</strong> — Bilerek, hakikate yalan karıştırmayın ve hakikati gizlemeyin.</p>
-<p><strong>33:70</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve sadece doğru söz söyleyin.</p>
+<p><strong>2:42</strong> — Do  not  confound  the  truth  with falsehood,  nor  shall  you  conceal  the truth, knowingly.</p>
+<p><strong>33:70</strong> — O  you  who  believe,  reverence  GOD and  utter  only  the  correct  utterances.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>9. A Trust Remains a Trust When Nobody Is Watching</h3>
 <blockquote>
-<p><strong>4:58</strong> — TANRI size, insanların size emanet ettiği her şeyi geri vermenizi emreder. Eğer insanlar arasında hüküm verirseniz, adil bir şekilde hüküm vereceksiniz. Gerçekten de en iyi aydınlatma, TANRI’nın size önerdiğidir. TANRI İşitendir, Görendir.</p>
+<p><strong>4:58</strong> — GOD  commands  you  to  give  back anything  the  people  have  entrusted to  you.  If  you  judge  among  the  people,  you  shall  judge  equitably.  The best  enlightenment  indeed  is  what GOD  recommends  for  you.  GOD  is Hearer, Seer.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>10. Submission: Does the Truth I Accept Change Me?</h3>
 <blockquote>
-<p><strong>3:19</strong> — TANRI’nın onayladığı tek din “Teslimiyet”tir. İronik bir şekilde, almış oldukları bilgiye rağmen kıskançlık yüzünden bu gerçeğe itiraz edenler kutsal yazıyı almış olanlardır. Böylesi TANRI’nın vahiylerini reddedenler için TANRI hesap görmede en sıkı olandır.</p>
-<p><strong>39:11</strong> — De ki: “Ben, dini mutlak şekilde yalnızca O’na adayarak TANRI’ya tapmakla emrolundum.</p>
+<p><strong>3:19</strong> — The  only  religion  approved  by  GOD is  “Submission.”  Ironically,  those who  have  received  the  scripture  are the  ones  who  dispute  this  fact, despite  the  knowledge  they  have received,  due  to  jealousy.  For  such rejectors  of  GOD’s  revelations, GOD is most strict in reckoning.</p>
+<p><strong>39:11</strong> — Say,  “I  have  been  commanded  to worship  GOD,  devoting  the  religion absolutely to Him alone.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>11. Before Admonishing Others, I Need to Examine Myself</h3>
 <blockquote>
-<p><strong>2:44</strong> — Kutsal yazıyı okumanıza rağmen, kendinizi unutup insanları doğru kimseler olmaya mı teşvik ediyorsunuz? Anlamıyor musunuz?</p>
-<p><strong>59:18</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve her nefis yarın için önden göndermiş olduğunu bir gözden geçirsin. TANRI’ya derin saygı duyun; TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>2:44</strong> — Do  you  exhort  the  people  to  be righteous,  while  forgetting  yourselves,  though  you  read  the  scripture? Do you not understand?</p>
+<p><strong>59:18</strong> — O  you  who  believe,  you  shall  reverence  GOD,  and  let  every  soul  examine  what  it  has  sent  ahead  for tomorrow.  You  shall  reverence GOD;  GOD  is  fully  Cognizant  of everything you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>12. Learning from People Without Making Them Lords</h3>
 <blockquote>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>13. The Danger of Issuing New Rulings in GOD’s Name</h3>
 <blockquote>
-<p><strong>42:21</strong> — Onlar, TANRI tarafından asla yetkilendirilmemiş dinî yasaları onlar için hükme bağlayan putları takip ederler. Eğer önceden belirlenmiş karar olmasaydı, onlar derhâl yargılanmış olurlardı. Gerçekten de, haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.*</p>
+<p><strong>42:21</strong> — They  follow  idols  who  decree  for them  religious  laws  never  authorized  by  GOD.  If  it  were  not  for the  predetermined  decision,  they would  have  been  judged  immediately.  Indeed,  the  transgressors have  incurred  a  painful  retribution.*</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>14. Justice Also Has the Shape of Giving and Respecting Rights</h3>
 <blockquote>
-<p><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
+<p><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>15. Consult, Decide, and Trust GOD</h3>
 <blockquote>
-<p><strong>3:159</strong> — Onlara karşı şefkatli olman TANRI’dan gelen merhametti. Onlara karşı haşin ve katı yürekli olsaydın seni terk ederlerdi. Bu nedenle onları affet; onlar için bağışlanma dile ve onlara danış. Bir karar verdiğinde planını yerine getir ve TANRI’ya güven. TANRI, O’na güvenenleri sever.*</p>
+<p><strong>3:159</strong> — It was mercy from GOD that you became  compassionate  towards them.  Had  you  been  harsh  and mean-hearted, they would have abandoned you. Therefore, you shall pardon them and ask forgiveness for them, and consult them. Once you make a decision, carry out your plan, and trust in GOD. GOD loves those who trust in Him.*</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>16. The Difference Between Submission and Postponing Change</h3>
 <blockquote>
-<p><strong>13:11</strong> — (Meleklerin) vardiyaları, her birinizle beraber kalacak şekilde sırayla gelir—onlar sizin önünüzde ve arkanızdadırlar. Sizinle beraber kalırlar ve sizi TANRI’nın emirlerine uygun olarak korurlar. Böylece, TANRI kendileri değişmeye karar vermedikçe hiçbir halkın durumunu değiştirmez. TANRI herhangi bir halk için herhangi bir zorluk irade ederse, hiçbir güç onu durduramaz. Zira O’nun yanında Efendi ve Sahip olarak hiç kimseleri yoktur.</p>
-<p><strong>29:69</strong> — Uğrumuzda çaba sarf edenlere gelince, mutlaka yollarımızda onlara rehberlik edeceğiz. Muhakkak ki TANRI, takva sahibi olanlarla beraberdir.</p>
+<p><strong>13:11</strong> — Shifts  (of  angels)  take  turns,  staying with each one of you—they are in front  of  you  and  behind  you.  They stay with you, and guard you in accordance  with  GOD’s  commands. Thus,  GOD  does  not  change  the condition of  any  people  unless  they themselves  make  the  decision  to change.  If  GOD  wills  any  hardship for any people, no force can stop it. For  they  have  none  beside  Him  as Lord and Master.</p>
+<p><strong>29:69</strong> — As for those who strive in our cause, we will surely guide them in our paths. Most assuredly, GOD is with the pious.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>17. The Boundary Between Inviting Faith and Forcing People</h3>
 <blockquote>
-<p><strong>2:256</strong> — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.</p>
-<p><strong>10:99</strong> — Rabbin irade etmiş olsaydı, yeryüzündeki bütün insanlar inanmış olurlardı.* İnsanları inananlar olmaya zorlamak mı istiyorsun?</p>
+<p><strong>2:256</strong> — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.</p>
+<p><strong>10:99</strong> — Had  your  Lord  willed,  all  the  people  on  earth  would  have  believed.* Do you  want to  force  the people  to become believers?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>18. Mercy and the Possibility of Beginning Again</h3>
 <blockquote>
-<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
-<p><strong>99:7</strong> — Kim bir atom ağırlığı kadar iyilik yaparsa onu görecektir.</p>
-<p><strong>99:8</strong> — Ve kim bir atom ağırlığı kadar kötülük yaparsa onu görecektir.</p>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+<p><strong>99:7</strong> — Whoever does an atom’s weight of good will see it.</p>
+<p><strong>99:8</strong> — And whoever does an atom’s  weight of evil will see it.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>19. Arabic Word Roots: Mercy, Testimony, Justice, and Submission</h3>
 <blockquote>
 <p><strong>1:1</strong></p>
-<p>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
-<p><em>In the name of GOD, Most Gracious, Most Merciful.*</em></p>
-<p>En Lütufkâr, En Merhametli TANRI’nın adıyla.*</p>
-<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
-<p><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
-<p><strong>3:19</strong> — TANRI’nın onayladığı tek din “Teslimiyet”tir. İronik bir şekilde, almış oldukları bilgiye rağmen kıskançlık yüzünden bu gerçeğe itiraz edenler kutsal yazıyı almış olanlardır. Böylesi TANRI’nın vahiylerini reddedenler için TANRI hesap görmede en sıkı olandır.</p>
+<p lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+<p lang="en"><em>In the name of GOD, Most Gracious, Most Merciful.*</em></p>
+<p lang="tr">En Lütufkâr, En Merhametli TANRI’nın adıyla.*</p>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+<p><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
+<p><strong>3:19</strong> — The  only  religion  approved  by  GOD is  “Submission.”  Ironically,  those who  have  received  the  scripture  are the  ones  who  dispute  this  fact, despite  the  knowledge  they  have received,  due  to  jealousy.  For  such rejectors  of  GOD’s  revelations, GOD is most strict in reckoning.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>Other Claims</h3>
 <blockquote>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
-<p><strong>42:21</strong> — Onlar, TANRI tarafından asla yetkilendirilmemiş dinî yasaları onlar için hükme bağlayan putları takip ederler. Eğer önceden belirlenmiş karar olmasaydı, onlar derhâl yargılanmış olurlardı. Gerçekten de, haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.*</p>
-<p><strong>2:256</strong> — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+<p><strong>42:21</strong> — They  follow  idols  who  decree  for them  religious  laws  never  authorized  by  GOD.  If  it  were  not  for the  predetermined  decision,  they would  have  been  judged  immediately.  Indeed,  the  transgressors have  incurred  a  painful  retribution.*</p>
+<p><strong>2:256</strong> — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>Conclusion</h3>
 <blockquote>
 <p><strong>1:1</strong></p>
-<p>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
-<p><em>In the name of GOD, Most Gracious, Most Merciful.*</em></p>
-<p>En Lütufkâr, En Merhametli TANRI’nın adıyla.*</p>
-<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
-<p><strong>33:70</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve sadece doğru söz söyleyin.</p>
-<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
+<p lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+<p lang="en"><em>In the name of GOD, Most Gracious, Most Merciful.*</em></p>
+<p lang="tr">En Lütufkâr, En Merhametli TANRI’nın adıyla.*</p>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+<p><strong>33:70</strong> — O  you  who  believe,  reverence  GOD and  utter  only  the  correct  utterances.</p>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
 </blockquote>
 </section>
 </div>

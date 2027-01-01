@@ -90,27 +90,45 @@ KURAN'da beni bu soruya götüren ayet, inananları tek bir ailenin fertleri ola
 
 Bu yazıda bir aileyi diğerinin yerine geçirerek rahat bir cevap bulmak istemiyorum. <a href="https://berkkoksal.com/tr/writings/kotuluge_en_guzel_karsilik_tr/" target="_blank" rel="noopener noreferrer">Kötülüğe En Güzel Karşılık</a> tefekkürümde adaletle bağışlamanın birbirini nasıl sınadığını düşünmüştüm. Aile içinde de aynı sınavın başka bir yüzü var: Sevgiyi korurken haksızlığı aklayabilir miyim? Hakikate bağlı kalırken yakınıma merhametsizleşebilir miyim? Bu sorunun cevabını bir sloganda değil, ayetlerin birlikte açtığı alanda aramak istiyorum.
 
-## Özet
-
-> **49:10**
->
-> إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ
->
-> The believers are members of one family; you shall keep the peace within your family and reverence GOD, that you may attain mercy.
->
-> İnananlar tek bir ailenin fertleridir; ailenizde barışı muhafaza edin ve TANRI’ya derin saygı duyun ki merhamete erişesiniz.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **11:46** — O dedi ki: “Ey Nuh, o senin ailenden değil. Bilmediğin bir şeyi Benden istemen doğru değil.* Cahiller gibi olmayasın diye Ben seni aydınlatıyorum.”
-
-> **52:21** — İnanmış olanlara ve onları inançta takip etmiş evlatlarına gelince, evlatlarının onlara katılmasını sağlarız. Biz herhangi bir iş için onları ödüllendirmeyi asla ihmal etmeyiz. Her kişiye yaptığının karşılığı ödenir.
-
-> **13:23** — Onlar, ebeveynlerinin, eşlerinin ve evlatlarının arasında doğru olanlarla beraber Aden bahçelerine girerler. Melekler onlara her kapıdan gireceklerdir.
-
-> **17:23** — Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.
-
-> **23:101** — Sur üflendiği zaman, o gün aralarında hiçbir akrabalık bulunmayacaktır, onlar birbirleriyle de ilgilenmezler.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:10</strong></p>
+<p dir="rtl" lang="ar">إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p>
+<p lang="en">The believers are members of one family; you shall keep the peace within your family and reverence GOD, that you may attain mercy.</p>
+<p lang="tr">İnananlar tek bir ailenin fertleridir; ailenizde barışı muhafaza edin ve TANRI’ya derin saygı duyun ki merhamete erişesiniz.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>11:46</strong> — O dedi ki: “Ey Nuh, o senin ailenden değil. Bilmediğin bir şeyi Benden istemen doğru değil.* Cahiller gibi olmayasın diye Ben seni aydınlatıyorum.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>52:21</strong> — İnanmış olanlara ve onları inançta takip etmiş evlatlarına gelince, evlatlarının onlara katılmasını sağlarız. Biz herhangi bir iş için onları ödüllendirmeyi asla ihmal etmeyiz. Her kişiye yaptığının karşılığı ödenir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>13:23</strong> — Onlar, ebeveynlerinin, eşlerinin ve evlatlarının arasında doğru olanlarla beraber Aden bahçelerine girerler. Melekler onlara her kapıdan gireceklerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:23</strong> — Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:101</strong> — Sur üflendiği zaman, o gün aralarında hiçbir akrabalık bulunmayacaktır, onlar birbirleriyle de ilgilenmezler.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Gerçek Aile: İnananlar Tek Bir Ailenin Fertleri
 

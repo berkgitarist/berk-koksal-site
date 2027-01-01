@@ -73,29 +73,50 @@ Bazen insanı bir ayetin söylediğinden çok, söylemediği şey düşündürü
 
 Önceki [Âdem'e Öğretilen İsimler: Meleklerin Bilmediği Bilgi Neydi?](https://berkkoksal.com/tr/writings/names_taught_to_adam_tr/) yazımda öğrenilen isimler ile bilginin sınırını birlikte düşünmüştüm. Bugün aynı hikayenin daha kırılgan bir anına bakıyorum. İsimleri bilen Âdem'in aldığı kelimeler neden kurtuluşun hemen yanında anılıyor? Sözcükler yalnız bir bilgi mi taşıyor, yoksa bana doğru konuşmanın ve yanlışın sorumluluğunu almanın önemini de mi düşündürüyor? Cevabı ararken ayetin önünde durmak, ona kendi cevabımı söyletmekten daha değerli.
 
-## Özet
-
-> **2:37**
->
-> فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَـٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ
->
-> Then, Adam received from his Lord words, whereby He redeemed him. He is the Redeemer, Most Merciful.
->
-> Sonra Âdem Rabbinden kelimeler aldı, O böylelikle onu kurtardı. O Kurtarıcıdır, En Merhametlidir.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **7:23** — Dediler ki: “Rabbimiz, biz nefislerimize haksızlık ettik, Sen bizi bağışlamaz ve bize acımazsan, biz kaybedenler olacağız.”
-
-> **20:115** — Âdem’i geçmişte test ettik, ama o unuttu ve onu kararsız bulduk.
-
-> **20:121** — Ondan yediler, bunun üzerine bedenleri kendilerine görünür oldu ve Cennet yapraklarıyla kendilerini örtmeye çalıştılar. Âdem böylece Rabbine itaatsizlik etti ve düştü.
-
-> **20:122** — Sonrasında, Rabbi onu seçti, onu kurtardı ve ona rehberlik etti.
-
-> **2:38** — Biz dedik ki: “Oradan aşağı inin, hepiniz. Benden size rehberlik geldiğinde, Benim rehberliğime uyanların ne bir korkusu olacak ne de onlar üzülecekler.
-
-> **3:135** — Eğer günaha düşerlerse ya da nefislerine haksızlık ederlerse, TANRI’yı hatırlarlar ve günahları için bağışlanma dilerler—günahları TANRI’dan başka kim bağışlar ki—ve bilerek günahlarda ısrar etmezler.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:37</strong></p>
+<p dir="rtl" lang="ar">فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَـٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ</p>
+<p lang="en">Then, Adam received from his Lord words, whereby He redeemed him. He is the Redeemer, Most Merciful.</p>
+<p lang="tr">Sonra Âdem Rabbinden kelimeler aldı, O böylelikle onu kurtardı. O Kurtarıcıdır, En Merhametlidir.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:23</strong> — Dediler ki: “Rabbimiz, biz nefislerimize haksızlık ettik, Sen bizi bağışlamaz ve bize acımazsan, biz kaybedenler olacağız.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:115</strong> — Âdem’i geçmişte test ettik, ama o unuttu ve onu kararsız bulduk.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:121</strong> — Ondan yediler, bunun üzerine bedenleri kendilerine görünür oldu ve Cennet yapraklarıyla kendilerini örtmeye çalıştılar. Âdem böylece Rabbine itaatsizlik etti ve düştü.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:122</strong> — Sonrasında, Rabbi onu seçti, onu kurtardı ve ona rehberlik etti.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:38</strong> — Biz dedik ki: “Oradan aşağı inin, hepiniz. Benden size rehberlik geldiğinde, Benim rehberliğime uyanların ne bir korkusu olacak ne de onlar üzülecekler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:135</strong> — Eğer günaha düşerlerse ya da nefislerine haksızlık ederlerse, TANRI’yı hatırlarlar ve günahları için bağışlanma dilerler—günahları TANRI’dan başka kim bağışlar ki—ve bilerek günahlarda ısrar etmezler.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Kelimeler Alınmasaydı: Ayetin Söylediği ve Sustukları
 

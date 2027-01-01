@@ -95,37 +95,86 @@ Date: November 11, 2026
 
 Location: Mersin
 
-## Summary
-
-> **66:8** — O you who believe, you shall repent to GOD a firm repentance. Your Lord will then remit your sins and admit you into gardens with flowing streams. On that day, GOD will not disappoint the prophet  and those who believed with him. Their light will radiate in front of them and to their right. They will say, “Our Lord, perfect our light for us, and forgive us; You are Omnipotent.”
-
-> **4:17** — Repentance is acceptable by GOD from those who fall in sin out of ignorance,  then  repent  immediately thereafter.  GOD  redeems  them. GOD is Omniscient, Most Wise. 
-
-> **4:18** — Not acceptable is the repentance of those who commit sins until death comes to them, then say, “Now I repent.”  Nor  is  it  acceptable  from those who die as disbelievers. For these,  we  have  prepared  a  painful retribution.
-
-> **39:53** — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”
-
-> **39:54** — You shall obey your Lord, and submit to Him totally, before the retribution  overtakes  you,  then  you cannot be helped.
-
-> **3:135** — If  they  fall  in  sin  or  wrong  their souls,  they  remember  GOD  and  ask forgiveness  for  their  sins—and  who forgives  the  sins  except  GOD—and they  do  not  persist  in  sins,  knowingly.
-
-> **6:54** — When  those  who  believe  in  our revelations  come  to  you,  you  shall say,  “Salãmun  ‘Alaykum  (Peace  be upon  you).  Your  Lord  has  decreed that  mercy  is  His  attribute.  Thus, anyone  among  you  who  commits  a transgression  out  of  ignorance,  and repents  thereafter  and  reforms, then  He  is  Forgiving,  Most  Merciful.”
-
-> **2:160** — As  for  those  who  repent,  reform, and  proclaim,  I  redeem  them.  I  am the Redeemer, Most Merciful.
-
-> **25:70** — Exempted  are  those  who  repent, believe, and lead a righteous life. GOD  transforms  their  sins  into credits. GOD is Forgiver,  Most Merciful.
-
-> **5:39** — If  one  repents  after  committing  this crime,  and  reforms,  GOD  redeems him.  GOD  is  Forgiver,  Most  Merciful.
-
-> **9:102** — There  are  others  who  have  confessed  their  sins;  they  have  mixed good  deeds  with  bad  deeds.  GOD will  redeem  them,  for  GOD  is  Forgiver, Most Merciful.
-
-> **9:118** — Also  (redeemed  were)  the  three  who stayed  behind.  The  spacious  earth became  so  straitened  for  them,  that they  almost  gave  up  all  hope  for themselves.  Finally,  they  realized that  there  was  no  escape  from  GOD, except  to  Him.  He  then  redeemed them  that  they  may  repent.  GOD  is the Redeemer, Most Merciful.
-
-> **4:146** — Only  those  who  repent,  reform, hold fast to GOD, and devote their religion absolutely to GOD alone, will be counted with the believers. GOD will bless the believers with a great recompense.
-
-> **20:82** — I  am  surely  Forgiving  for  those  who repent,  believe,  lead  a  righteous  life, and steadfastly remain guided.
-
-> **42:25** — He  is  the  One  who  accepts  the  repentance  from  His  servants,  and remits  the  sins.  He  is  fully  aware  of everything you do.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>66:8</strong> — O you who believe, you shall repent to GOD a firm repentance. Your Lord will then remit your sins and admit you into gardens with flowing streams. On that day, GOD will not disappoint the prophet  and those who believed with him. Their light will radiate in front of them and to their right. They will say, “Our Lord, perfect our light for us, and forgive us; You are Omnipotent.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:17</strong> — Repentance is acceptable by GOD from those who fall in sin out of ignorance,  then  repent  immediately thereafter.  GOD  redeems  them. GOD is Omniscient, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:18</strong> — Not acceptable is the repentance of those who commit sins until death comes to them, then say, “Now I repent.”  Nor  is  it  acceptable  from those who die as disbelievers. For these,  we  have  prepared  a  painful retribution.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:54</strong> — You shall obey your Lord, and submit to Him totally, before the retribution  overtakes  you,  then  you cannot be helped.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:135</strong> — If  they  fall  in  sin  or  wrong  their souls,  they  remember  GOD  and  ask forgiveness  for  their  sins—and  who forgives  the  sins  except  GOD—and they  do  not  persist  in  sins,  knowingly.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:54</strong> — When  those  who  believe  in  our revelations  come  to  you,  you  shall say,  “Salãmun  ‘Alaykum  (Peace  be upon  you).  Your  Lord  has  decreed that  mercy  is  His  attribute.  Thus, anyone  among  you  who  commits  a transgression  out  of  ignorance,  and repents  thereafter  and  reforms, then  He  is  Forgiving,  Most  Merciful.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:160</strong> — As  for  those  who  repent,  reform, and  proclaim,  I  redeem  them.  I  am the Redeemer, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:70</strong> — Exempted  are  those  who  repent, believe, and lead a righteous life. GOD  transforms  their  sins  into credits. GOD is Forgiver,  Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:39</strong> — If  one  repents  after  committing  this crime,  and  reforms,  GOD  redeems him.  GOD  is  Forgiver,  Most  Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:102</strong> — There  are  others  who  have  confessed  their  sins;  they  have  mixed good  deeds  with  bad  deeds.  GOD will  redeem  them,  for  GOD  is  Forgiver, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:118</strong> — Also  (redeemed  were)  the  three  who stayed  behind.  The  spacious  earth became  so  straitened  for  them,  that they  almost  gave  up  all  hope  for themselves.  Finally,  they  realized that  there  was  no  escape  from  GOD, except  to  Him.  He  then  redeemed them  that  they  may  repent.  GOD  is the Redeemer, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:146</strong> — Only  those  who  repent,  reform, hold fast to GOD, and devote their religion absolutely to GOD alone, will be counted with the believers. GOD will bless the believers with a great recompense.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:82</strong> — I  am  surely  Forgiving  for  those  who repent,  believe,  lead  a  righteous  life, and steadfastly remain guided.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:25</strong> — He  is  the  One  who  accepts  the  repentance  from  His  servants,  and remits  the  sins.  He  is  fully  aware  of everything you do.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

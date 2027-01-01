@@ -115,47 +115,42 @@ topics:
 **Date:** December 25, 2026  
 **Place:** Mersin
 
-## Summary
-
-**4:135**
-
-<blockquote data-verse="4:135" data-language="ar">
-<p lang="ar" dir="rtl">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا</p>
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p><strong>4:135</strong></p>
+<blockquote data-language="ar" data-verse="4:135">
+<p dir="rtl" lang="ar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا</p>
 </blockquote>
-
-<blockquote data-verse="4:135" data-language="en">
+<blockquote data-language="en" data-verse="4:135">
 <p lang="en">O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
-
-<blockquote data-verse="4:135" data-language="tr">
+<blockquote data-language="tr" data-verse="4:135">
 <p lang="tr">Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
 </blockquote>
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-<blockquote data-verse="5:8" data-language="en">
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+<blockquote data-language="en" data-verse="5:8">
 <p lang="en"><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
-
-<blockquote data-verse="16:90" data-language="en">
+<blockquote data-language="en" data-verse="16:90">
 <p lang="en"><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
 </blockquote>
-
-<blockquote data-verse="4:40" data-language="en">
+<blockquote data-language="en" data-verse="4:40">
 <p lang="en"><strong>4:40</strong> — GOD does not inflict an atom’s weight of injustice. On the contrary, He multiplies the reward manifold for the righteous work, and grants from Him a great recompense.</p>
 </blockquote>
-
-<blockquote data-verse="10:44" data-language="en">
+<blockquote data-language="en" data-verse="10:44">
 <p lang="en"><strong>10:44</strong> — GOD  never  wrongs  the  people;  it  is the  people  who  wrong  their  own souls.</p>
 </blockquote>
-
-<blockquote data-verse="57:25" data-language="en">
+<blockquote data-language="en" data-verse="57:25">
 <p lang="en"><strong>57:25</strong> — We  sent  our  messengers  supported by  clear  proofs,  and  we  sent  down  to them  the  scripture  and  the  law,  that the  people  may  uphold  justice.  And we  sent  down  the  iron,  wherein there  is  strength,  and  many  benefits for  the  people.  All  this  in  order for  GOD  to  distinguish  those  who would  support  Him  and  His  messengers,  on  faith.  GOD  is  Powerful, Almighty.</p>
 </blockquote>
-
-<blockquote data-verse="21:47" data-language="en">
+<blockquote data-language="en" data-verse="21:47">
 <p lang="en"><strong>21:47</strong> — We will establish the scales of justice on the Day of Resurrection.  No  soul  will  suffer  the  least  injustice. Even  the  equivalent  of  a  mustard seed  will  be  accounted  for.  We  are the most efficient reckoners.</p>
 </blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

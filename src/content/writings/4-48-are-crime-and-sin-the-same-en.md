@@ -76,41 +76,96 @@ topics:
 
 **Place:** Mersin
 
-## Summary
-
-> **4:48** — GOD  does  not  forgive  idolatry,* but  He  forgives  lesser  offenses  for whomever  He  wills.  Anyone  who sets  up  idols  beside  GOD,  has  forged a horrendous offense.
-
-> **4:111** — Anyone  who  earns  a  sin,  earns  it  to the  detriment  of  his  own  soul.  GOD is Omniscient, Most Wise.
-
-> **4:112** — Anyone  who  earns  a  sin,  then  accuses an innocent person thereof, has  committed  a  blasphemy  and  a gross offense.
-
-> **4:50** — Note  how  they  fabricate  lies  about GOD; what a gross offense this is!
-
-> **4:116** — GOD  does  not  forgive  idol  worship (if  maintained  until  death),*  and  He forgives  lesser  offenses  for  whomever  He  wills.  Anyone  who  idolizes any  idol  beside  GOD  has  strayed  far astray.
-
-> **4:31** — If you refrain from committing the gross sins that are prohibited for you, we will remit your sins, and admit you an honorable admittance.
-
-> **53:32** — They avoid gross sins and transgressions,  except  for  minor  offenses. Your Lord’s forgiveness is immense. He has been fully aware of you since He initiated you from the earth, and while you were embryos in your mothers’ bellies. Therefore, do not exalt yourselves; He is fully aware of the righteous.
-
-> **2:173** — He  only  prohibits  for  you  the  eating of  animals  that  die  of  themselves (without  human  interference),  blood, the  meat  of  pigs,  and  animals  dedicated  to  other  than  GOD.  If  one  is forced  (to  eat  these),  without  being malicious  or  deliberate,  he  incurs  no sin.  GOD  is  Forgiver,  Most  Merciful.
-
-> **2:188** — You  shall  not  take  each  others’ money illicitly, nor shall you bribe the officials to deprive others of some of their rights illicitly, while you know.
-
-> **4:135** — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.
-
-> **5:8** — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.
-
-> **2:256** — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.
-
-> **39:53** — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”
-
-> **39:54** — You shall obey your Lord, and submit to Him totally, before the retribution  overtakes  you,  then  you cannot be helped.
-
-> **4:17** — Repentance is acceptable by GOD from those who fall in sin out of ignorance,  then  repent  immediately thereafter.  GOD  redeems  them. GOD is Omniscient, Most Wise. 
-
-> **4:18** — Not acceptable is the repentance of those who commit sins until death comes to them, then say, “Now I repent.”  Nor  is  it  acceptable  from those who die as disbelievers. For these,  we  have  prepared  a  painful retribution.
-
-> **25:70** — Exempted  are  those  who  repent, believe, and lead a righteous life. GOD  transforms  their  sins  into credits. GOD is Forgiver,  Most Merciful.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:48</strong> — GOD  does  not  forgive  idolatry,* but  He  forgives  lesser  offenses  for whomever  He  wills.  Anyone  who sets  up  idols  beside  GOD,  has  forged a horrendous offense.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:111</strong> — Anyone  who  earns  a  sin,  earns  it  to the  detriment  of  his  own  soul.  GOD is Omniscient, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:112</strong> — Anyone  who  earns  a  sin,  then  accuses an innocent person thereof, has  committed  a  blasphemy  and  a gross offense.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:50</strong> — Note  how  they  fabricate  lies  about GOD; what a gross offense this is!</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:116</strong> — GOD  does  not  forgive  idol  worship (if  maintained  until  death),*  and  He forgives  lesser  offenses  for  whomever  He  wills.  Anyone  who  idolizes any  idol  beside  GOD  has  strayed  far astray.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:31</strong> — If you refrain from committing the gross sins that are prohibited for you, we will remit your sins, and admit you an honorable admittance.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:32</strong> — They avoid gross sins and transgressions,  except  for  minor  offenses. Your Lord’s forgiveness is immense. He has been fully aware of you since He initiated you from the earth, and while you were embryos in your mothers’ bellies. Therefore, do not exalt yourselves; He is fully aware of the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:173</strong> — He  only  prohibits  for  you  the  eating of  animals  that  die  of  themselves (without  human  interference),  blood, the  meat  of  pigs,  and  animals  dedicated  to  other  than  GOD.  If  one  is forced  (to  eat  these),  without  being malicious  or  deliberate,  he  incurs  no sin.  GOD  is  Forgiver,  Most  Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:188</strong> — You  shall  not  take  each  others’ money illicitly, nor shall you bribe the officials to deprive others of some of their rights illicitly, while you know.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:256</strong> — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:54</strong> — You shall obey your Lord, and submit to Him totally, before the retribution  overtakes  you,  then  you cannot be helped.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:17</strong> — Repentance is acceptable by GOD from those who fall in sin out of ignorance,  then  repent  immediately thereafter.  GOD  redeems  them. GOD is Omniscient, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:18</strong> — Not acceptable is the repentance of those who commit sins until death comes to them, then say, “Now I repent.”  Nor  is  it  acceptable  from those who die as disbelievers. For these,  we  have  prepared  a  painful retribution.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:70</strong> — Exempted  are  those  who  repent, believe, and lead a righteous life. GOD  transforms  their  sins  into credits. GOD is Forgiver,  Most Merciful.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Introduction
 

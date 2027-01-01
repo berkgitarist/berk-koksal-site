@@ -98,29 +98,50 @@ I find myself stopping at 60:13. Its warning is serious: believers are told not 
 
 In my earlier reflection <a href="https://berkkoksal.com/writings/loving-god-alone-en/" target="_blank" rel="noopener noreferrer">Loving GOD Alone</a>, I considered how love can become a loyalty that belongs to GOD alone. In <a href="https://berkkoksal.com/writings/responding_to_evil_with_what_is_best_en/" target="_blank" rel="noopener noreferrer">Responding to Evil with What Is Best</a>, I examined how to remain just when confronted with wrongdoing. Friendship brings those questions into everyday life. We may absorb not only the words of those around us but also their habits and ways of seeing the world. Perhaps choosing friends is therefore not merely about who enters my life, but about **who I become within those relationships**.
 
-## Summary
-
-> **60:13**
->
-> يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا۟ مِنَ ٱلْـَٔاخِرَةِ كَمَا يَئِسَ ٱلْكُفَّارُ مِنْ أَصْحَٰبِ ٱلْقُبُورِ
->
-> O  you  who  believe,  do  not  befriend people  with  whom  GOD  is  angry, and  who  are  hopelessly  stuck  in  disbelief;  they  are  just  as  hopeless  as the  disbelievers  who  are  already  in the graves.
->
-> Ey inananlar, TANRI’nın kızgın olduğu ve umutsuzca inkâra saplanmışlar ile arkadaşlık etmeyin; onlar, hâlihazırda kabirlerde olan inkârcılar kadar umutsuzdurlar.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **58:14** — Have  you  noted  those  who  befriended  people  with  whom  GOD  is angry?  They  neither  belong  with you,  nor  with  them.  They  deliberately swear lies!
-
-> **60:8** — GOD  does  not  enjoin  you  from befriending  those  who  do  not  fight you  because  of  religion,  and  do  not evict  you  from  your  homes.  You  may befriend  them  and  be  equitable towards  them.  GOD  loves  the  equitable.
-
-> **60:9** — GOD  enjoins  you  only  from  befriending  those  who  fight  you  because  of  religion,  evict  you  from your  homes,  and  band  together  with others  to  banish  you.  You  shall  not befriend  them.  Those  who  befriend them are the transgressors.
-
-> **25:28** — “Alas,  woe  to  me,  I  wish  I  did  not take that person as a friend.
-
-> **43:67** — The close friends on that day will become enemies of one another, except for the righteous.
-
-> **5:8** — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:13</strong></p>
+<p dir="rtl" lang="ar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا۟ مِنَ ٱلْـَٔاخِرَةِ كَمَا يَئِسَ ٱلْكُفَّارُ مِنْ أَصْحَٰبِ ٱلْقُبُورِ</p>
+<p lang="en">O  you  who  believe,  do  not  befriend people  with  whom  GOD  is  angry, and  who  are  hopelessly  stuck  in  disbelief;  they  are  just  as  hopeless  as the  disbelievers  who  are  already  in the graves.</p>
+<p lang="tr">Ey inananlar, TANRI’nın kızgın olduğu ve umutsuzca inkâra saplanmışlar ile arkadaşlık etmeyin; onlar, hâlihazırda kabirlerde olan inkârcılar kadar umutsuzdurlar.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>58:14</strong> — Have  you  noted  those  who  befriended  people  with  whom  GOD  is angry?  They  neither  belong  with you,  nor  with  them.  They  deliberately swear lies!</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:8</strong> — GOD  does  not  enjoin  you  from befriending  those  who  do  not  fight you  because  of  religion,  and  do  not evict  you  from  your  homes.  You  may befriend  them  and  be  equitable towards  them.  GOD  loves  the  equitable.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:9</strong> — GOD  enjoins  you  only  from  befriending  those  who  fight  you  because  of  religion,  evict  you  from your  homes,  and  band  together  with others  to  banish  you.  You  shall  not befriend  them.  Those  who  befriend them are the transgressors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:28</strong> — “Alas,  woe  to  me,  I  wish  I  did  not take that person as a friend.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>43:67</strong> — The close friends on that day will become enemies of one another, except for the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Friendship Is Not Merely a Label; It Is a Direction
 

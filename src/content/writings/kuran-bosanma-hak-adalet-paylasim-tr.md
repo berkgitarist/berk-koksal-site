@@ -111,45 +111,106 @@ Daha önce <a href="https://berkkoksal.com/tr/writings/mizan-mix-mastering-ve-ku
 
 Bu makalede TANRI’nın birliğine şahitliği soyut bir söz olarak değil, boşanma anında da doğru ve adil davranmayı gerektiren bir sorumluluk olarak düşünmek istiyorum. 2:228’deki güç ifadelerden kaçmadan; 2:229–237 ve 65:1–7’deki somut sorumlulukları genel sözlerle eritmeden. Ayetin açıkça söylemediği bir mal bölüşüm oranını, hukuki usulü veya insanların bütün özel durumlarına uyan kesin sonucu kendim üretmeyeceğim. TANRI’ya teslimiyet, bilmediğim yerde durabilmeyi de gerektiriyor.
 
-## Özet
-
-> **2:226** — Kadınlarını boşamayı niyet edenler dört ay (sakinleşme süresini) beklesin; eğer fikirlerini değiştirir ve barışırlarsa, o zaman TANRI Bağışlayıcıdır, Merhametlidir.
-
-> **2:227** — Eğer boşamayı gerçekleştirirlerse, o zaman TANRI İşitendir, Bilendir.
-
-> **2:228** — Boşanmış kadınlar, (başka bir adamla evlenmeden önce) üç regl dönemi beklesinler. Eğer TANRI’ya ve Son Gün’e inanıyorlarsa, TANRI’nın rahimlerinde yarattığını gizlemeleri onlar için helal değildir. (Gebelik durumunda), eğer onunla yeniden evlenmek isterse, kocanın dilekleri kadının dileklerinin yerini alır. Kadınların tarafsız biçimde hem hakları hem de yükümlülükleri vardır. Böylece, (gebelik durumunda) erkeğin dilekleri geçerli olur. TANRI Kudretlidir, En Bilgedir.
-
-> **2:229** — Boşanma iki kez geri çekilebilir. Boşanan kadının aynı evde dostça yaşamasına ya da evden dostça ayrılmasına izin verilsin. Kadına vermiş olduğu herhangi bir şeyi geri alması koca için helal değildir. Ancak, çift TANRI’nın yasasını çiğneyebileceklerinden korkabilir. Eğer TANRI’nın yasasını çiğneyebileceklerine dair bir korku varsa, kadın kendi isteğiyle seçtiği her neyi geri verirse, hata işlemezler. Bunlar TANRI’nın yasalarıdır; onları ihlal etmeyin. TANRI’nın yasalarını ihlal edenler haksız olanlardır.
-
-> **2:230** — Eğer koca (üçüncü kez) boşarsa, kadının başka bir adamla evlenmesi, sonra onun kadını boşaması gerçekleşmedikçe, ilk kocanın kadınla yeniden evlenmesi helal değildir. İlk koca, sonrasında TANRI’nın yasalarını gözettikleri sürece onunla yeniden evlenebilir. Bunlar TANRI’nın yasalarıdır; O onları bilen insanlar için açıklar.
-
-> **2:231** — Eğer kadınları boşarsanız, onlar bekleme sürelerini (üç regl dönemini) tamamladıklarında, onların aynı evde dostça yaşamalarına ya da dostça ayrılmalarına izin verin. Onları iradelerine karşı, intikam olsun diye kalmaya zorlamayın. Bunu yapan kimse kendi nefsine haksızlık eder. TANRI’nın vahiylerini hiçe saymayın. TANRI’nın üzerinizdeki nimetlerini ve O’nun sizi aydınlatmak için size indirdiği kutsal yazıyı ve bilgeliği hatırlayın. TANRI’yı gözetin ve bilin ki TANRI her şeyin farkındadır.
-
-> **2:232** — Eğer kadınları boşarsanız, onlar bekleme sürelerini tamamladıklarında, eğer dostça uzlaşırlarsa, onların kocalarıyla yeniden evlenmelerini engellemeyin. Buna, aranızdan TANRI’ya ve Son Gün’e inananlar dikkat etsin. Bu sizin için daha temiz ve daha doğrudur. TANRI bilir, oysa siz bilmezsiniz.
-
-> **2:233** — Boşanmış anneler, eğer baba bunu arzu ederse, bebeklerini iki tam yıl emzirsinler. Baba, annenin yiyeceğini ve kıyafetini adil bir şekilde sağlasın. Hiç kimseye kapasitesinin üstünde yük yüklenmesin. Ne anne kendi bebeği yüzünden zarara uğrasın, ne de baba kendi bebeği yüzünden zarara uğrasın. (Eğer baba ölürse) onun mirasçısı bu sorumlulukları üstlensin. Eğer bebeğin ebeveynleri, gereken istişareyi yaptıktan sonra, karşılıklı olarak sütten kesme konusunda uzlaşırlarsa, bunu yapmakla bir hata işlemezler. Onlara adil bir şekilde ödeme yaptığınız sürece sütanneler tutmakla bir hata işlemezsiniz. TANRI’yı gözetin ve bilin ki TANRI yaptığınız her şeyi Görendir.
-
-> **2:236** — Siz kadınları onlara dokunmadan önce ya da onlar için mehir belirlemeden önce boşayarak hata işlemezsiniz. Bu durumda adil bir tazminatla—zengin de maddi olarak kendi gücünün yettiği yoksul da maddi olarak kendi gücünün yettiği kadar—onları tazmin edin. Bu, doğrular üzerine bir görevdir.
-
-> **2:237** — Eğer onları, onlara dokunmadan önce, fakat onlar için mehri belirlemiş olduktan sonra boşarsanız, onlar haklarından gönüllü olarak feragat etmedikçe, ya da boşanmaya sebep olan sorumlu taraf mehirden feragat etmeyi seçmedikçe, tazminat mehrin yarısı olsun. Feragat etmek doğruluğa daha yakındır. Aranızdaki dostane ilişkileri sürdürün. TANRI yaptığınız her şeyi Görendir.
-
-> **2:241** — Boşanmış kadınların ihtiyaçları adil bir şekilde karşılansın. Bu, doğrular üzerine bir görevdir.
-
-> **33:49** — Ey inananlar, eğer inanan kadınlarla evlendiyseniz, sonra onlarla cinsi münasebette bulunmadan önce onları boşadıysanız, onların size (başka bir adamla evlenmeden önce) herhangi bir bekleme süresi borcu yoktur. Onları adil bir şekilde tazmin edin ve onların dostça gitmelerine izin verin.
-
-> **65:1** — Ey peygamber, siz insanlar kadınları boşadığınız zaman bir boşanma bekleme döneminin tamamlandığından emin olun. Bu bekleme dönemini tam olarak hesaplayın.* Rabbiniz TANRI’ya derin saygı duyun. İspatlanmış bir zina suçu işlemedikleri sürece onları evlerinden çıkarmayın, kendi başlarına ayrılmaya zorlamak için hayatı onlara zehir etmeyin. Bunlar TANRI’nın yasalarıdır. TANRI’nın yasalarını çiğneyen herkes kendi aleyhine bir adaletsizlik yapmış olur. Asla bilemezsin; belki de TANRI bundan iyi bir şey çıkmasını irade ediyordur.
-
-> **65:2** — Bekleme dönemi tamamlandığında, onlarla adil bir şekilde uzlaşabilirsiniz, ya da ayrılığı adil bir şekilde tamamlarsınız. TANRI’nın huzurunda boşanmaya iki adil şahidin şahitlik etmesini sağlayın. Bu, TANRI’ya ve Son Gün’e inananları aydınlatmak içindir. Her kim TANRI’ya derin saygı duyarsa, O ona bir çıkış yolu yaratacaktır.
-
-> **65:4** — Menopoza ulaşmış kadınlara gelince, eğer herhangi bir şüpheniz varsa, onların bekleme süresi üç ay olsun. Regl olmayanlara gelince, gebe olduklarını keşfederlerse, onların bekleme süresi doğum yapmakla sona erer. Her kim TANRI’ya derin saygı duyarsa, O onun için her şeyi kolaylaştırır.
-
-> **65:6** — Sizinle beraber yaşadıkları aynı evde yaşamalarına izin verin ve kendi başlarına ayrılsınlar diye onlara hayatı o kadar zehir etmeyin. Eğer gebe iseler, doğuruncaya kadar onlar için harcama yapın. Eğer bebeği emzirirlerse, bu hizmet için onlara ücretlerini ödeyin. Aranızdaki dostane ilişkileri sürdürün. Eğer anlaşmazlığa düşerseniz, çocuğu emzirmesi için başka bir kadını tutabilirsiniz.
-
-> **65:7** — Zengin koca kendi imkânlarına göre destek sağlasın ve fakir koca, TANRI’nın ona ihsan ettiği imkânlara göre sağlasın. TANRI hiçbir nefse Kendi verdiğinden fazlasını yüklemez. TANRI zorluktan sonra kolaylık sağlayacaktır.
-
-> **4:35** — Eğer bir çift ayrılıktan korkarsa, erkeğin ailesinden bir hakem ve kadının ailesinden bir hakem tayin edin; eğer uzlaşmaya karar verirlerse, TANRI onların bir araya gelmelerine yardım edecektir. TANRI Her Şeyi Bilendir, Haberdardır.
-
-> **3:18** — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:226</strong> — Kadınlarını boşamayı niyet edenler dört ay (sakinleşme süresini) beklesin; eğer fikirlerini değiştirir ve barışırlarsa, o zaman TANRI Bağışlayıcıdır, Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:227</strong> — Eğer boşamayı gerçekleştirirlerse, o zaman TANRI İşitendir, Bilendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:228</strong> — Boşanmış kadınlar, (başka bir adamla evlenmeden önce) üç regl dönemi beklesinler. Eğer TANRI’ya ve Son Gün’e inanıyorlarsa, TANRI’nın rahimlerinde yarattığını gizlemeleri onlar için helal değildir. (Gebelik durumunda), eğer onunla yeniden evlenmek isterse, kocanın dilekleri kadının dileklerinin yerini alır. Kadınların tarafsız biçimde hem hakları hem de yükümlülükleri vardır. Böylece, (gebelik durumunda) erkeğin dilekleri geçerli olur. TANRI Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:229</strong> — Boşanma iki kez geri çekilebilir. Boşanan kadının aynı evde dostça yaşamasına ya da evden dostça ayrılmasına izin verilsin. Kadına vermiş olduğu herhangi bir şeyi geri alması koca için helal değildir. Ancak, çift TANRI’nın yasasını çiğneyebileceklerinden korkabilir. Eğer TANRI’nın yasasını çiğneyebileceklerine dair bir korku varsa, kadın kendi isteğiyle seçtiği her neyi geri verirse, hata işlemezler. Bunlar TANRI’nın yasalarıdır; onları ihlal etmeyin. TANRI’nın yasalarını ihlal edenler haksız olanlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:230</strong> — Eğer koca (üçüncü kez) boşarsa, kadının başka bir adamla evlenmesi, sonra onun kadını boşaması gerçekleşmedikçe, ilk kocanın kadınla yeniden evlenmesi helal değildir. İlk koca, sonrasında TANRI’nın yasalarını gözettikleri sürece onunla yeniden evlenebilir. Bunlar TANRI’nın yasalarıdır; O onları bilen insanlar için açıklar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:231</strong> — Eğer kadınları boşarsanız, onlar bekleme sürelerini (üç regl dönemini) tamamladıklarında, onların aynı evde dostça yaşamalarına ya da dostça ayrılmalarına izin verin. Onları iradelerine karşı, intikam olsun diye kalmaya zorlamayın. Bunu yapan kimse kendi nefsine haksızlık eder. TANRI’nın vahiylerini hiçe saymayın. TANRI’nın üzerinizdeki nimetlerini ve O’nun sizi aydınlatmak için size indirdiği kutsal yazıyı ve bilgeliği hatırlayın. TANRI’yı gözetin ve bilin ki TANRI her şeyin farkındadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:232</strong> — Eğer kadınları boşarsanız, onlar bekleme sürelerini tamamladıklarında, eğer dostça uzlaşırlarsa, onların kocalarıyla yeniden evlenmelerini engellemeyin. Buna, aranızdan TANRI’ya ve Son Gün’e inananlar dikkat etsin. Bu sizin için daha temiz ve daha doğrudur. TANRI bilir, oysa siz bilmezsiniz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:233</strong> — Boşanmış anneler, eğer baba bunu arzu ederse, bebeklerini iki tam yıl emzirsinler. Baba, annenin yiyeceğini ve kıyafetini adil bir şekilde sağlasın. Hiç kimseye kapasitesinin üstünde yük yüklenmesin. Ne anne kendi bebeği yüzünden zarara uğrasın, ne de baba kendi bebeği yüzünden zarara uğrasın. (Eğer baba ölürse) onun mirasçısı bu sorumlulukları üstlensin. Eğer bebeğin ebeveynleri, gereken istişareyi yaptıktan sonra, karşılıklı olarak sütten kesme konusunda uzlaşırlarsa, bunu yapmakla bir hata işlemezler. Onlara adil bir şekilde ödeme yaptığınız sürece sütanneler tutmakla bir hata işlemezsiniz. TANRI’yı gözetin ve bilin ki TANRI yaptığınız her şeyi Görendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:236</strong> — Siz kadınları onlara dokunmadan önce ya da onlar için mehir belirlemeden önce boşayarak hata işlemezsiniz. Bu durumda adil bir tazminatla—zengin de maddi olarak kendi gücünün yettiği yoksul da maddi olarak kendi gücünün yettiği kadar—onları tazmin edin. Bu, doğrular üzerine bir görevdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:237</strong> — Eğer onları, onlara dokunmadan önce, fakat onlar için mehri belirlemiş olduktan sonra boşarsanız, onlar haklarından gönüllü olarak feragat etmedikçe, ya da boşanmaya sebep olan sorumlu taraf mehirden feragat etmeyi seçmedikçe, tazminat mehrin yarısı olsun. Feragat etmek doğruluğa daha yakındır. Aranızdaki dostane ilişkileri sürdürün. TANRI yaptığınız her şeyi Görendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:241</strong> — Boşanmış kadınların ihtiyaçları adil bir şekilde karşılansın. Bu, doğrular üzerine bir görevdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>33:49</strong> — Ey inananlar, eğer inanan kadınlarla evlendiyseniz, sonra onlarla cinsi münasebette bulunmadan önce onları boşadıysanız, onların size (başka bir adamla evlenmeden önce) herhangi bir bekleme süresi borcu yoktur. Onları adil bir şekilde tazmin edin ve onların dostça gitmelerine izin verin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:1</strong> — Ey peygamber, siz insanlar kadınları boşadığınız zaman bir boşanma bekleme döneminin tamamlandığından emin olun. Bu bekleme dönemini tam olarak hesaplayın.* Rabbiniz TANRI’ya derin saygı duyun. İspatlanmış bir zina suçu işlemedikleri sürece onları evlerinden çıkarmayın, kendi başlarına ayrılmaya zorlamak için hayatı onlara zehir etmeyin. Bunlar TANRI’nın yasalarıdır. TANRI’nın yasalarını çiğneyen herkes kendi aleyhine bir adaletsizlik yapmış olur. Asla bilemezsin; belki de TANRI bundan iyi bir şey çıkmasını irade ediyordur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:2</strong> — Bekleme dönemi tamamlandığında, onlarla adil bir şekilde uzlaşabilirsiniz, ya da ayrılığı adil bir şekilde tamamlarsınız. TANRI’nın huzurunda boşanmaya iki adil şahidin şahitlik etmesini sağlayın. Bu, TANRI’ya ve Son Gün’e inananları aydınlatmak içindir. Her kim TANRI’ya derin saygı duyarsa, O ona bir çıkış yolu yaratacaktır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:4</strong> — Menopoza ulaşmış kadınlara gelince, eğer herhangi bir şüpheniz varsa, onların bekleme süresi üç ay olsun. Regl olmayanlara gelince, gebe olduklarını keşfederlerse, onların bekleme süresi doğum yapmakla sona erer. Her kim TANRI’ya derin saygı duyarsa, O onun için her şeyi kolaylaştırır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:6</strong> — Sizinle beraber yaşadıkları aynı evde yaşamalarına izin verin ve kendi başlarına ayrılsınlar diye onlara hayatı o kadar zehir etmeyin. Eğer gebe iseler, doğuruncaya kadar onlar için harcama yapın. Eğer bebeği emzirirlerse, bu hizmet için onlara ücretlerini ödeyin. Aranızdaki dostane ilişkileri sürdürün. Eğer anlaşmazlığa düşerseniz, çocuğu emzirmesi için başka bir kadını tutabilirsiniz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>65:7</strong> — Zengin koca kendi imkânlarına göre destek sağlasın ve fakir koca, TANRI’nın ona ihsan ettiği imkânlara göre sağlasın. TANRI hiçbir nefse Kendi verdiğinden fazlasını yüklemez. TANRI zorluktan sonra kolaylık sağlayacaktır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:35</strong> — Eğer bir çift ayrılıktan korkarsa, erkeğin ailesinden bir hakem ve kadının ailesinden bir hakem tayin edin; eğer uzlaşmaya karar verirlerse, TANRI onların bir araya gelmelerine yardım edecektir. TANRI Her Şeyi Bilendir, Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Dört Ayın Sorduğu Soru: Karar mı, Öfke mi?
 

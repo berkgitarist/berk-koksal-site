@@ -107,124 +107,124 @@ I want to consider the declaration through language, knowledge, testimony, worsh
 <blockquote>
 <p><strong>47:19</strong></p>
 <p lang="ar" dir="rtl">فَٱعْلَمْ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّا ٱللَّهُ وَٱسْتَغْفِرْ لِذَنۢبِكَ وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ ۗ وَٱللَّهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوَىٰكُمْ</p>
-<p><em>You shall know that: "There is no other god beside GOD," and ask forgiveness of your sins and the sins of all believing men and women. GOD is fully aware of your decisions and your ultimate destiny.</em></p>
-<p>Şunu bil ki: “TANRI’nın yanında başka tanrı yoktur”* ve hem kendi günahların için hem de tüm inanan erkeklerin ve kadınların günahları için bağışlanma dile. TANRI, kararlarınızın ve nihai varışınızın tamamen farkındadır.</p>
+<p lang="en"><em>You shall know that: "There is no other god beside GOD," and ask forgiveness of your sins and the sins of all believing men and women. GOD is fully aware of your decisions and your ultimate destiny.</em></p>
+<p lang="tr">Şunu bil ki: “TANRI’nın yanında başka tanrı yoktur”* ve hem kendi günahların için hem de tüm inanan erkeklerin ve kadınların günahları için bağışlanma dile. TANRI, kararlarınızın ve nihai varışınızın tamamen farkındadır.</p>
 <p><small>Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a></small></p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
-<p><strong>3:17</strong> — Onlar kararlı, doğru sözlü, teslimolan, hayırsever ve şafak vaktinde tefekkür edenlerdir.</p>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+<p><strong>3:17</strong> — They  are  steadfast,  truthful,  submitting,  charitable,  and  meditators  at dawn.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>37:35</strong> — Onlara, “La ilahe illa Allah” [TANRI’nın yanında başka tanrı yoktur] denildiğinde, kibirlendiler.</p>
+<p><strong>37:35</strong> — When  they  were  told,  “Lã  Elãha Ella  Allãh  [There  is  no  other  god beside  GOD],”  they  turned  arrogant.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:163</strong> — Sizin tanrınız tek tanrıdır; O’ndan başka tanrı yoktur, En Lütufkâr, En Merhametli.</p>
-<p><strong>20:8</strong> — TANRI: O’ndan başka tanrı yoktur. En güzel isimler O’na aittir.</p>
-<p><strong>112:1</strong> — İlan et, “O, Bir ve tek TANRI’dır.</p>
-<p><strong>112:2</strong> — “Mutlak TANRI.</p>
-<p><strong>112:3</strong> — “O, asla bir evlada baba olmadı. Asla bir babaya evlat da olmadı.</p>
-<p><strong>112:4</strong> — “O’na denk hiçbir şey yoktur.”</p>
+<p><strong>2:163</strong> — Your god is one god; there is no god but  He,  Most  Gracious,  Most  Merciful.</p>
+<p><strong>20:8</strong> — GOD:  there  is  no  other  god  besides Him.  To  Him  belong  the  most beautiful names.</p>
+<p><strong>112:1</strong> — Proclaim, “He is the One and only GOD.</p>
+<p><strong>112:2</strong> — “The Absolute GOD.</p>
+<p><strong>112:3</strong> — “Never did He beget. Nor was He begotten.</p>
+<p><strong>112:4</strong> — “None equals Him.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>21:22</strong> — Eğer onların içinde (göklerde ve yeryüzünde) TANRI’nın yanında başka tanrılar olsaydı, kaos olurdu. TANRI’ya yücelik olsun; mutlak otorite sahibi Rab. O, onların iddialarının çok üstündedir.</p>
-<p><strong>23:91</strong> — TANRI hiçbir zaman bir oğula baba olmadı. O’nun yanında asla başka bir tanrı da yoktu. Aksi takdirde, her bir tanrı kendi yarattıklarıyla bağımsızlık ilan ederdi ve hakimiyet için birbirleri ile çekişirlerdi. TANRI yüceltilsin; onların iddialarının çok üstünde.</p>
+<p><strong>21:22</strong> — If  there  were  in  them  (the  heavens and  the  earth)  other  gods  beside GOD,  there  would  have  been  chaos. Glory  be  to  GOD;  the  Lord  with absolute  authority.  He  is  high  above their claims.</p>
+<p><strong>23:91</strong> — GOD has never begotten a son. Nor was  there  ever  any  other  god  beside Him.  Otherwise,  each  god  would have  declared  independence  with his  creations,  and  they  would  have competed  with  each  other  for  dominance.  GOD  be  glorified;  far  above their claims.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>21:25</strong> — Senden önce hiçbir elçi göndermedik ki, şu vahiyle göndermiş olmayalım: “Benden başka tanrı yok; yalnızca Bana tapın.”</p>
-<p><strong>16:36</strong> — Biz her topluluğa, “TANRI’ya tapın ve putperestlikten uzak durun” diyen bir elçi gönderdik. Devamında, bazılarına TANRI tarafından rehberlik edildi, oysa diğerleri sapmaya bırakıldı. Yeryüzünü dolaşın ve reddedenlerin akıbetlerine dikkat edin.</p>
-<p><strong>20:14</strong> — “Ben TANRI’yım; Benim yanımda başka tanrı yoktur. Yalnızca Bana tap ve Beni hatırlamak için İletişim Dualarını (Namazı) gözet.</p>
+<p><strong>21:25</strong> — We  did  not  send  any  messenger before  you  except  with  the  inspiration:  “There  is  no  god  except  Me; you shall worship Me alone.”</p>
+<p><strong>16:36</strong> — We have sent a messenger to every community, saying, “You shall worship GOD, and avoid idolatry.” Subsequently,  some  were  guided by GOD, while others were committed to straying. Roam the earth and note the consequences for the rejectors.</p>
+<p><strong>20:14</strong> — “I  am  GOD;  there  is  no  other  god beside  Me.  You  shall  worship  Me alone,  and  observe  the  Contact Prayers (Salat) to remember Me.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>1:5</strong> — Yalnızca Sana taparız. Yalnızca Senden yardım isteriz.</p>
-<p><strong>6:162</strong> — De ki: “İletişim Dualarım (Namazım), tapınma uygulamalarım, hayatım ve ölümüm; hepsi mutlak şekilde yalnızca kâinatın Rabbi TANRI’ya adanmıştır.</p>
-<p><strong>6:163</strong> — “O’nun ortağı yoktur. İnanmakla emrolunduğum şey budur ve teslim olması gereken ilk benim.”</p>
+<p><strong>1:5</strong> — You alone we worship. You alone we ask for help.</p>
+<p><strong>6:162</strong> — Say,  “My  Contact  Prayers  (Salat), my  worship  practices,  my  life  and my  death,  are  all  devoted  absolutely to  GOD  alone,  the  Lord  of  the  universe.</p>
+<p><strong>6:163</strong> — “He  has  no  partner.  This  is  what  I am commanded  to believe,  and  I  am the first to submit.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:2</strong> — Biz sana bu kutsal yazıyı doğru bir şekilde indirdik; dinini yalnızca O’na adayarak TANRI’ya tap.</p>
-<p><strong>39:3</strong> — Kesinlikle, din yalnızca TANRI’ya adanmalıdır. O’nun yanında putlar edinenler, “Biz sadece bizi TANRI’ya yaklaştırsınlar diye onları putlaştırıyoruz; zira onlar daha iyi bir konumdalar!” derler. TANRI ihtilaflarına dair onları yargılayacaktır. TANRI böyle yalancılara, inkârcılara rehberlik etmez.</p>
+<p><strong>39:2</strong> — We sent down to you this scripture, truthfully; you shall worship GOD, devoting your religion to Him alone.</p>
+<p><strong>39:3</strong> — Absolutely,  the  religion  shall  be devoted to GOD alone. Those who set up idols beside Him say, “We idolize them only to bring us closer to GOD; for they are in a better position!” GOD will judge them regarding their disputes. GOD does not guide such liars, disbelievers.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
-<p><strong>42:21</strong> — Onlar, TANRI tarafından asla yetkilendirilmemiş dinî yasaları onlar için hükme bağlayan putları takip ederler. Eğer önceden belirlenmiş karar olmasaydı, onlar derhâl yargılanmış olurlardı. Gerçekten de, haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.*</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+<p><strong>42:21</strong> — They  follow  idols  who  decree  for them  religious  laws  never  authorized  by  GOD.  If  it  were  not  for the  predetermined  decision,  they would  have  been  judged  immediately.  Indeed,  the  transgressors have  incurred  a  painful  retribution.*</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:45</strong> — TANRI TEK BAŞINA anıldığı zaman Ahirete inanmayanların kalpleri tiksintiyle daralır. Ancak O’nun yanında başkaları da anıldığı zaman, onlar tatmin olurlar.*</p>
-<p><strong>12:40</strong> — “Siz, O’nun yanında uydurduğunuz bidatlerden başkasına tapmıyorsunuz, siz de ebeveynleriniz de. TANRI bu gibi putlara asla yetki vermemiştir. Bütün hüküm TANRI’ya aittir ve O, O’ndan başkasına tapmamanızı emretmiştir. Mükemmel olan din budur, ancak insanların çoğu bilmez.</p>
+<p><strong>39:45</strong> — When GOD ALONE is  mentioned, the  hearts  of  those  who  do  not believe in the Hereafter shrink with aversion. But when others are mentioned  beside  Him,  they  become satisfied.*</p>
+<p><strong>12:40</strong> — “You  do  not  worship  beside  Him except  innovations  that  you  have made  up,  you  and  your  parents. GOD  has  never  authorized  such idols.  All  ruling  belongs  to  GOD, and  He  has  ruled  that  you  shall  not worship  except  Him.  This  is  the  perfect  religion,  but  most  people  do  not know.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>31:13</strong> — Hani Lokman oğluna, onu aydınlatırken demişti ki: “Ey oğlum, TANRI’nın yanında hiçbir put edinme; putperestlik büyük bir haksızlıktır.”*</p>
-<p><strong>4:48</strong> — TANRI putperestliği bağışlamaz,* fakat O irade ettiği kimse için daha küçük suçları bağışlar. TANRI’nın yanında put edinen kimse korkunç bir suç uydurmuş olur.</p>
+<p><strong>31:13</strong> — Recall  that  Luqmãn  said  to  his  son, as  he  enlightened  him,  “O  my  son, do not set up any idols beside GOD; idolatry is a gross injustice.”*</p>
+<p><strong>4:48</strong> — GOD  does  not  forgive  idolatry,* but  He  forgives  lesser  offenses  for whomever  He  wills.  Anyone  who sets  up  idols  beside  GOD,  has  forged a horrendous offense.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
-<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:42</strong> — Bilerek, hakikate yalan karıştırmayın ve hakikati gizlemeyin.</p>
-<p><strong>33:70</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve sadece doğru söz söyleyin.</p>
+<p><strong>2:42</strong> — Do  not  confound  the  truth  with falsehood,  nor  shall  you  conceal  the truth, knowingly.</p>
+<p><strong>33:70</strong> — O  you  who  believe,  reverence  GOD and  utter  only  the  correct  utterances.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:256</strong> — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.</p>
-<p><strong>6:108</strong> — Cehaletten TANRI’ya saygısızlık edip sövmesinler diye TANRI’nın yanında edindikleri putlara sövmeyin.  Biz her grubun işlerini kendi gözlerinde süsledik. En nihayetinde onlar Rablerine geri dönerler, sonra da O, yapmış oldukları her şeyi onlara haber verir.</p>
+<p><strong>2:256</strong> — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.</p>
+<p><strong>6:108</strong> — Do not curse the idols they set up beside GOD, lest they blaspheme and curse GOD, out of ignorance. We have adorned the works of every group in their eyes. Ultimately, they return to their Lord, then He informs them of everything they had done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:11</strong> — De ki: “Ben, dini mutlak şekilde yalnızca O’na adayarak TANRI’ya tapmakla emrolundum.</p>
-<p><strong>40:14</strong> — Bu nedenle, tapınmanızı mutlak şekilde yalnızca TANRI’ya adayın, inkârcılar bundan hazzetmeseler bile.</p>
-<p><strong>73:8</strong> — Rabbinin adını, O’na daha da ve daha da yaklaşmak için an.</p>
+<p><strong>39:11</strong> — Say,  “I  have  been  commanded  to worship  GOD,  devoting  the  religion absolutely to Him alone.</p>
+<p><strong>40:14</strong> — Therefore,  you  shall  devote  your worship  absolutely  to  GOD  ALONE, even if the disbelievers dislike it.</p>
+<p><strong>73:8</strong> — You  shall  commemorate  the  name of  your  Lord,  to  come  ever  closer and closer to Him.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>13:28</strong> — TANRI’yı hatırlamaktan kalpleri sevinç duyan onlardır. Kesinlikle, kalpler TANRI’yı hatırlamaktan sevinç duyar.</p>
-<p><strong>29:45</strong> — Kutsal yazıdan sana vahyedileni oku ve İletişim Dualarını (Namazı) gözet; zira İletişim Duaları kötülüğü ve ahlâksızlığı önler. Ancak (Namaz yoluyla) TANRI’nın hatırlanması en önemli amaçtır.* TANRI yaptığınız her şeyi bilir.</p>
-<p><strong>17:44</strong> — Yedi evren, yeryüzü ve onların içindeki herkes O’nu yüceltir. Hiçbir şey yoktur ki O’nu yüceltmiyor olsun, ama siz onların yüceltmelerini anlamazsınız. O Hoşgörülüdür, Bağışlayıcıdır.</p>
+<p><strong>13:28</strong> — They  are  the  ones  whose  hearts rejoice  in  remembering  GOD.  Absolutely,  by  remembering  GOD,  the hearts rejoice.</p>
+<p><strong>29:45</strong> — You  shall  recite  what  is  revealed  to you  of  the  scripture,  and  observe  the Contact  Prayers  (Salat),  for  the Contact  Prayers  prohibit  evil  and vice.  But  the  remembrance  of  GOD (through  Salat)  is  the  most  important  objective.*  GOD  knows  everything you do.</p>
+<p><strong>17:44</strong> — Glorifying  Him  are  the  seven  universes,  the  earth,  and  everyone  in them. There is nothing that does not glorify Him, but you do not understand their glorification. He is Clement, Forgiver.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
-<p><strong>6:152</strong> — Onlar olgunluğa erişene kadar, en doğru yöntemin dışında, yetimlerin parasına dokunmayın. Ticaret yaptığınızda, adil bir şekilde tam ağırlığında ve tam ölçüsünde verin. Biz hiçbir nefse imkânlarının ötesinde yük yüklemeyiz. Şahitlik ettiğinizde, akrabalarınıza karşı bile olsa kesinlikle adil olun. TANRI ile olan antlaşmanızı yerine getirin. Bunlar O’nun size buyruklarıdır ki dikkate alasınız.</p>
+<p><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
+<p><strong>6:152</strong> — You  shall  not  touch  the  orphans’ money  except  in  the  most  righteous manner,  until  they  reach  maturity. You shall give full weight and full measure  when  you  trade,  equitably. We  do  not  burden  any  soul  beyond its  means.  You  shall  be  absolutely just  when  you  bear  witness,  even against  your  relatives.  You  shall  fulfill your covenant with GOD. These are  His  commandments  to  you,  that you may take heed.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>3:19</strong> — TANRI’nın onayladığı tek din “Teslimiyet”tir. İronik bir şekilde, almış oldukları bilgiye rağmen kıskançlık yüzünden bu gerçeğe itiraz edenler kutsal yazıyı almış olanlardır. Böylesi TANRI’nın vahiylerini reddedenler için TANRI hesap görmede en sıkı olandır.</p>
-<p><strong>3:20</strong> — Eğer seninle tartışırlarsa, o zaman de ki: “Ben kendimi yalnızca TANRI’ya teslim ettim; ben de bana uyanlar da.” Kutsal yazıyı almış olanlara da, almamış olanlara da ilan et: “Teslim olacak mısınız?” Eğer teslim olurlarsa onlar rehberlik edilmişlerdir, ancak eğer yüz çevirirlerse, senin tek vazifen bu mesajı iletmektir. TANRI tüm insanları Görendir.</p>
+<p><strong>3:19</strong> — The  only  religion  approved  by  GOD is  “Submission.”  Ironically,  those who  have  received  the  scripture  are the  ones  who  dispute  this  fact, despite  the  knowledge  they  have received,  due  to  jealousy.  For  such rejectors  of  GOD’s  revelations, GOD is most strict in reckoning.</p>
+<p><strong>3:20</strong> — If  they  argue  with  you,  then  say,  “I have  simply  submitted  myself  to GOD;  I  and  those  who  follow  me.” You  shall  proclaim  to  those  who received  the  scripture,  as  well  as those  who  did  not,  “Would  you  submit?”  If  they  submit,  then  they  have been  guided,  but  if  they  turn  away, your  sole  mission  is  to  deliver  this message. GOD is Seer of all people.</p>
 </blockquote>
 </section>
 </div>

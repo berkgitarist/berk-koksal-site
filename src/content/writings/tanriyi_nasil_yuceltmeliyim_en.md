@@ -98,139 +98,139 @@ The purpose of this reflection is to ask what witnessing the oneness of GOD mean
 <h3>1. Glorifying His Name: First Knowing My Own Place</h3>
 <blockquote>
 <p><strong>87:1</strong></p>
-<p>سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى</p>
-<p><em>Glorify the name of your Lord, the Most High.</em></p>
-<p>Yüce Rabbinin adını yücelt.</p>
+<p lang="ar" dir="rtl">سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى</p>
+<p lang="en"><em>Glorify the name of your Lord, the Most High.</em></p>
+<p lang="tr">Yüce Rabbinin adını yücelt.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>2. Praising the Creator Without Claiming His Work as Mine</h3>
 <blockquote>
-<p><strong>87:2</strong> — O yaratır ve şekillendirir.</p>
-<p><strong>87:3</strong> — O tasarlar ve rehberlik eder.</p>
+<p><strong>87:2</strong> — He creates and shapes.</p>
+<p><strong>87:3</strong> — He designs and guides.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>3. Who Receives Praise, and Who Receives My Devotion?</h3>
 <blockquote>
-<p><strong>1:2</strong> — Kâinatın Rabbi TANRI’ya övgüler olsun.</p>
-<p><strong>1:5</strong> — Yalnızca Sana taparız. Yalnızca Senden yardım isteriz.</p>
+<p><strong>1:2</strong> — Praise be to GOD, Lord of the universe.</p>
+<p><strong>1:5</strong> — You alone we worship. You alone we ask for help.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>4. The Most Beautiful Names and the Boundary of Glorification</h3>
 <blockquote>
-<p><strong>7:180</strong> — En güzel isimler TANRI’ya aittir; O’na onlarla seslenin ve O’nun isimlerini tahrif edenleri görmezden gelin. Onlara günahları için karşılık verilecektir.</p>
-<p><strong>17:111</strong> — Ve ilan et: “TANRI’ya övgüler olsun, ki hiçbir zaman bir oğula baba olmamıştır, O’nun krallığında bir ortağı da yoktur ve O, zayıflıktan ötürü herhangi bir müttefike ihtiyaç da duymaz” ve O’nu sürekli olarak yücelt.</p>
+<p><strong>7:180</strong> — To GOD belongs the most beautiful names; call upon Him therewith, and disregard those who distort His names. They will be requited for their sins.</p>
+<p><strong>17:111</strong> — And  proclaim:  “Praise  be  to  GOD, who  has  never  begotten  a  son,  nor does  He  have  a  partner  in  His  kingship, nor does He need any ally out of  weakness,”  and  magnify  Him constantly.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>5. Whose Greatness Am I Describing?</h3>
 <blockquote>
-<p><strong>59:23</strong> — O, Tek TANRI’dır; O’ndan başka tanrı yoktur. Kral, En Kutsal, Esenlik, En Güvenilir, En Üstün, Kudretli, En Güçlü, En Saygın. TANRI yüceltilsin; ortaklara sahip olmanın çok üstünde.</p>
-<p><strong>59:24</strong> — O, Tek TANRI’dır; Yaratıcı, Başlatan, Tasarlayan. En güzel isimler O’na aittir. Göklerdeki ve yeryüzündeki her şey O’nu yüceltmektedir. O Kudretlidir, En Bilgedir.</p>
+<p><strong>59:23</strong> — He is the One GOD; there is no other god besides Him. The King, the  Most  Sacred,  the  Peace,  the Most Faithful, the Supreme, the Almighty,  the  Most  Powerful,  the Most Dignified. GOD be glorified; far above having partners.</p>
+<p><strong>59:24</strong> — He is the One GOD; the Creator, the Initiator, the Designer. To Him belong the most beautiful names. Glorifying Him is everything in the heavens and the earth. He is the Almighty, Most Wise.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>6. Frequent Remembrance Is More Than a Passing Feeling</h3>
 <blockquote>
-<p><strong>33:41</strong> — Ey inananlar, TANRI’yı sık sık hatırlayın.*</p>
-<p><strong>33:42</strong> — Gece gündüz O’nu yüceltin.</p>
+<p><strong>33:41</strong> — O  you  who  believe,  you  shall  remember GOD frequently.*</p>
+<p><strong>33:42</strong> — You  shall  glorify  Him  day  and  night.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>7. To Glorify Through Patience Is Not to Deny Pain</h3>
 <blockquote>
-<p><strong>40:55</strong> — Bu nedenle sabırlı ol, zira TANRI’nın vaadi doğrudur ve günahın için bağışlanma dile ve Rabbini gece gündüz yücelt ve öv.</p>
-<p><strong>50:39</strong> — Bu nedenle, onların sözleri karşısında sabret; gün doğumundan ve gün batımından önce övgüler sunarak Rabbini yücelt.</p>
+<p><strong>40:55</strong> — Therefore,  be  patient,  for  GOD’s promise  is  true,  and  ask  forgiveness for  your  sin,  and  glorify  and  praise your Lord night and day.</p>
+<p><strong>50:39</strong> — Therefore, be patient in the face of their  utterances,  and  praise  and glorify  your  Lord  before  sunrise, and before sunset.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>8. The Discipline of Remembrance: Contact Prayers</h3>
 <blockquote>
-<p><strong>87:14</strong> — Gerçekten de nefsini kurtaran başarılı olmuştur.</p>
-<p><strong>87:15</strong> — Rabbinin adını hatırına getirerek ve iletişim dualarını (Namazı) gözeterek.</p>
-<p><strong>20:14</strong> — “Ben TANRI’yım; Benim yanımda başka tanrı yoktur. Yalnızca Bana tap ve Beni hatırlamak için İletişim Dualarını (Namazı) gözet.</p>
+<p><strong>87:14</strong> — Successful  indeed  is  the  one  who redeems his soul.</p>
+<p><strong>87:15</strong> — By  remembering  the  name  of  his Lord  and  observing  the  contact prayers (Salat).</p>
+<p><strong>20:14</strong> — “I  am  GOD;  there  is  no  other  god beside  Me.  You  shall  worship  Me alone,  and  observe  the  Contact Prayers (Salat) to remember Me.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>9. Gratitude: Recognizing Ingratitude Amid Gifts</h3>
 <blockquote>
-<p><strong>2:152</strong> — Beni hatırlayın ki Ben de sizi hatırlayayım ve Bana müteşekkir olun; nankör olmayın.</p>
-<p><strong>14:7</strong> — Rabbiniz hükme bağladı: “Bana ne kadar çok şükrederseniz, Ben size o kadar çok veririm.” Ancak nankörlüğe dönerseniz, o zaman Benim azabım şiddetlidir.</p>
+<p><strong>2:152</strong> — You  shall  remember  Me,  that  I  may remember  you,  and  be  thankful  to Me; do not be unappreciative.</p>
+<p><strong>14:7</strong> — Your Lord has decreed: “The more you thank Me, the more I give you.” But if you turn unappreciative, then My retribution is severe.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>10. All of Life, Not Only the Moments That Look Sacred</h3>
 <blockquote>
-<p><strong>6:162</strong> — De ki: “İletişim Dualarım (Namazım), tapınma uygulamalarım, hayatım ve ölümüm; hepsi mutlak şekilde yalnızca kâinatın Rabbi TANRI’ya adanmıştır.</p>
-<p><strong>6:163</strong> — “O’nun ortağı yoktur. İnanmakla emrolunduğum şey budur ve teslim olması gereken ilk benim.”</p>
+<p><strong>6:162</strong> — Say,  “My  Contact  Prayers  (Salat), my  worship  practices,  my  life  and my  death,  are  all  devoted  absolutely to  GOD  alone,  the  Lord  of  the  universe.</p>
+<p><strong>6:163</strong> — “He  has  no  partner.  This  is  what  I am commanded  to believe,  and  I  am the first to submit.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>11. Creation Glorifies, but How Much Do I Understand?</h3>
 <blockquote>
-<p><strong>17:44</strong> — Yedi evren, yeryüzü ve onların içindeki herkes O’nu yüceltir. Hiçbir şey yoktur ki O’nu yüceltmiyor olsun, ama siz onların yüceltmelerini anlamazsınız. O Hoşgörülüdür, Bağışlayıcıdır.</p>
+<p><strong>17:44</strong> — Glorifying  Him  are  the  seven  universes,  the  earth,  and  everyone  in them. There is nothing that does not glorify Him, but you do not understand their glorification. He is Clement, Forgiver.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>12. Can a Human Voice Claim Authority over the Bird’s Glorification?</h3>
 <blockquote>
-<p><strong>24:41</strong> — Fark etmiyor musun ki göklerdeki ve yeryüzündeki herkes hatta bir sütun hâlinde uçarken kuşlar bile TANRI’yı yüceltir? Her biri kendi duasını ve yüceltme şeklini bilir. TANRI onların yaptıkları her şeyin tamamen farkındadır.</p>
-<p><strong>16:50</strong> — Onlar, onların çok üstünde olan Rablerine derin saygı duyarlar ve kendilerine yapmaları emredileni yaparlar.</p>
+<p><strong>24:41</strong> — Do  you  not  realize  that  everyone  in the  heavens  and  the  earth  glorifies GOD, even the birds as they fly in a column?  Each  knows  its  prayer  and its  glorification.  GOD  is  fully  aware of everything they do.</p>
+<p><strong>16:50</strong> — They  reverence  their  Lord,  high above them, and they do what they are commanded to do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>13. Can an Unverified Claim Be Glorification?</h3>
 <blockquote>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
-<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>14. Witnessing Oneness: Can Knowledge and Justice Be Separated?</h3>
 <blockquote>
-<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>15. Lowering My Own Voice to Protect Another Person’s Right</h3>
 <blockquote>
-<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>16. What Becomes of Praise When Truth Is Mixed with Falsehood?</h3>
 <blockquote>
-<p><strong>2:42</strong> — Bilerek, hakikate yalan karıştırmayın ve hakikati gizlemeyin.</p>
-<p><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
+<p><strong>2:42</strong> — Do  not  confound  the  truth  with falsehood,  nor  shall  you  conceal  the truth, knowingly.</p>
+<p><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>17. Song, Poetry, and Recording: Can I Stand Behind My Words?</h3>
 <blockquote>
-<p><strong>26:224</strong> — Şairlere gelince, onlar sadece sapmışlar tarafından takip edilirler.</p>
-<p><strong>26:225</strong> — Onların sadakatinin duruma göre değiştiğini görmüyor musun?</p>
-<p><strong>26:226</strong> — Ve yapıyor olmadıkları şeyleri söylediklerini?</p>
-<p><strong>26:227</strong> — Muaf tutulanlar, inanan ve doğru bir hayat sürenler, TANRI’yı sık sık ananlar ve haklarını savunan kimselerdir. Şüphesiz, haddi aşanlar nihai varış noktalarının ne olduğunu öğrenecekler.</p>
-<p><strong>53:39</strong> — Her insan kendi işlerinden sorumludur.</p>
+<p><strong>26:224</strong> — As  for  the  poets,  they  are  followed only by the strayers.</p>
+<p><strong>26:225</strong> — Do  you  not  see  that  their  loyalty shifts according to the situation?</p>
+<p><strong>26:226</strong> — And  that  they  say  what  they  do  not do?</p>
+<p><strong>26:227</strong> — Exempted  are  those  who  believe, lead  a  righteous  life,  commemorate GOD  frequently,  and  stand  up  for their  rights.  Surely,  the  transgressors  will  find  out  what  their  ultimate destiny is.</p>
+<p><strong>53:39</strong> — Every human being is responsible for his own works.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>18. Can I Remember GOD While Exalting Myself?</h3>
 <blockquote>
-<p><strong>53:32</strong> — Onlar, küçük suçlar dışında, büyük günahlardan ve ihlallerden kaçınırlar. Rabbinin bağışlaması engindir. Sizi yeryüzünden başlattığından beri ve annelerinizin karnında embriyo hâlindeyken bile O sizin tamamen farkınızdaydı. Bu nedenle, kendi kendinizi yükseltmeyin; O, doğruların tamamen farkındadır.</p>
-<p><strong>2:44</strong> — Kutsal yazıyı okumanıza rağmen, kendinizi unutup insanları doğru kimseler olmaya mı teşvik ediyorsunuz? Anlamıyor musunuz?</p>
-<p><strong>31:19</strong> — “Alçak gönüllülükle yürü ve sesini alçalt—seslerin en çirkini eşeğin sesidir.”</p>
+<p><strong>53:32</strong> — They avoid gross sins and transgressions,  except  for  minor  offenses. Your Lord’s forgiveness is immense. He has been fully aware of you since He initiated you from the earth, and while you were embryos in your mothers’ bellies. Therefore, do not exalt yourselves; He is fully aware of the righteous.</p>
+<p><strong>2:44</strong> — Do  you  exhort  the  people  to  be righteous,  while  forgetting  yourselves,  though  you  read  the  scripture? Do you not understand?</p>
+<p><strong>31:19</strong> — “Walk  humbly  and  lower  your voice—the  ugliest  voice  is  the  donkey's voice.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>19. Whose Authority Do I Claim, and Whom Do I Make a Lord?</h3>
 <blockquote>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
-<p><strong>72:18</strong> — Tapınma yerleri TANRI’ya aittir; TANRI’nın yanı sıra hiç kimseye çağrıda bulunmayın.</p>
-<p><strong>39:45</strong> — TANRI TEK BAŞINA anıldığı zaman Ahirete inanmayanların kalpleri tiksintiyle daralır. Ancak O’nun yanında başkaları da anıldığı zaman, onlar tatmin olurlar.*</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+<p><strong>72:18</strong> — The  places  of  worship  belong  to GOD; do not call on anyone else beside GOD.</p>
+<p><strong>39:45</strong> — When GOD ALONE is  mentioned, the  hearts  of  those  who  do  not believe in the Hereafter shrink with aversion. But when others are mentioned  beside  Him,  they  become satisfied.*</p>
 </blockquote>
 </section>
 </div>

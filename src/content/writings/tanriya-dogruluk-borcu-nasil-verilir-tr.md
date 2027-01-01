@@ -90,27 +90,45 @@ Belki de burada alıştığım borç ilişkisi tersine çevriliyor. Ben malın s
 
 Önceki <a href="https://berkkoksal.com/tr/writings/tanriyla-yapilan-antlasma-nedir_tr/" target="_blank" rel="noopener noreferrer">TANRI'yla Yapılan Antlaşma Nedir?</a> tefekkürümde bağlılığın yalnız söze indirgenemeyeceğini düşünmüştüm. <a href="https://berkkoksal.com/tr/writings/yalniz-tanriyi-sevmek-tr/" target="_blank" rel="noopener noreferrer">Yalnız TANRI’yı Sevmek</a> yazısında da sevdiğimiz şeylerin kalbimizde nereye yerleştiğini sorgulamıştım. Şimdi aynı soru elimdeki mala dokunuyor: Sevdiğim bir şeyden vazgeçebiliyor muyum? Verirken ne bekliyorum? Ve gerçekten kime veriyorum?
 
-## Özet
-
-> **2:245**
->
-> مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً وَٱللَّهُ يَقْبِضُ وَيَبْسُطُ وَإِلَيْهِ تُرْجَعُونَ
->
-> Who would lend GOD a loan of righteousness, to have it repaid to them multiplied manifold? GOD is the One who provides and withholds, and to Him you will be returned.
->
-> Kim TANRI’ya, kat kat çoğaltılarak geri ödenmek üzere bir doğruluk borcu verir? Rızkı sağlayan da kısıtlayan da TANRI’dır ve siz O’na geri döndürüleceksiniz.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **5:12** — TANRI, İsrailoğullarıyla bir antlaşma yapmıştı ve onların arasından on iki kabile reisi çıkardık. Ve TANRI dedi ki: “İletişim Dualarını (Namazı) gözettiğiniz, zorunlu bağışı (Zekâtı) verdiğiniz, Benim elçilerime inandığınız, onlara saygı gösterdiğiniz ve TANRI’ya bir doğruluk borcu vermeye devam ettiğiniz sürece Ben sizinle beraberim. O zaman günahlarınızı örterim ve sizi akan nehirler bulunan bahçelere kabul ederim. Kim bundan sonra inkâr ederse, gerçekten de doğru yoldan sapmıştır.”
-
-> **57:18** — Şüphesiz, hayırsever erkekler ve kadınlar, TANRI’ya bir iyilik borcu verdiler. Onlar ödüllerini kat kat çoğaltılmış olarak alacaklardır; onlar cömert bir mükâfatı hak ettiler.
-
-> **73:20** — Rabbin, senin gecenin üçte ikisinde veya yarısında ya da üçte birinde tefekkür ettiğini biliyor; ve seninle birlikte inanmış olanlardan bazıları da öyle yapar. Geceyi de gündüzü de TANRI tasarlamıştır ve O, bunu her zaman yapamayacağınızı bilir. O sizi affetmiştir. Bunun yerine, Kuran’dan okuyabildiğiniz kadar okuyun. O, bazılarınızın hasta olabileceğini, kimilerinin TANRI’nın rızıklarının peşinde seyahat ediyor olabileceğini ve diğerlerinin TANRI yolunda çaba sarf ediyor olabileceğini bilir. Ondan okuyabildiğiniz kadar okuyun ve İletişim Dualarını (Namazı) gözetin, zorunlu bağışı (Zekâtı) verin ve TANRI’ya bir doğruluk borcu verin. Nefisleriniz lehine önden yolladığınız her ne iyilik varsa, onu TANRI katında çok daha iyi ve cömertçe ödüllendirilmiş olarak bulacaksınız. Ve TANRI’ya bağışlanma için yalvarın. TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **2:262** — TANRI uğrunda paralarını harcayan ve sonrasında hakaret veya incitmek üzere bağışlarının peşine düşmeyenler; mükâfatlarını Rablerinden alacaklardır; korkacakları hiçbir şeyleri yoktur, üzülmeyecekler de.
-
-> **22:37** — Onların ne etleri ne de kanları TANRI’ya ulaşır. O’na ulaşan sizin doğruluğunuzdur. Onları size boyun eğdirdi ki, size rehberlik ettiği için TANRI’yı yücelterek minnettarlığınızı gösteresiniz. Hayırseverlere müjde ver.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:245</strong></p>
+<p dir="rtl" lang="ar">مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً وَٱللَّهُ يَقْبِضُ وَيَبْسُطُ وَإِلَيْهِ تُرْجَعُونَ</p>
+<p lang="en">Who would lend GOD a loan of righteousness, to have it repaid to them multiplied manifold? GOD is the One who provides and withholds, and to Him you will be returned.</p>
+<p lang="tr">Kim TANRI’ya, kat kat çoğaltılarak geri ödenmek üzere bir doğruluk borcu verir? Rızkı sağlayan da kısıtlayan da TANRI’dır ve siz O’na geri döndürüleceksiniz.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:12</strong> — TANRI, İsrailoğullarıyla bir antlaşma yapmıştı ve onların arasından on iki kabile reisi çıkardık. Ve TANRI dedi ki: “İletişim Dualarını (Namazı) gözettiğiniz, zorunlu bağışı (Zekâtı) verdiğiniz, Benim elçilerime inandığınız, onlara saygı gösterdiğiniz ve TANRI’ya bir doğruluk borcu vermeye devam ettiğiniz sürece Ben sizinle beraberim. O zaman günahlarınızı örterim ve sizi akan nehirler bulunan bahçelere kabul ederim. Kim bundan sonra inkâr ederse, gerçekten de doğru yoldan sapmıştır.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:18</strong> — Şüphesiz, hayırsever erkekler ve kadınlar, TANRI’ya bir iyilik borcu verdiler. Onlar ödüllerini kat kat çoğaltılmış olarak alacaklardır; onlar cömert bir mükâfatı hak ettiler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>73:20</strong> — Rabbin, senin gecenin üçte ikisinde veya yarısında ya da üçte birinde tefekkür ettiğini biliyor; ve seninle birlikte inanmış olanlardan bazıları da öyle yapar. Geceyi de gündüzü de TANRI tasarlamıştır ve O, bunu her zaman yapamayacağınızı bilir. O sizi affetmiştir. Bunun yerine, Kuran’dan okuyabildiğiniz kadar okuyun. O, bazılarınızın hasta olabileceğini, kimilerinin TANRI’nın rızıklarının peşinde seyahat ediyor olabileceğini ve diğerlerinin TANRI yolunda çaba sarf ediyor olabileceğini bilir. Ondan okuyabildiğiniz kadar okuyun ve İletişim Dualarını (Namazı) gözetin, zorunlu bağışı (Zekâtı) verin ve TANRI’ya bir doğruluk borcu verin. Nefisleriniz lehine önden yolladığınız her ne iyilik varsa, onu TANRI katında çok daha iyi ve cömertçe ödüllendirilmiş olarak bulacaksınız. Ve TANRI’ya bağışlanma için yalvarın. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:262</strong> — TANRI uğrunda paralarını harcayan ve sonrasında hakaret veya incitmek üzere bağışlarının peşine düşmeyenler; mükâfatlarını Rablerinden alacaklardır; korkacakları hiçbir şeyleri yoktur, üzülmeyecekler de.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:37</strong> — Onların ne etleri ne de kanları TANRI’ya ulaşır. O’na ulaşan sizin doğruluğunuzdur. Onları size boyun eğdirdi ki, size rehberlik ettiği için TANRI’yı yücelterek minnettarlığınızı gösteresiniz. Hayırseverlere müjde ver.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. TANRI’ya Borç Vermek: İmkansız Görünen Soru
 

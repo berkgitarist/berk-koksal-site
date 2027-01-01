@@ -108,29 +108,50 @@ In my earlier reflection <a href="https://berkkoksal.com/writings/the_steps_of_s
 
 I do not want to write this as a catalogue of names belonging to a condemned side. I want to begin with my own accountability. Judgment belongs to GOD. My task is to take His message seriously, to acknowledge the limits of what I know, and not to escape responsibility for the choices I make.
 
-## Summary
-
-> **58:19**
->
-> ٱسْتَحْوَذَ عَلَيْهِمُ ٱلشَّيْطَٰنُ فَأَنسَىٰهُمْ ذِكْرَ ٱللَّهِ أُو۟لَٰٓئِكَ حِزْبُ ٱلشَّيْطَٰنِ أَلَآ إِنَّ حِزْبَ ٱلشَّيْطَٰنِ هُمُ ٱلْخَٰسِرُونَ
->
-> The devil has possessed them, and has  caused  them  to  disregard GOD’s message. These are the party of the devil. Absolutely, the party of the devil are the losers.
->
-> Şeytan onları ele geçirdi ve TANRI’nın mesajını göz ardı etmelerine yol açtı. Bunlar şeytanın tarafıdır. Kesinlikle şeytanın tarafı kaybedenlerdir.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **58:22** — You will not find people who believe in GOD and the Last Day befriending those who oppose GOD and His messenger, even if they were their parents, or their children, or their siblings, or their tribe. For these, He decrees faith into their hearts, and supports them with inspiration from Him, and admits them into gardens with flowing streams wherein they abide forever. GOD is pleased with them,  and  they  are  pleased  with Him. These are the party of GOD. Most assuredly, GOD’s party are the winners.
-
-> **35:6** — The  devil  is  your  enemy,  so  treat him as an enemy. He only invites his party to be the dwellers of Hell.
-
-> **14:22** — And  the  devil  will  say, after  the judgment had been issued, “GOD has promised you the truthful promise, and I promised you, but I broke my promise. I had no power over you; I simply invited you, and you accepted  my  invitation.  Therefore, do not blame me, and blame only yourselves. My complaining cannot help you, nor can your complaining help me. I have disbelieved in your idolizing  me.  The  transgressors have  incurred  a  painful  retribution.”
-
-> **34:21** — He  never  had  any  power  over  them. But  we  thus  distinguish  those  who believe  in  the  Hereafter  from  those who  are  doubtful  about  it.*  Your Lord is in full control of all things.
-
-> **36:60** — Did  I  not  covenant  with  you,  O Children of Adam, that you shall not worship the devil? That he is your most ardent enemy?
-
-> **36:61** — And  that  you  shall  worship  Me alone? This is the right path.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>58:19</strong></p>
+<p dir="rtl" lang="ar">ٱسْتَحْوَذَ عَلَيْهِمُ ٱلشَّيْطَٰنُ فَأَنسَىٰهُمْ ذِكْرَ ٱللَّهِ أُو۟لَٰٓئِكَ حِزْبُ ٱلشَّيْطَٰنِ أَلَآ إِنَّ حِزْبَ ٱلشَّيْطَٰنِ هُمُ ٱلْخَٰسِرُونَ</p>
+<p lang="en">The devil has possessed them, and has  caused  them  to  disregard GOD’s message. These are the party of the devil. Absolutely, the party of the devil are the losers.</p>
+<p lang="tr">Şeytan onları ele geçirdi ve TANRI’nın mesajını göz ardı etmelerine yol açtı. Bunlar şeytanın tarafıdır. Kesinlikle şeytanın tarafı kaybedenlerdir.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>58:22</strong> — You will not find people who believe in GOD and the Last Day befriending those who oppose GOD and His messenger, even if they were their parents, or their children, or their siblings, or their tribe. For these, He decrees faith into their hearts, and supports them with inspiration from Him, and admits them into gardens with flowing streams wherein they abide forever. GOD is pleased with them,  and  they  are  pleased  with Him. These are the party of GOD. Most assuredly, GOD’s party are the winners.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:6</strong> — The  devil  is  your  enemy,  so  treat him as an enemy. He only invites his party to be the dwellers of Hell.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>14:22</strong> — And  the  devil  will  say, after  the judgment had been issued, “GOD has promised you the truthful promise, and I promised you, but I broke my promise. I had no power over you; I simply invited you, and you accepted  my  invitation.  Therefore, do not blame me, and blame only yourselves. My complaining cannot help you, nor can your complaining help me. I have disbelieved in your idolizing  me.  The  transgressors have  incurred  a  painful  retribution.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>34:21</strong> — He  never  had  any  power  over  them. But  we  thus  distinguish  those  who believe  in  the  Hereafter  from  those who  are  doubtful  about  it.*  Your Lord is in full control of all things.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:60</strong> — Did  I  not  covenant  with  you,  O Children of Adam, that you shall not worship the devil? That he is your most ardent enemy?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:61</strong> — And  that  you  shall  worship  Me alone? This is the right path.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. The Party of the Devil: The Message Is Disregarded First
 

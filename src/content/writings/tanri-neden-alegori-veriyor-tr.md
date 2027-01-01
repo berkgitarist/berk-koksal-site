@@ -73,27 +73,45 @@ Beni bu soruya götüren yalnızca benzetmelerin güzelliği değil. 2:26'nın s
 
 Önceki [Bin Yapay Şahit Aynı Yalanı Söylerse Hakikat Değişir mi?](https://berkkoksal.com/tr/writings/a_thousand_artificial_witnesses_same_lie_tr/) yazımda şahitliğin çoklukla değil doğrulukla ilişkisini, [Liderler ve Takipçileri](https://berkkoksal.com/tr/writings/liderler-ve-takipcileri-seytanin-liderligi-tr/) tefekkürümde insan otoritesinin nasıl birbirine eklenen bir zincire dönüşebildiğini sorgulamıştım. Burada daha temel bir soru var: Bir örneğin anlamını ararken kimin sözüne teslim oluyorum? KURAN'ın verdiği örneği mi dinliyorum, yoksa kendi ön kabulümü onun üzerine mi giydiriyorum?
 
-## Özet
-
-> **2:26**
->
-> ۞ إِنَّ ٱللَّهَ لَا يَسْتَحْىِۦٓ أَن يَضْرِبَ مَثَلًۭا مَّا بَعُوضَةًۭ فَمَا فَوْقَهَا ۚ فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ فَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۖ وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ فَيَقُولُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَـٰذَا مَثَلًۭا ۘ يُضِلُّ بِهِۦ كَثِيرًۭا وَيَهْدِى بِهِۦ كَثِيرًۭا ۚ وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَـٰسِقِينَ
->
-> GOD does not shy away from citing any kind of allegory,* from the tiny mosquito and greater. As for those who believe, they know that it is the truth from their Lord. As for those who disbelieve, they say, "What did GOD mean by such an allegory?" He misleads many thereby, and guides many thereby. But He never misleads thereby except the wicked,
->
-> TANRI küçücük sivrisinekten daha büyüğüne kadar her türlü alegoriden* bahsetmekten çekinmez. İnananlara gelince, bunun Rablerinden gelen bir hakikat olduğunu bilirler. İnkâr edenlere gelince, onlar “TANRI böyle bir alegori ile ne demek istedi?” derler. O, bununla birçoğunu saptırır ve bununla birçoğuna rehberlik eder. Ancak O, asla kötüler dışındakileri bununla yoldan çıkarmaz,
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **2:27** — ki onlar bağlı kalacaklarına söz verdikten sonra TANRI’nın antlaşmasını ihlal eden, TANRI’nın birleştirilmesini emrettiği şeyi koparıp ayıran ve kötülük işleyenlerdir. İşte bunlar kaybedenlerdir.
-
-> **3:7** — O, anlaşılması kolay—kutsal yazının özünü oluşturan—ayetleri de, çok anlamlı veya alegorik ayetleri de içeren bu kutsal yazıyı sana indirdi. Kalplerinde şüphe barındıranlar, karışıklık meydana getirmek ve belirli bir anlamı çekip çıkarmak için çok anlamlı ayetlerin peşine düşerler. Bunların doğru anlamını, TANRI ve bilgide sağlam temelli olan kimselerin dışında hiç kimse bilmez. Onlar derler ki: “Biz buna inanıyoruz—hepsi Rabbimizden gelir.” Sadece akıl sahibi olanlar dikkate alacaklardır.
-
-> **29:41** — TANRI’nın yanında başka sahipler kabul edenlerin alegorisi, örümceğin ve onun evininki gibidir; bütün evlerin en dayanıksızı örümceğin evidir, bir bilselerdi.*
-
-> **29:43** — Biz bu örnekleri insanlar için veriyoruz ve onları bilgili olanlardan başkası takdir etmez.*
-
-> **74:31** — Cehennemin bekçileri olmaları için melekleri görevlendirdik ve onların sayısını (19) tayin ettik ki (1) inkârcıları rahatsız etsin, (2) Hristiyanları ve Yahudileri (bunun göksel bir kutsal yazı olduğuna) ikna etsin, (3) imanlıların imanını güçlendirsin, (4) Hristiyanların, Yahudilerin ve inananların kalplerinden tüm şüphe izlerini gidersin, (5) kalplerinde şüphe barındıranları ve inkârcıları ifşa etsin; onlar şöyle diyecekler: “TANRI bu alegoriyle ne demek istedi?” TANRI böylece irade ettiği kimseyi saptırır ve irade ettiği kimseye rehberlik eder. Rabbinin askerlerini O’ndan başka hiç kimse bilmez. Bu, insanlar için bir hatırlatmadır.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:26</strong></p>
+<p dir="rtl" lang="ar">۞ إِنَّ ٱللَّهَ لَا يَسْتَحْىِۦٓ أَن يَضْرِبَ مَثَلًۭا مَّا بَعُوضَةًۭ فَمَا فَوْقَهَا ۚ فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ فَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۖ وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ فَيَقُولُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَـٰذَا مَثَلًۭا ۘ يُضِلُّ بِهِۦ كَثِيرًۭا وَيَهْدِى بِهِۦ كَثِيرًۭا ۚ وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَـٰسِقِينَ</p>
+<p lang="en">GOD does not shy away from citing any kind of allegory,* from the tiny mosquito and greater. As for those who believe, they know that it is the truth from their Lord. As for those who disbelieve, they say, "What did GOD mean by such an allegory?" He misleads many thereby, and guides many thereby. But He never misleads thereby except the wicked,</p>
+<p lang="tr">TANRI küçücük sivrisinekten daha büyüğüne kadar her türlü alegoriden* bahsetmekten çekinmez. İnananlara gelince, bunun Rablerinden gelen bir hakikat olduğunu bilirler. İnkâr edenlere gelince, onlar “TANRI böyle bir alegori ile ne demek istedi?” derler. O, bununla birçoğunu saptırır ve bununla birçoğuna rehberlik eder. Ancak O, asla kötüler dışındakileri bununla yoldan çıkarmaz,</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:27</strong> — ki onlar bağlı kalacaklarına söz verdikten sonra TANRI’nın antlaşmasını ihlal eden, TANRI’nın birleştirilmesini emrettiği şeyi koparıp ayıran ve kötülük işleyenlerdir. İşte bunlar kaybedenlerdir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:7</strong> — O, anlaşılması kolay—kutsal yazının özünü oluşturan—ayetleri de, çok anlamlı veya alegorik ayetleri de içeren bu kutsal yazıyı sana indirdi. Kalplerinde şüphe barındıranlar, karışıklık meydana getirmek ve belirli bir anlamı çekip çıkarmak için çok anlamlı ayetlerin peşine düşerler. Bunların doğru anlamını, TANRI ve bilgide sağlam temelli olan kimselerin dışında hiç kimse bilmez. Onlar derler ki: “Biz buna inanıyoruz—hepsi Rabbimizden gelir.” Sadece akıl sahibi olanlar dikkate alacaklardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>29:41</strong> — TANRI’nın yanında başka sahipler kabul edenlerin alegorisi, örümceğin ve onun evininki gibidir; bütün evlerin en dayanıksızı örümceğin evidir, bir bilselerdi.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>29:43</strong> — Biz bu örnekleri insanlar için veriyoruz ve onları bilgili olanlardan başkası takdir etmez.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:31</strong> — Cehennemin bekçileri olmaları için melekleri görevlendirdik ve onların sayısını (19) tayin ettik ki (1) inkârcıları rahatsız etsin, (2) Hristiyanları ve Yahudileri (bunun göksel bir kutsal yazı olduğuna) ikna etsin, (3) imanlıların imanını güçlendirsin, (4) Hristiyanların, Yahudilerin ve inananların kalplerinden tüm şüphe izlerini gidersin, (5) kalplerinde şüphe barındıranları ve inkârcıları ifşa etsin; onlar şöyle diyecekler: “TANRI bu alegoriyle ne demek istedi?” TANRI böylece irade ettiği kimseyi saptırır ve irade ettiği kimseye rehberlik eder. Rabbinin askerlerini O’ndan başka hiç kimse bilmez. Bu, insanlar için bir hatırlatmadır.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Sivrisinek Neden Sözün Merkezinde?
 

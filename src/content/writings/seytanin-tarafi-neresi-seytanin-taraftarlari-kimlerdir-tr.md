@@ -103,29 +103,50 @@ Esenlikler. Esenlik üzerinize olsun.
 
 Bu yazıyı başkalarının isimlerini belirlemek için değil, önce kendi yönümü denetlemek için yazıyorum. Çünkü hüküm TANRI'ya aittir; bana düşen, O'nun sözünü ciddiye almak, bilmediğimi bilmek ve seçimlerimin sorumluluğundan kaçmamaktır.
 
-## Özet
-
-> **58:19**
->
-> ٱسْتَحْوَذَ عَلَيْهِمُ ٱلشَّيْطَٰنُ فَأَنسَىٰهُمْ ذِكْرَ ٱللَّهِ أُو۟لَٰٓئِكَ حِزْبُ ٱلشَّيْطَٰنِ أَلَآ إِنَّ حِزْبَ ٱلشَّيْطَٰنِ هُمُ ٱلْخَٰسِرُونَ
->
-> The devil has possessed them, and has  caused  them  to  disregard GOD’s message. These are the party of the devil. Absolutely, the party of the devil are the losers.
->
-> Şeytan onları ele geçirdi ve TANRI’nın mesajını göz ardı etmelerine yol açtı. Bunlar şeytanın tarafıdır. Kesinlikle şeytanın tarafı kaybedenlerdir.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **58:22** — TANRI’ya ve Son Gün’e inanan insanları, TANRI’ya ve elçisine muhalefet edenlere arkadaşlık ederken bulamayacaksın, hatta onlar kendilerinin ebeveynleri veya evlatları veya kardeşleri veya aşiretleri olsalar bile. Bunlar için, O, kalplerinin içine imanı karara bağlar ve O’ndan gelen ilham ile destekler ve onları içinde sonsuza kadar kalacakları, akan nehirler bulunan bahçelere kabul eder. TANRI onlardan hoşnuttur ve onlar da O’ndan hoşnuttur. Bunlar TANRI’nın tarafıdır. Muhakkak ki TANRI’nın tarafı kazananlardır.
-
-> **35:6** — Şeytan sizin düşmanınızdır; bu nedenle ona düşman gibi davranın. O sadece kendi tarafını Cehennem sakinleri olmaya davet eder.
-
-> **14:22** — Ve şeytan, hüküm verildikten sonra, diyecek ki: “TANRI size hak olan vaadi vadetmiştir ben de size vaatte bulundum, fakat ben sözümden döndüm. Sizin üzerinizde hiçbir gücüm yoktu; ben sadece sizi davet ettim ve siz de davetimi kabul ettiniz. Bu nedenle beni suçlamayın ve sadece kendinizi suçlayın. Ne benim şikâyetim size yardımcı olabilir, ne de sizin şikâyetiniz bana yardımcı olabilir. Beni putlaştırmanızı inkâr etmiş bulunuyorum. Haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.”
-
-> **34:21** — Onların üzerinde hiçbir zaman herhangi bir gücü olmadı. Ancak biz böylece Ahirete inananları, onun hakkında şüphe duyanlardan ayırırız.* Senin Rabbin her şeyde tam kontrol durumundadır.
-
-> **36:60** — Ey Âdemoğulları, şeytana tapmayacaksınız diye sizinle antlaşma yapmadım mı? Sizin en azılı düşmanınız odur diye?
-
-> **36:61** — Ve yalnızca Bana tapın diye? Doğru yol budur.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>58:19</strong></p>
+<p dir="rtl" lang="ar">ٱسْتَحْوَذَ عَلَيْهِمُ ٱلشَّيْطَٰنُ فَأَنسَىٰهُمْ ذِكْرَ ٱللَّهِ أُو۟لَٰٓئِكَ حِزْبُ ٱلشَّيْطَٰنِ أَلَآ إِنَّ حِزْبَ ٱلشَّيْطَٰنِ هُمُ ٱلْخَٰسِرُونَ</p>
+<p lang="en">The devil has possessed them, and has  caused  them  to  disregard GOD’s message. These are the party of the devil. Absolutely, the party of the devil are the losers.</p>
+<p lang="tr">Şeytan onları ele geçirdi ve TANRI’nın mesajını göz ardı etmelerine yol açtı. Bunlar şeytanın tarafıdır. Kesinlikle şeytanın tarafı kaybedenlerdir.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>58:22</strong> — TANRI’ya ve Son Gün’e inanan insanları, TANRI’ya ve elçisine muhalefet edenlere arkadaşlık ederken bulamayacaksın, hatta onlar kendilerinin ebeveynleri veya evlatları veya kardeşleri veya aşiretleri olsalar bile. Bunlar için, O, kalplerinin içine imanı karara bağlar ve O’ndan gelen ilham ile destekler ve onları içinde sonsuza kadar kalacakları, akan nehirler bulunan bahçelere kabul eder. TANRI onlardan hoşnuttur ve onlar da O’ndan hoşnuttur. Bunlar TANRI’nın tarafıdır. Muhakkak ki TANRI’nın tarafı kazananlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:6</strong> — Şeytan sizin düşmanınızdır; bu nedenle ona düşman gibi davranın. O sadece kendi tarafını Cehennem sakinleri olmaya davet eder.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>14:22</strong> — Ve şeytan, hüküm verildikten sonra, diyecek ki: “TANRI size hak olan vaadi vadetmiştir ben de size vaatte bulundum, fakat ben sözümden döndüm. Sizin üzerinizde hiçbir gücüm yoktu; ben sadece sizi davet ettim ve siz de davetimi kabul ettiniz. Bu nedenle beni suçlamayın ve sadece kendinizi suçlayın. Ne benim şikâyetim size yardımcı olabilir, ne de sizin şikâyetiniz bana yardımcı olabilir. Beni putlaştırmanızı inkâr etmiş bulunuyorum. Haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>34:21</strong> — Onların üzerinde hiçbir zaman herhangi bir gücü olmadı. Ancak biz böylece Ahirete inananları, onun hakkında şüphe duyanlardan ayırırız.* Senin Rabbin her şeyde tam kontrol durumundadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:60</strong> — Ey Âdemoğulları, şeytana tapmayacaksınız diye sizinle antlaşma yapmadım mı? Sizin en azılı düşmanınız odur diye?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:61</strong> — Ve yalnızca Bana tapın diye? Doğru yol budur.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Şeytanın Tarafı: Önce Mesajın Unutulması
 
@@ -575,29 +596,7 @@ Esenlikler. Esenlik üzerinize olsun.
 
 Bu yazıyı başkalarının isimlerini belirlemek için değil, önce kendi yönümü denetlemek için yazıyorum. Çünkü hüküm TANRI'ya aittir; bana düşen, O'nun sözünü ciddiye almak, bilmediğimi bilmek ve seçimlerimin sorumluluğundan kaçmamaktır.
 
-## Özet
 
-> **58:19**
->
-> ٱسْتَحْوَذَ عَلَيْهِمُ ٱلشَّيْطَٰنُ فَأَنسَىٰهُمْ ذِكْرَ ٱللَّهِ أُو۟لَٰٓئِكَ حِزْبُ ٱلشَّيْطَٰنِ أَلَآ إِنَّ حِزْبَ ٱلشَّيْطَٰنِ هُمُ ٱلْخَٰسِرُونَ
->
-> The devil has possessed them, and has  caused  them  to  disregard GOD’s message. These are the party of the devil. Absolutely, the party of the devil are the losers.
->
-> Şeytan onları ele geçirdi ve TANRI’nın mesajını göz ardı etmelerine yol açtı. Bunlar şeytanın tarafıdır. Kesinlikle şeytanın tarafı kaybedenlerdir.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **58:22** — TANRI’ya ve Son Gün’e inanan insanları, TANRI’ya ve elçisine muhalefet edenlere arkadaşlık ederken bulamayacaksın, hatta onlar kendilerinin ebeveynleri veya evlatları veya kardeşleri veya aşiretleri olsalar bile. Bunlar için, O, kalplerinin içine imanı karara bağlar ve O’ndan gelen ilham ile destekler ve onları içinde sonsuza kadar kalacakları, akan nehirler bulunan bahçelere kabul eder. TANRI onlardan hoşnuttur ve onlar da O’ndan hoşnuttur. Bunlar TANRI’nın tarafıdır. Muhakkak ki TANRI’nın tarafı kazananlardır.
-
-> **35:6** — Şeytan sizin düşmanınızdır; bu nedenle ona düşman gibi davranın. O sadece kendi tarafını Cehennem sakinleri olmaya davet eder.
-
-> **14:22** — Ve şeytan, hüküm verildikten sonra, diyecek ki: “TANRI size hak olan vaadi vadetmiştir ben de size vaatte bulundum, fakat ben sözümden döndüm. Sizin üzerinizde hiçbir gücüm yoktu; ben sadece sizi davet ettim ve siz de davetimi kabul ettiniz. Bu nedenle beni suçlamayın ve sadece kendinizi suçlayın. Ne benim şikâyetim size yardımcı olabilir, ne de sizin şikâyetiniz bana yardımcı olabilir. Beni putlaştırmanızı inkâr etmiş bulunuyorum. Haddi aşanlar acı veren bir azabı üzerlerine çekmişlerdir.”
-
-> **34:21** — Onların üzerinde hiçbir zaman herhangi bir gücü olmadı. Ancak biz böylece Ahirete inananları, onun hakkında şüphe duyanlardan ayırırız.* Senin Rabbin her şeyde tam kontrol durumundadır.
-
-> **36:60** — Ey Âdemoğulları, şeytana tapmayacaksınız diye sizinle antlaşma yapmadım mı? Sizin en azılı düşmanınız odur diye?
-
-> **36:61** — Ve yalnızca Bana tapın diye? Doğru yol budur.
 
 ## 1. Şeytanın Tarafı: Önce Mesajın Unutulması
 

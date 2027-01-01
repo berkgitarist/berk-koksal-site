@@ -80,27 +80,45 @@ I find these questions difficult precisely because they cannot be answered by au
 
 In my earlier reflection, [Who Are ‘Those in Charge Among You’ in 4:59?](https://berkkoksal.com/writings/who-are-those-in-charge-among-you-4-59_en/), I considered the boundary between responsibility and absolute authority. That boundary matters inside a family too. Being a parent gives a relationship profound moral weight. It does not make every parental statement beyond examination. At the same time, questioning a parent is not a license to humiliate them. I want to reflect on the difficult space between these two boundaries.
 
-## Summary
-
-> **17:23**
->
-> وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا
->
-> Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.
->
-> Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **17:24** — And  lower  for  them  the  wings  of humility,  and  kindness,  and  say, “My  Lord,  have  mercy  on  them,  for they have raised me from infancy.”
-
-> **31:15** — If  they  try  to  force  you  to  set  up any idols beside Me, do not obey them. But  continue  to  treat  them  amicably in this world. You shall follow only the  path  of  those  who  have  submitted  to  Me.  Ultimately,  you  all return to Me, then I will inform you of  everything you have done.
-
-> **2:233** — Divorced mothers shall nurse their infants two full years, if the father so wishes. The father shall provide the mother’s food and clothing equitably. No one shall be burdened beyond his ability. No mother shall beharmed on account of her infant, nor shall the father be harmed because of his infant. (If the father dies), his inheritor shall assume these responsibilities. If the infant’s parents mutually agree to part, after due consultation, they commit no error by doing so. You commit no error by hiring nursing mothers, so long as you pay them equitably. You shall observe GOD, and know that GOD is Seer of everything you do.
-
-> **4:135** — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.
-
-> **24:32** — You  shall  encourage  those  of  you who  are  single  to  get  married.  They may  marry  the  righteous  among your  male  and  female  servants,  if they  are  poor.  GOD  will  enrich  them from  His  grace.  GOD  is  Bounteous, Knower.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:23</strong></p>
+<p dir="rtl" lang="ar">وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا</p>
+<p lang="en">Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.</p>
+<p lang="tr">Senin Rabbin, O’ndan başkasına tapmamanızı ve ebeveynlerinize hürmet gösterilmesini hükme bağlamıştır. Onlardan biri ya da her ikisi yaşadığı sürece, onlara asla “Öf” deme (rahatsız edici en ufak bir davranış), onlara bağırma da; onlara dostça davran.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:24</strong> — And  lower  for  them  the  wings  of humility,  and  kindness,  and  say, “My  Lord,  have  mercy  on  them,  for they have raised me from infancy.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>31:15</strong> — If  they  try  to  force  you  to  set  up any idols beside Me, do not obey them. But  continue  to  treat  them  amicably in this world. You shall follow only the  path  of  those  who  have  submitted  to  Me.  Ultimately,  you  all return to Me, then I will inform you of  everything you have done.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:233</strong> — Divorced mothers shall nurse their infants two full years, if the father so wishes. The father shall provide the mother’s food and clothing equitably. No one shall be burdened beyond his ability. No mother shall beharmed on account of her infant, nor shall the father be harmed because of his infant. (If the father dies), his inheritor shall assume these responsibilities. If the infant’s parents mutually agree to part, after due consultation, they commit no error by doing so. You commit no error by hiring nursing mothers, so long as you pay them equitably. You shall observe GOD, and know that GOD is Seer of everything you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>24:32</strong> — You  shall  encourage  those  of  you who  are  single  to  get  married.  They may  marry  the  righteous  among your  male  and  female  servants,  if they  are  poor.  GOD  will  enrich  them from  His  grace.  GOD  is  Bounteous, Knower.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Honoring Parents: Where the Command Begins
 

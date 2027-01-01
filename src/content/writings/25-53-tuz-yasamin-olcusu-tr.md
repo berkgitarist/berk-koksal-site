@@ -19,6 +19,7 @@ tags:
 featured: false
 draft: false
 author: "Berk KÖKSAL"
+reflectionId: "25-53-tuz-yasamin-olcusu"
 ---
 
 # [25:53] Tuz: Denizlerden Hücrelerimize, Yaşamın Ölçüsü ve Şükrün Anlamı
@@ -50,75 +51,156 @@ Bir tutam tuzun hayatımızda ne kadar büyük bir yer tuttuğunu hiç düşünd
 Bu yazıda bilimsel gözlemlerle ayetlerin bildirdiği şeyleri birbirinden ayırarak düşünüyorum. Bilgiyi yaratılışa daha dikkatli bakmak için kullanmak istiyorum; ayetin söylemediği bir şeyi ona söyletmek için değil.
 
 <details class="article-summary">
-<summary>Özet</summary>
+<summary><strong>Özet:</strong></summary>
 <div class="article-summary__content">
-<div class="article-summary__section">
-
-> **25:53**
->
-> وَهُوَ ٱلَّذِى مَرَجَ ٱلْبَحْرَيْنِ هَٰذَا عَذْبٌ فُرَاتٌ وَهَٰذَا مِلْحٌ أُجَاجٌ وَجَعَلَ بَيْنَهُمَا بَرْزَخًا وَحِجْرًا مَّحْجُورًا
->
-> He is the One who merges the two seas;  one  is  fresh  and  palatable, while the other is salty and undrinkable. And He separated them with a formidable,  inviolable  barrier  (evaporation).
->
-> İki denizi birleştiren O’dur; biri tatlı ve içilebilir, diğeri ise tuzlu ve içilemezdir. Ve O, zorlu, çiğnenemez bir bariyer (buharlaşma) ile onları ayırdı.
-
-> **35:12** — İki deniz aynı değildir; biri tatlı ve lezzetlidir, oysa diğeri tuzlu ve içilmezdir. Onların her birinden yumuşak et yersiniz ve takmak için mücevher çıkarırsınız. Ve gemilerin, O’nun rızkını arayarak onların içinde seyrettiklerini görürsün ki minnettar olasınız.
-
-> **27:61** — Kimdir O ki, yeryüzünü yaşanabilir kılan, içinden ırmaklar akıtan, üzerine dağlar yerleştiren ve iki su arasında bir bariyer yaratan? TANRI ile bir başka tanrı mı? Gerçekten de, onların çoğu bilmez.
-
-> **67:30** — De ki: “Ya suyunuz çekilip giderse, size saf suyu kim temin edecek?”
-
-> **55:19** — O, buluştukları yerde iki denizi ayırır.
-
-> **55:20** — Sınırı aşmalarını önlemek için onların arasına bir bariyer konulmuştur.
-
-> **56:68** — İçtiğiniz suya dikkat ettiniz mi?
-
-> **56:69** — Onu bulutlardan siz mi indirdiniz, yoksa biz mi?
-
-> **56:70** — Eğer irade edersek, onu tuzlu yapabiliriz. Müteşekkir olmalısınız.
-
-> **23:18** — Biz gökyüzünden suyu tam ölçüyle indiririz, sonra onu toprağın içinde depolarız. Elbette, onun sızıp gitmesine izin verebiliriz.
-
-> **45:12** — Denizi sizin hizmetinize veren TANRI’dır; öyle ki gemiler onun üzerinde O’nun yasalarına göre dolaşabilsin. Siz böylece O’nun rızıklarını ararsınız ki minnettar olasınız.
-
-> **45:13** — O, göklerdeki ve yeryüzündeki her şeyi sizin hizmetinize verdi; tümü O’ndandır. Bunlar, derinlemesine düşünen insanlar için kanıtlardır.
-
-> **21:30** — İnkârcılar, göğün ve yeryüzünün vaktiyle tek bir katı kütle olduğunu ve bizim onu patlatıp varoluşa çıkardığımızı fark etmiyorlar mı? Ve bütün canlı şeyleri sudan yaptık. İnanacaklar mı?
-
-> **51:20** — Yeryüzü, kesinliğe erişenler için işaretlerle doludur.
-
-> **51:21** — Kendinizde de görebiliyor musunuz?
-
-> **16:78** — TANRI sizi annelerinizin karınlarından hiçbir şey bilmezken çıkardı ve size işitmeyi, görmeyi ve beyni verdi ki minnettar olasınız.
-
-> **25:2** — Göklerin ve yeryüzünün bütün hükümranlığı kendisine ait olan O’dur. O’nun asla bir oğlu olmamıştır, hükümranlıkta herhangi bir ortağı da yoktur. O, her şeyi tam ölçüsünde yarattı; O, her şeyi tam olarak tasarladı.*
-
-> **16:18** — TANRI’nın nimetlerini sayarsanız, onları kuşatmanız mümkün değildir. TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **16:8** — Ve atları, katırları ve eşekleri sizin binmeniz ve konfor için (O yarattı). Dahası, bilmediğiniz şeyleri de O yaratır.
-
-> **16:114** — Bu nedenle, gerçekten yalnızca O’na tapıyorsanız, TANRI’nın rızıklarından helal ve iyi olan her şeyi yiyin ve TANRI’nın nimetlerine karşı minnettar olun.
-
-> **7:31** — Ey Âdemoğulları, mescide gittiğiniz zaman temiz olun ve güzel bir şekilde giyinin. Ve makul bir şekilde yiyin ve için; Şüphesiz O, oburları sevmez.
-
-> **55:7** — O, gökyüzünü inşa etti ve yasayı oluşturdu.
-
-> **55:8** — Yasayı çiğnemeyin.
-
-> **55:9** — Adaleti tesis edin; yasayı ihlal etmeyin.
-
-> **17:36** — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.
-
-> **10:106** — “TANRI’nın yanında sana fayda sağlama ya da sana zarar verme gücüne sahip olmayan şeylere tapma. Eğer yaparsan bir haddi aşan olursun.”
-
-> **10:107** — TANRI sana bir zorluk dokundurursa, O’ndan başka hiç kimse onu dindiremez. Ve O seni nimetlendirdiğinde, hiçbir güç O’nun lütfunu engelleyemez. O, kulları arasından seçtiği kimseye onu ihsan eder. O Bağışlayıcıdır, En Merhametlidir.
-
-> **13:28** — TANRI’yı hatırlamaktan kalpleri sevinç duyan onlardır. Kesinlikle, kalpler TANRI’yı hatırlamaktan sevinç duyar.
-
-> **56:74** — Büyük Rabbinin adını yücelt.
-
-</div>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:53</strong></p>
+<p dir="rtl" lang="ar">وَهُوَ ٱلَّذِى مَرَجَ ٱلْبَحْرَيْنِ هَٰذَا عَذْبٌ فُرَاتٌ وَهَٰذَا مِلْحٌ أُجَاجٌ وَجَعَلَ بَيْنَهُمَا بَرْزَخًا وَحِجْرًا مَّحْجُورًا</p>
+<p lang="en">He is the One who merges the two seas;  one  is  fresh  and  palatable, while the other is salty and undrinkable. And He separated them with a formidable,  inviolable  barrier  (evaporation).</p>
+<p lang="tr">İki denizi birleştiren O’dur; biri tatlı ve içilebilir, diğeri ise tuzlu ve içilemezdir. Ve O, zorlu, çiğnenemez bir bariyer (buharlaşma) ile onları ayırdı.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:12</strong> — İki deniz aynı değildir; biri tatlı ve lezzetlidir, oysa diğeri tuzlu ve içilmezdir. Onların her birinden yumuşak et yersiniz ve takmak için mücevher çıkarırsınız. Ve gemilerin, O’nun rızkını arayarak onların içinde seyrettiklerini görürsün ki minnettar olasınız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:61</strong> — Kimdir O ki, yeryüzünü yaşanabilir kılan, içinden ırmaklar akıtan, üzerine dağlar yerleştiren ve iki su arasında bir bariyer yaratan? TANRI ile bir başka tanrı mı? Gerçekten de, onların çoğu bilmez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:30</strong> — De ki: “Ya suyunuz çekilip giderse, size saf suyu kim temin edecek?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:19</strong> — O, buluştukları yerde iki denizi ayırır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:20</strong> — Sınırı aşmalarını önlemek için onların arasına bir bariyer konulmuştur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:68</strong> — İçtiğiniz suya dikkat ettiniz mi?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:69</strong> — Onu bulutlardan siz mi indirdiniz, yoksa biz mi?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:70</strong> — Eğer irade edersek, onu tuzlu yapabiliriz. Müteşekkir olmalısınız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:18</strong> — Biz gökyüzünden suyu tam ölçüyle indiririz, sonra onu toprağın içinde depolarız. Elbette, onun sızıp gitmesine izin verebiliriz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>45:12</strong> — Denizi sizin hizmetinize veren TANRI’dır; öyle ki gemiler onun üzerinde O’nun yasalarına göre dolaşabilsin. Siz böylece O’nun rızıklarını ararsınız ki minnettar olasınız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>45:13</strong> — O, göklerdeki ve yeryüzündeki her şeyi sizin hizmetinize verdi; tümü O’ndandır. Bunlar, derinlemesine düşünen insanlar için kanıtlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:30</strong> — İnkârcılar, göğün ve yeryüzünün vaktiyle tek bir katı kütle olduğunu ve bizim onu patlatıp varoluşa çıkardığımızı fark etmiyorlar mı? Ve bütün canlı şeyleri sudan yaptık. İnanacaklar mı?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:20</strong> — Yeryüzü, kesinliğe erişenler için işaretlerle doludur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:21</strong> — Kendinizde de görebiliyor musunuz?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:78</strong> — TANRI sizi annelerinizin karınlarından hiçbir şey bilmezken çıkardı ve size işitmeyi, görmeyi ve beyni verdi ki minnettar olasınız.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:2</strong> — Göklerin ve yeryüzünün bütün hükümranlığı kendisine ait olan O’dur. O’nun asla bir oğlu olmamıştır, hükümranlıkta herhangi bir ortağı da yoktur. O, her şeyi tam ölçüsünde yarattı; O, her şeyi tam olarak tasarladı.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:18</strong> — TANRI’nın nimetlerini sayarsanız, onları kuşatmanız mümkün değildir. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:8</strong> — Ve atları, katırları ve eşekleri sizin binmeniz ve konfor için (O yarattı). Dahası, bilmediğiniz şeyleri de O yaratır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:114</strong> — Bu nedenle, gerçekten yalnızca O’na tapıyorsanız, TANRI’nın rızıklarından helal ve iyi olan her şeyi yiyin ve TANRI’nın nimetlerine karşı minnettar olun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:31</strong> — Ey Âdemoğulları, mescide gittiğiniz zaman temiz olun ve güzel bir şekilde giyinin. Ve makul bir şekilde yiyin ve için; Şüphesiz O, oburları sevmez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:7</strong> — O, gökyüzünü inşa etti ve yasayı oluşturdu.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:8</strong> — Yasayı çiğnemeyin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>55:9</strong> — Adaleti tesis edin; yasayı ihlal etmeyin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:106</strong> — “TANRI’nın yanında sana fayda sağlama ya da sana zarar verme gücüne sahip olmayan şeylere tapma. Eğer yaparsan bir haddi aşan olursun.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:107</strong> — TANRI sana bir zorluk dokundurursa, O’ndan başka hiç kimse onu dindiremez. Ve O seni nimetlendirdiğinde, hiçbir güç O’nun lütfunu engelleyemez. O, kulları arasından seçtiği kimseye onu ihsan eder. O Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>13:28</strong> — TANRI’yı hatırlamaktan kalpleri sevinç duyan onlardır. Kesinlikle, kalpler TANRI’yı hatırlamaktan sevinç duyar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>56:74</strong> — Büyük Rabbinin adını yücelt.</p>
+</blockquote>
+</section>
 </div>
 </details>
 

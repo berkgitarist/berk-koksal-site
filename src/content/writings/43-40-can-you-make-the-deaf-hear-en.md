@@ -100,27 +100,61 @@ topics:
 
 **Location:** Mersin
 
-## Summary
-
-> **43:40** — Can  you  make  the  deaf  hear;  can you  make  the  blind  see,  or  those  who are far astray?
-
-> **10:42** — Some  of  them  listen  to  you,  but can  you  make  the  deaf  hear,  even though they cannot understand?
-
-> **27:80** — You  cannot  make  the  dead,  nor  the deaf, hear the call, if they turn away.
-
-> **27:81** — Nor  can  you  guide  the  blind  out  of their  straying.  The  only  ones  who will  hear  you  are  those  who  believe in  our  revelations,  and  decide  to  be submitters.
-
-> **22:46** — Did they not roam the earth, then use their minds to understand, and use their ears to hear? Indeed, the real blindness is not the blindness of the eyes, but the blindness of the hearts inside the chests.
-
-> **80:3** — How  do  you  know?  He  may  purify himself.
-
-> **80:4** — Or  he  may  take  heed,  and  benefit from the message.
-
-> **16:125** — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.
-
-> **88:21** — You  shall  remind,  for  your  mission is to deliver this reminder. 
-
-> **88:22** — You have no power over them. 
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>43:40</strong> — Can  you  make  the  deaf  hear;  can you  make  the  blind  see,  or  those  who are far astray?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:42</strong> — Some  of  them  listen  to  you,  but can  you  make  the  deaf  hear,  even though they cannot understand?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:80</strong> — You  cannot  make  the  dead,  nor  the deaf, hear the call, if they turn away.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:81</strong> — Nor  can  you  guide  the  blind  out  of their  straying.  The  only  ones  who will  hear  you  are  those  who  believe in  our  revelations,  and  decide  to  be submitters.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:46</strong> — Did they not roam the earth, then use their minds to understand, and use their ears to hear? Indeed, the real blindness is not the blindness of the eyes, but the blindness of the hearts inside the chests.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>80:3</strong> — How  do  you  know?  He  may  purify himself.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>80:4</strong> — Or  he  may  take  heed,  and  benefit from the message.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>88:21</strong> — You  shall  remind,  for  your  mission is to deliver this reminder.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>88:22</strong> — You have no power over them.</p>
+</blockquote>
+</section>
+</div>
+</details> 
 
 ## Introduction
 

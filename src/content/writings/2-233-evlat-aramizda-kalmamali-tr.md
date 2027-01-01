@@ -288,6 +288,24 @@ Bu tefekkürde Reşat Halife’nin Yetkilendirilmiş İngilizce Çevirisini ve Y
 <blockquote><p><strong>25:74</strong> — Ve derler ki: “Rabbimiz, eşlerimizi ve evlatlarımızı bizim için bir sevinç kaynağı yap ve bizi doğruların ön saflarında tut.”</p></blockquote>
 </div>
 <div class="article-summary__section">
+<blockquote><p><strong>42:30</strong> — Başınıza gelen herhangi bir kötülük kendi eylemlerinizin bir sonucudur ve O (günahlarınızın) çoğunu görmezden gelir.</p></blockquote>
+</div>
+<div class="article-summary__section">
+<blockquote><p><strong>3:134</strong> — ki onlar hem iyi zamanlarda hem de kötü zamanlarda bağış yapanlardır. Onlar öfkeyi bastıranlardır ve insanları affedenlerdir. TANRI hayırseverleri sever.</p></blockquote>
+</div>
+<div class="article-summary__section">
+<blockquote><p><strong>4:13</strong> — Bunlar TANRI’nın yasalarıdır. Kim TANRI’ya ve elçisine itaat ederse, O onları içinde sonsuza dek kalacakları, akan nehirler bulunan bahçelere kabul edecektir. Bu en büyük zaferdir.</p></blockquote>
+</div>
+<div class="article-summary__section">
+<blockquote><p><strong>4:14</strong> — TANRI’ya ve elçisine itaatsizlik eden ve O’nun yasalarını çiğneyen kimseye gelince, O, onu içinde ebediyen kalacağı Cehenneme kabul edecektir. O, utanç verici bir azabı üzerine çekmiştir.</p></blockquote>
+</div>
+<div class="article-summary__section">
+<blockquote><p><strong>41:46</strong> — Kim doğruluğa çalışırsa, bunu kendi iyiliği için yapar ve kim kötülüğe çalışırsa, bunu kendi zararına yapar. Senin Rabbin insanlara karşı asla adaletsiz değildir.</p></blockquote>
+</div>
+<div class="article-summary__section">
+<blockquote><p><strong>76:3</strong> — Ona iki yolu da gösterdik, sonra o, ya minnettardır ya da nankör.</p></blockquote>
+</div>
+<div class="article-summary__section">
 <blockquote><p><strong>2:32</strong> — Onlar, “Sana yücelik olsun. Senin bize öğrettiğinden başka bizim hiçbir bilgimiz yok. Sen Her Şeyi Bilensin, En Bilgesin.” dediler.</p></blockquote>
 </div>
 </div>

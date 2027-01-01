@@ -87,123 +87,123 @@ The purpose of this reflection is to examine what bearing witness to GOD's onene
 <blockquote>
 <p><strong>5:48</strong></p>
 <p lang="ar" dir="rtl">وَأَنزَلۡنَآ إِلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ مُصَدِّقٗا لِّمَا بَيۡنَ يَدَيۡهِ مِنَ ٱلۡكِتَٰبِ وَمُهَيۡمِنًا عَلَيۡهِۖ فَٱحۡكُم بَيۡنَهُم بِمَآ أَنزَلَ ٱللَّهُۖ وَلَا تَتَّبِعۡ أَهۡوَآءَهُمۡ عَمَّا جَآءَكَ مِنَ ٱلۡحَقِّۚ لِكُلّٖ جَعَلۡنَا مِنكُمۡ شِرۡعَةٗ وَمِنۡهَاجٗاۚ وَلَوۡ شَآءَ ٱللَّهُ لَجَعَلَكُمۡ أُمَّةٗ وَٰحِدَةٗ وَلَٰكِن لِّيَبۡلُوَكُمۡ فِي مَآ ءَاتَىٰكُمۡۖ فَٱسۡتَبِقُواْ ٱلۡخَيۡرَٰتِۚ إِلَى ٱللَّهِ مَرۡجِعُكُمۡ جَمِيعٗا فَيُنَبِّئُكُم بِمَا كُنتُمۡ فِيهِ تَخۡتَلِفُونَ</p>
-<p><em>Then we revealed to you this scripture, truthfully, confirming previous scriptures, and superseding them. You shall rule among them in accordance with GOD's revelations, and do not follow their wishes if they differ from the truth that came to you. For each of you, we have decreed laws and different rites. Had GOD willed, He could have made you one congregation. But He thus puts you to the test through the revelations He has given each of you. You shall compete in righteousness. To GOD is your final destiny—all of you—then He will inform you of everything you had disputed.</em></p>
-<p>Sonra sana, önceki kutsal yazıları doğrulayan ve onların yerini alan bu kutsal yazıyı doğru bir şekilde vahyettik. Onların arasında TANRI’nın vahiylerine uygun olarak hükmet ve eğer arzuları sana gelen hakikatten farklıysa onlara uyma. Her biriniz için yasalar ve farklı ritüeller hükme bağladık. TANRI irade etmiş olsaydı sizi tek bir cemaat yapabilirdi. Ancak O böylece her birinize verdiği vahiylerle sizi teste tabi tutuyor. Siz doğrulukta yarışın. Son varışınız—hepinizin—TANRI’yadır sonra O, ihtilafa düşmüş olduğunuz her şeyi size haber verecektir.</p>
+<p lang="en"><em>Then we revealed to you this scripture, truthfully, confirming previous scriptures, and superseding them. You shall rule among them in accordance with GOD's revelations, and do not follow their wishes if they differ from the truth that came to you. For each of you, we have decreed laws and different rites. Had GOD willed, He could have made you one congregation. But He thus puts you to the test through the revelations He has given each of you. You shall compete in righteousness. To GOD is your final destiny—all of you—then He will inform you of everything you had disputed.</em></p>
+<p lang="tr">Sonra sana, önceki kutsal yazıları doğrulayan ve onların yerini alan bu kutsal yazıyı doğru bir şekilde vahyettik. Onların arasında TANRI’nın vahiylerine uygun olarak hükmet ve eğer arzuları sana gelen hakikatten farklıysa onlara uyma. Her biriniz için yasalar ve farklı ritüeller hükme bağladık. TANRI irade etmiş olsaydı sizi tek bir cemaat yapabilirdi. Ancak O böylece her birinize verdiği vahiylerle sizi teste tabi tutuyor. Siz doğrulukta yarışın. Son varışınız—hepinizin—TANRI’yadır sonra O, ihtilafa düşmüş olduğunuz her şeyi size haber verecektir.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>2. When My Wishes Stand in Front of Truth</h3>
 <blockquote>
-<p><strong>5:49</strong> — Aralarında TANRI’nın sana olan vahiylerine göre hükmet. Onların arzularına uyma ve sakın TANRI’nın sana olan vahiylerinin bir kısmından seni çevirmesinler. Eğer yüz çevirirlerse, o zaman bil ki TANRI, onları bazı günahları sebebiyle cezalandırmayı irade etmektedir. Gerçekten de, insanların çoğu kötüdür.</p>
+<p><strong>5:49</strong> — You  shall  rule  among  them  in  accordance  with  GOD’s  revelations  to you.  Do  not  follow  their  wishes,  and beware  lest  they  divert  you  from some of GOD’s revelations to you. If they  turn  away,  then  know  that  GOD wills  to  punish  them  for  some  of their  sins.  Indeed,  many  people  are wicked.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>3. Refusing to Defend Betrayal: Where Does Loyalty Belong?</h3>
 <blockquote>
-<p><strong>4:105</strong> — TANRI’nın sana gösterdiğine uygun olarak insanlar arasında hüküm vermen için biz sana kutsal yazıyı doğru bir şekilde indirdik. Hainlerden yana olma.</p>
+<p><strong>4:105</strong> — We  have  sent  down  to  you  the  scripture,  truthfully,  in  order  to  judge among  the  people  in  accordance with  what  GOD  has  shown you.  You shall not side with the betrayers.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>4. Can Justice Survive When Trust Is Not Returned?</h3>
 <blockquote>
-<p><strong>4:58</strong> — TANRI size, insanların size emanet ettiği her şeyi geri vermenizi emreder. Eğer insanlar arasında hüküm verirseniz, adil bir şekilde hüküm vereceksiniz. Gerçekten de en iyi aydınlatma, TANRI’nın size önerdiğidir. TANRI İşitendir, Görendir.</p>
+<p><strong>4:58</strong> — GOD  commands  you  to  give  back anything  the  people  have  entrusted to  you.  If  you  judge  among  the  people,  you  shall  judge  equitably.  The best  enlightenment  indeed  is  what GOD  recommends  for  you.  GOD  is Hearer, Seer.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>5. Can I Testify Against My Own Interests?</h3>
 <blockquote>
-<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>6. The Rights of Someone I Dislike Are Still Rights</h3>
 <blockquote>
-<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>7. Withholding Judgment When I Do Not Know</h3>
 <blockquote>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>8. Before Turning a Report into a Verdict</h3>
 <blockquote>
-<p><strong>49:6</strong> — Ey inananlar, eğer kötü bir kişi size herhangi bir haber getirirse öncelikle araştırın, yoksa cahillikten bazı insanlara adaletsizlik yaparsınız, sonra da yaptığınız şey için üzgün ve pişman olursunuz.</p>
+<p><strong>49:6</strong> — O you who believe, if a wicked person brings any news to you, you shall first investigate, lest you commit injustice towards some people, out of ignorance, then become sorry and remorseful for what you have done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>9. Truthful Speech Is Already Part of Judgment</h3>
 <blockquote>
-<p><strong>2:42</strong> — Bilerek, hakikate yalan karıştırmayın ve hakikati gizlemeyin.</p>
-<p><strong>33:70</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve sadece doğru söz söyleyin.</p>
+<p><strong>2:42</strong> — Do  not  confound  the  truth  with falsehood,  nor  shall  you  conceal  the truth, knowingly.</p>
+<p><strong>33:70</strong> — O  you  who  believe,  reverence  GOD and  utter  only  the  correct  utterances.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>10. The Word Is Complete; My Understanding Is Not</h3>
 <blockquote>
-<p><strong>6:114</strong> — O size bu kitabı tamamen detaylı olarak vahyetmişken, yasa kaynağı olarak TANRI’dan başkasını mı arayayım?* Kutsal yazıyı almış olanlar onun Rabbinden doğru bir şekilde vahyedilmiş olduğunu tanırlar. Hiçbir şüphe barındırma.</p>
-<p><strong>6:115</strong> — Rabbinin sözleri hakikat ve adalet bakımından tamdır.* Hiçbir şey O’nun kelimelerini yürürlükten kaldıramaz. O İşitendir, Her Şeyi Bilendir.</p>
+<p><strong>6:114</strong> — Shall I seek other than GOD as a source of law, when He has revealed to you this book fully detailed?* Those who received the scripture recognize that it has been revealed from  your  Lord,  truthfully.  You shall not harbor any doubt.</p>
+<p><strong>6:115</strong> — The  word  of  your  Lord  is  complete,* in truth and justice. Nothing shall abrogate His words. He is the Hearer, the Omniscient.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>11. Fear of People and the Cheap Price</h3>
 <blockquote>
-<p><strong>5:44</strong> — Biz rehberlik ve ışık içeren Tevrat’ı* indirdik. Yahudi peygamberler, ayrıca hahamlar ve rahipler de TANRI’nın kutsal yazısında kendilerine emredildiği ve bizzat şahitlik ettikleri üzere onunla hükmederlerdi. Öyleyse, insanlara derin saygı duymayın; bunun yerine Bana derin saygı duyun. Ve vahiylerimi değmeyen bir fiyata satmayın. TANRI’nın vahiylerine uygun olarak hükmetmeyenler inkârcılardır.</p>
+<p><strong>5:44</strong> — We  have  sent  down  the  Torah,* containing  guidance  and  light.  Ruling  in  accordance  with  it  were  the Jewish  prophets,  as  well  as  the  rabbis  and  the  priests,  as  dictated  to them  in  GOD’s  scripture,  and  as  witnessed  by  them.  Therefore,  do  not reverence  human  beings;  you  shall reverence  Me  instead.  And  do  not trade  away  My  revelations  for  a cheap  price.  Those  who  do  not  rule in  accordance  with  GOD’s  revelations are the disbelievers.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>12. Different Communities and the Question of Final Authority</h3>
 <blockquote>
-<p><strong>5:47</strong> — İncil halkı, TANRI’nın ondaki vahiylerine uygun olarak hükmetmeli. TANRI’nın vahiylerine uygun olarak hükmetmeyenler kötü kimselerdir.</p>
+<p><strong>5:47</strong> — The  people  of  the  Gospel  shall  rule in  accordance  with  GOD’s  revelations  therein.  Those  who  do  not  rule in  accordance  with  GOD’s  revelations are the wicked.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>13. Proportion, a Right Forgone, and the Place of Forgiveness</h3>
 <blockquote>
-<p><strong>5:45</strong> — Ve onun içinde onlara şunu hükme bağladık ki: cana can, göze göz, buruna burun, kulağa kulak, dişe diş ve herhangi bir yaralanma için denk bir yaralanma. Eğer biri, kendi hakkından bağış olarak vazgeçerse, bu, onun günahlarına kefaret olacaktır. TANRI’nın vahiylerine göre hükmetmeyenler haksız olanlardır.</p>
-<p><strong>42:40</strong> — Her ne kadar bir haksızlığın adil karşılığı denk bir ceza olsa da, affedenler ve doğruluğu sürdürenler TANRI tarafından ödüllendirilirler. O haksız olanları sevmez.</p>
+<p><strong>5:45</strong> — And  we  decreed  for  them  in  it  that: the  life  for  the  life,  the  eye  for  the eye, the nose for the nose, the ear for the  ear,  the  tooth  for  the  tooth,  and an  equivalent  injury  for  any  injury.  If one  forfeits  what  is  due  to  him  as  a charity,  it  will  atone  for  his  sins. Those  who  do  not  rule  in  accordance  with  GOD’s  revelations  are  the unjust.</p>
+<p><strong>42:40</strong> — Although  the  just  requital  for  an injustice  is  an  equivalent  retribution,  those  who  pardon  and  maintain  righteousness  are  rewarded  by GOD. He does not love the unjust.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>14. Just Judgment, Separate Responsibility, and the Final Return</h3>
 <blockquote>
-<p><strong>42:15</strong> — İşte bunu vaaz et ve emrolunduğun şeyi kararlılıkla sürdür ve onların arzularına uyma. Ve ilan et: “Ben TANRI tarafından indirilmiş bütün kutsal yazılara inanıyorum. Aranızda adil bir şekilde hüküm vermekle emrolundum. TANRI bizim de Rabbimiz sizin de Rabbinizdir. Bizim eylemlerimiz bize ve sizin eylemleriniz size. Bizimle sizin aranızda hiçbir tartışma yoktur. TANRI hepimizi bir araya toplayacaktır; nihai varış O’nadır.”</p>
+<p><strong>42:15</strong> — This  is  what  you  shall  preach,  and steadfastly  maintain  what  you  are commanded  to  do,  and  do  not  follow  their  wishes.  And  proclaim:  “I believe  in  all  the  scriptures  sent down  by  GOD.  I  was  commanded  to judge  among  you  equitably.  GOD  is our  Lord  and  your  Lord.  We  have our  deeds  and  you  have  your  deeds. There  is  no  argument  between  us and  you.  GOD  will  gather  us  all together;  to  Him  is  the  ultimate  destiny.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>15. Defending Justice While Ignoring Corruption</h3>
 <blockquote>
-<p><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
-<p><strong>2:188</strong> — Birbirinizin parasını gayrimeşru şekilde almayın; bilerek gayrimeşru şekilde haklarının bir kısmından başkalarını yoksun bırakmak için yetkililere rüşvet vermeyin.</p>
+<p><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
+<p><strong>2:188</strong> — You  shall  not  take  each  others’ money illicitly, nor shall you bribe the officials to deprive others of some of their rights illicitly, while you know.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>16. Complete Measure and Complete Testimony</h3>
 <blockquote>
-<p><strong>6:152</strong> — Onlar olgunluğa erişene kadar, en doğru yöntemin dışında, yetimlerin parasına dokunmayın. Ticaret yaptığınızda, adil bir şekilde tam ağırlığında ve tam ölçüsünde verin. Biz hiçbir nefse imkânlarının ötesinde yük yüklemeyiz. Şahitlik ettiğinizde, akrabalarınıza karşı bile olsa kesinlikle adil olun. TANRI ile olan antlaşmanızı yerine getirin. Bunlar O’nun size buyruklarıdır ki dikkate alasınız.</p>
+<p><strong>6:152</strong> — You  shall  not  touch  the  orphans’ money  except  in  the  most  righteous manner,  until  they  reach  maturity. You shall give full weight and full measure  when  you  trade,  equitably. We  do  not  burden  any  soul  beyond its  means.  You  shall  be  absolutely just  when  you  bear  witness,  even against  your  relatives.  You  shall  fulfill your covenant with GOD. These are  His  commandments  to  you,  that you may take heed.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>17. Listening Does Not Weaken Judgment</h3>
 <blockquote>
-<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>18. Human Responsibility Without Human Lords</h3>
 <blockquote>
-<p><strong>4:59</strong> — Ey inananlar, TANRI’ya itaat edin ve elçiye ve aranızdan sorumlulara itaat edin. Herhangi bir meselede ihtilafa düşerseniz, onu TANRI’ya ve elçiye havale edin, eğer TANRI’ya ve Son Gün’e gerçekten inanıyorsanız. Bu sizin için daha iyidir ve size en iyi çözümü sağlar.</p>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
-<p><strong>49:1</strong> — Ey inananlar, kendi görüşünüzü TANRI’nın ve elçisininkinin üzerine geçirmeyin. TANRI’ya derin saygı duyun. TANRI İşitendir, Her Şeyi Bilendir.</p>
+<p><strong>4:59</strong> — O  you  who  believe,  you  shall  obey GOD,  and  you  shall  obey  the  messenger,  and  those  in  charge  among you.  If  you  dispute  in  any  matter, you  shall  refer  it  to  GOD  and  the messenger,  if  you do  believe  in  GOD and  the  Last  Day.  This  is  better  for you,  and  provides  you  with  the  best solution.</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+<p><strong>49:1</strong> — O you who believe, do not place your opinion above that of GOD and His messenger. You shall reverence GOD. GOD is Hearer, Omniscient.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <h3>19. The Final Word on Testimony: Justice, Knowledge, and Submission</h3>
 <blockquote>
-<p><strong>3:18</strong> — TANRI şahitlik eder ki O’ndan başka tanrı yoktur, melekler ve bilgi sahibi olanlar da böyle şahitlik ederler. Doğru ve adil bir şekilde O, mutlak tanrıdır; O’ndan başka tanrı yoktur, Kudretlidir, En Bilgedir.</p>
-<p><strong>21:112</strong> — De ki: “Rabbim, Senin hükmün mutlak adalettir. Bizim Rabbimiz En Lütufkârdır; sizin iddialarınız karşısında yalnızca O’nun yardımına başvurulur.”</p>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+<p><strong>21:112</strong> — Say,  “My  Lord,  Your  judgment  is the  absolute  justice.  Our  Lord  is  the Most Gracious; only His help is sought in the face of your claims.”</p>
 </blockquote>
 </section>
 </div>

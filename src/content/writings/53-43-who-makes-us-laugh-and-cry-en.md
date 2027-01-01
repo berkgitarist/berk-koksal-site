@@ -93,21 +93,24 @@ So the question is not simply whether I laugh or cry. **Why I laugh, why I cry, 
 
 In earlier reflections I considered trust in GOD, true wealth, appreciation, and reverence. 53:43 gathers all of these again in one of the most intimate regions of human life. Laughter and tears are among the moments in which a human being is least able to hide what is moving within.
 
-## Summary
-
-> **53:43**
-> وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ
-> He is the One who makes you laugh or cry.
-> Sizi güldüren ya da ağlatan O’dur.
-
-
-> **53:42** — To your Lord is the final destiny.
->
-> **53:44** — He is the One who controls death and life.
->
-> **53:48** — He is the One who makes you rich or poor.
->
-> **53:49** — He is the Lord of the galaxies.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:43</strong></p><p dir="rtl" lang="ar">وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ</p><p lang="en">He is the One who makes you laugh or cry.</p><p lang="tr">Sizi güldüren ya da ağlatan O’dur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:42</strong> — To your Lord is the final destiny.</p>
+<p><strong>53:44</strong> — He is the One who controls death and life.</p>
+<p><strong>53:48</strong> — He is the One who makes you rich or poor.</p>
+<p><strong>53:49</strong> — He is the Lord of the galaxies.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Who Makes Us Laugh and Cry?
 

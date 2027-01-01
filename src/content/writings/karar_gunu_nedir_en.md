@@ -148,160 +148,160 @@ I do not want a study of divine judgment to become an excuse for judging other p
 <blockquote>
 <p><strong>77:13</strong></p>
 <p lang="ar" dir="rtl">لِيَوْمِ ٱلْفَصْلِ</p>
-<p><em>The Day of Decision.</em></p>
-<p>Karar Günü’dür.</p>
+<p lang="en"><em>The Day of Decision.</em></p>
+<p lang="tr">Karar Günü’dür.</p>
 <p><small>Kaynak / Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a></small></p>
-<p><strong>77:12</strong> — İşte bu, belirlenmiş gündür.</p>
-<p><strong>77:14</strong> — Ne Karar Günü ama!</p>
+<p><strong>77:12</strong> — That is the appointed day.</p>
+<p><strong>77:14</strong> — What a Day of Decision!</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:7</strong> — Vadedilen şey gerçekleşecektir.</p>
-<p><strong>77:8</strong> — Böylelikle, yıldızlar söndürüldüğünde.</p>
-<p><strong>77:9</strong> — Gökyüzü açıldığında.</p>
-<p><strong>77:10</strong> — Dağlar infilak ettirildiğinde.</p>
-<p><strong>77:11</strong> — Elçiler toplandığında.</p>
-<p><strong>78:17</strong> — Karar Günü belirlenmiştir.</p>
+<p><strong>77:7</strong> — What  is  promised  will  come  to pass.</p>
+<p><strong>77:8</strong> — Thus, when the stars are put out.</p>
+<p><strong>77:9</strong> — The sky is opened up.</p>
+<p><strong>77:10</strong> — The mountains are blown up.</p>
+<p><strong>77:11</strong> — The messengers are summoned.</p>
+<p><strong>78:17</strong> — The Day of Decision is appointed.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:38</strong> — Bu, Karar Günü’dür. Sizi de önceki nesilleri de topladık.</p>
-<p><strong>78:18</strong> — Sur üflendiği ve sizin yığınlar hâlinde geldiğiniz gün.</p>
-<p><strong>18:47</strong> — Dağları ortadan kaldıracağımız o gün gelecek ve sen yeryüzünü çorak hâlde göreceksin. Onların tek birini dahi bırakmaksızın hepsini toplayacağız.</p>
+<p><strong>77:38</strong> — This is the Day of Decision. We have summoned you and the previous generations.</p>
+<p><strong>78:18</strong> — The  day  the  horn  is  blown,  and  you come in throngs.</p>
+<p><strong>18:47</strong> — The day will come when we wipe out the mountains, and you will see the earth barren. We will summon them all, not leaving out a single one of them.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>1:4</strong> — Yargı Günü’nün Sahibi.</p>
-<p><strong>82:15</strong> — Yargı Günü’nde onu üzerlerine çekeceklerdir.</p>
-<p><strong>82:17</strong> — Dehşet vericidir Yargı Günü.</p>
-<p><strong>82:18</strong> — Ne gün ama; Yargı Günü!</p>
-<p><strong>82:19</strong> — Bu, hiçbir nefsin bir başka nefse yardım edemediği gündür ve o gün tüm kararlar TANRI’ya ait olacaktır.</p>
-<p><strong>21:47</strong> — Biz Diriliş Günü’nde adalet terazileri kuracağız. Hiçbir nefis en ufak haksızlığa uğramayacaktır. Bir hardal çekirdeğinin değeri bile hesaba katılacak. Biz en etkin hesap görenleriz.</p>
+<p><strong>1:4</strong> — Master of the Day of Judgment.</p>
+<p><strong>82:15</strong> — Will incur it on the Day of Judgment.</p>
+<p><strong>82:17</strong> — Awesome is the Day of Judgment.</p>
+<p><strong>82:18</strong> — What a day; the Day of Judgment!</p>
+<p><strong>82:19</strong> — That is the day when no soul can help another soul, and all decisions, on that day, will belong to GOD.</p>
+<p><strong>21:47</strong> — We will establish the scales of justice on the Day of Resurrection.  No  soul  will  suffer  the  least  injustice. Even  the  equivalent  of  a  mustard seed  will  be  accounted  for.  We  are the most efficient reckoners.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:68</strong> — Sur üflenecek, bunun üzerine TANRI tarafından esirgenenler hariç göklerde ve yeryüzünde bulunan herkes baygın düşecek. Sonra o bir kez daha üflenecek, bunun üzerine hepsi bakınır hâlde kalkacaklar.*</p>
-<p><strong>36:51</strong> — Sur üflenecek, bunun üzerine onlar kabirden kalkıp Rablerine gidecekler.</p>
-<p><strong>36:52</strong> — Diyecekler ki: “Yazıklar olsun bize. Bizi ölümümüzden kim diriltti? Bu, En Lütufkârın vadetmiş olduğu şeydir. Elçiler haklıydı.”</p>
-<p><strong>36:53</strong> — Tek gereken, tek bir darbe; bunun üzerine onlar huzurumuzda toplanırlar.</p>
+<p><strong>39:68</strong> — The  horn  will  be  blown,  whereupon everyone  in  the  heavens  and  the earth  will  be  struck  unconscious,  except  those  who  will  be  spared  by GOD.  Then  it  will  be  blown  another time,  whereupon  they  will  all  rise up, looking.*</p>
+<p><strong>36:51</strong> — The horn will be blown, whereupon they will rise from the grave and go to their Lord.</p>
+<p><strong>36:52</strong> — They will say, “Woe to us. Who resurrected us from our death? This is what the Most Gracious has promised. The messengers were right.”</p>
+<p><strong>36:53</strong> — All it will take is one blow, whereupon they are summoned before us.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>53:38</strong> — Hiçbir nefis başka bir nefsin günahlarını taşımaz.</p>
-<p><strong>53:39</strong> — Her insan kendi işlerinden sorumludur.</p>
-<p><strong>53:40</strong> — Ve herkesin işleri gösterilecektir.</p>
-<p><strong>53:41</strong> — Sonra böylesi işler için onlara karşılığı tam olarak ödenecektir.</p>
-<p><strong>53:42</strong> — Son varış Rabbinedir.</p>
-<p><strong>35:18</strong> — Hiçbir nefis, bir başka nefsin günahlarını yüklenemez. Eğer günahlarla yüklenmiş bir nefis, kendi yükünün bir kısmını yüklenmesi için bir başkasına yalvarsa, hiçbir başka nefis ondan herhangi bir kısmı taşıyamaz, akraba olsalar bile. Senin uyarılarına kulak veren yegâne insanlar, mahremiyetlerinde yalnızken dahi Rablerine derin saygı duyanlar ve İletişim Dualarını (Namazı) gözetenlerdir. Kim nefsini arındırırsa bunu kendi iyiliği için yapar. Son varış TANRI’yadır.</p>
+<p><strong>53:38</strong> — No soul bears the sins of another soul.</p>
+<p><strong>53:39</strong> — Every human being is responsible for his own works.</p>
+<p><strong>53:40</strong> — And  everyone’s  works  will  be shown.</p>
+<p><strong>53:41</strong> — Then they will be paid fully for such works.</p>
+<p><strong>53:42</strong> — To your Lord is the final destiny.</p>
+<p><strong>35:18</strong> — No soul can carry the sins of another soul. If a soul that is loaded with sins implores another to bear part of its load, no other soul can carry any part of it, even if they were related. The only people to heed your warnings are those who reverence their Lord, even when alone in their privacy, and observe the Contact Prayers (Salat). Whoever purifies his soul, does so for his own good. To GOD is the final destiny.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>82:10</strong> — Etrafınızda (görünmez) muhafızlar olduğu gerçeğine karşı gaflettesiniz.</p>
-<p><strong>82:11</strong> — Onlar güvenilir kaydedicilerdir.</p>
-<p><strong>82:12</strong> — Yaptığınız her şeyi kaydederler.</p>
-<p><strong>18:49</strong> — Kayıt gösterilecek ve suçluları onun içeriğinden korkar hâlde göreceksin. Diyecekler ki: “Yazıklar olsun bize. Bu defter nasıl oluyor da küçük ya da büyük hiçbir şeyi saymadan bırakmıyor?” Yapmış oldukları her şeyi ortaya konmuş bulacaklar. Rabbin hiç kimseye karşı asla adaletsiz değildir.</p>
-<p><strong>45:29</strong> — Bu, bizim kaydımızdır; sizin hakkınızda hakikati söyler. Biz yaptığınız her şeyi kaydediyorduk.</p>
+<p><strong>82:10</strong> — Oblivious to the fact that there are (invisible) keepers around you.</p>
+<p><strong>82:11</strong> — They are honest recorders.</p>
+<p><strong>82:12</strong> — They record everything you do.</p>
+<p><strong>18:49</strong> — The record will be shown, and you will see the guilty fearful of its contents. They will say, “Woe to us. How come this book leaves nothing, small or large, without counting it?” They will find everything they had done brought forth. Your Lord is never unjust towards anyone.</p>
+<p><strong>45:29</strong> — This  is  our  record;  it  utters  the  truth about you. We have been recording everything you did.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:69</strong> — Sonra yeryüzü Rabbinin ışığıyla parlayacaktır. Kayıt ilan edilecektir ve peygamberler ile şahitler öne çıkarılacaktır. Sonra herkes en ufak bir haksızlık olmaksızın adil bir şekilde yargılanacaktır.</p>
-<p><strong>50:21</strong> — Her nefis bir güdücü ve şahit ile gelir.</p>
-<p><strong>50:18</strong> — O, uyanık bir şahit olmadan bir tek söz bile söylemez.</p>
-<p><strong>24:24</strong> — Kendi dilleri, elleri ve ayaklarının, onların yapmış oldukları her şeye şahitlik edeceği o gün gelecek.</p>
+<p><strong>39:69</strong> — Then  the  earth  will  shine  with  the light  of  its  Lord.  The  record  will  be proclaimed,  and  the  prophets  and the  witnesses  will  be  brought  forth. Everyone  will  then  be  judged  equitably, without the least injustice.</p>
+<p><strong>50:21</strong> — Every soul comes with a herder and a witness.</p>
+<p><strong>50:18</strong> — Not  an  utterance  does  he  utter without an alert witness.</p>
+<p><strong>24:24</strong> — The  day  will  come  when  their  own tongues,  hands,  and  feet  will  bear witness to everything they had done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>4:40</strong> — TANRI bir atom ağırlığı kadar dahi haksızlık yapmaz. Aksine O, doğru iş için ödülü katlayarak çoğaltır ve O’ndan büyük bir mükâfat bahşeder.</p>
-<p><strong>99:7</strong> — Kim bir atom ağırlığı kadar iyilik yaparsa onu görecektir.</p>
-<p><strong>99:8</strong> — Ve kim bir atom ağırlığı kadar kötülük yaparsa onu görecektir.</p>
+<p><strong>4:40</strong> — GOD does not inflict an atom’s weight of injustice. On the contrary, He multiplies the reward manifold for the righteous work, and grants from Him a great recompense.</p>
+<p><strong>99:7</strong> — Whoever does an atom’s weight of good will see it.</p>
+<p><strong>99:8</strong> — And whoever does an atom’s  weight of evil will see it.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>83:1</strong> — Yazıklar olsun hilekârlara.</p>
-<p><strong>83:2</strong> — İnsanlardan alırken tam ölçüsüyle talep ederler.</p>
-<p><strong>83:3</strong> — Ancak ölçüleri veya ağırlıkları onlara verirken, onlar hile yaparlar.</p>
-<p><strong>83:4</strong> — Onlar diriltileceklerini bilmiyorlar mı?</p>
-<p><strong>83:5</strong> — Muazzam bir günde?</p>
-<p><strong>83:6</strong> — İşte o gün, bütün insanlar kâinatın Rabbinin huzurunda duracak.</p>
-<p><strong>55:9</strong> — Adaleti tesis edin; yasayı ihlal etmeyin.</p>
+<p><strong>83:1</strong> — Woe to the cheaters.</p>
+<p><strong>83:2</strong> — Who  demand  full  measure  when receiving from the people.</p>
+<p><strong>83:3</strong> — But when giving them the measures or weights, they cheat.</p>
+<p><strong>83:4</strong> — Do they not know that they will be resurrected?</p>
+<p><strong>83:5</strong> — On a tremendous day?</p>
+<p><strong>83:6</strong> — That is the day when all people will stand before the Lord of the universe.</p>
+<p><strong>55:9</strong> — You  shall  establish  justice;  do  not violate the law.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>4:58</strong> — TANRI size, insanların size emanet ettiği her şeyi geri vermenizi emreder. Eğer insanlar arasında hüküm verirseniz, adil bir şekilde hüküm vereceksiniz. Gerçekten de en iyi aydınlatma, TANRI’nın size önerdiğidir. TANRI İşitendir, Görendir.</p>
-<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
+<p><strong>4:58</strong> — GOD  commands  you  to  give  back anything  the  people  have  entrusted to  you.  If  you  judge  among  the  people,  you  shall  judge  equitably.  The best  enlightenment  indeed  is  what GOD  recommends  for  you.  GOD  is Hearer, Seer.</p>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:39</strong> — Eğer herhangi bir planınız varsa, haydi plan kurun.</p>
-<p><strong>81:14</strong> — Her nefis, getirdiği her şeyi bilecektir.</p>
+<p><strong>77:39</strong> — If you have any schemes, go ahead and scheme.</p>
+<p><strong>81:14</strong> — Every  soul  will  know  everything  it brought.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:35</strong> — İşte o gün konuşmazlar.</p>
-<p><strong>77:36</strong> — Özür dilemek için kendilerine izin de verilmez.</p>
-<p><strong>78:38</strong> — Ruh ve meleklerin bir sıra hâlinde duracakları o gün gelecek. En Lütufkârın izin verdiklerinden başkası konuşamayacak ve onlar da sadece doğruyu dile getirecek.</p>
-<p><strong>16:111</strong> — Her nefsin kendisinin savunucusu olarak görev yapacağı ve her nefse, en ufak bir haksızlık olmadan, her ne yapmışsa karşılığının tam olarak ödeneceği o gün gelecek.</p>
-<p><strong>36:65</strong> — O gün ağızlarını mühürleyeceğiz; elleri ve ayakları yapmış oldukları her şeye şahitlik edecek.</p>
+<p><strong>77:35</strong> — That is the day they do not speak.</p>
+<p><strong>77:36</strong> — Nor are they given permission to apologize.</p>
+<p><strong>78:38</strong> — The day will come when the Spirit and the angels will stand in a row. None will speak except those permitted by the Most Gracious, and they will utter only what is right.</p>
+<p><strong>16:111</strong> — The day will come when every soul will serve as its own advocate, and every soul will be paid fully for whatever it had done, without the least injustice.</p>
+<p><strong>36:65</strong> — On  that  day  we  will  seal  their mouths; their hands and feet will bear witness to everything they had done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>89:23</strong> — O gün, Cehennem öne getirilecektir. O gün insan hatırlayacak—ama ne hatırlama—çok geç olacak.</p>
-<p><strong>89:24</strong> — Diyecek ki: “Ah, keşke (ebedî) hayatım için hazırlık yapsaydım.”</p>
-<p><strong>35:37</strong> — Onlar orada şöyle haykırırlar: “Rabbimiz, eğer bizi buradan çıkarırsan, vaktiyle yaptığımız işler yerine doğruluğa çalışacağız.” Biz size, dikkate alabilecekler için aralıksız hatırlatmalar ile bir ömür boyu şans vermedik mi? Uyarıcı almadınız mı? Öyleyse, (sonuçlarını) tadın. Haddi aşanların kendilerine yardım edecek hiç kimsesi olmayacaktır.</p>
-<p><strong>23:107</strong> — “Rabbimiz, bizi buradan çıkar; (eski davranışımıza) geri dönersek, o zaman biz gerçekten kötü olanlarız.”</p>
-<p><strong>23:108</strong> — O diyecek ki: “Aşağılanmış olarak orada kalın ve Benimle konuşmayın.</p>
+<p><strong>89:23</strong> — On  that  day,  Gehenna  will  be brought  forth.  On  that  day,  the human  being  will  remember—but what a remembrance—it will be too late.</p>
+<p><strong>89:24</strong> — He will say, “Oh, I wish I prepared for my (eternal) life.”</p>
+<p><strong>35:37</strong> — They  will  scream  therein,  “Our Lord,  if  you  get  us  out  of  here,  we will  work  righteousness,  instead  of the  works  we  used  to  do.”  Did  we not  give  you  a  life-long  chance,  with continuous  reminders  for  those  who would  take  heed?  Did  you  not  receive  the  warner?  Therefore,  taste (the  consequences).  The  transgressors will have no one to help them.</p>
+<p><strong>23:107</strong> — “Our  Lord,  take  us  out  of  this;  if  we return  (to  our  old  behavior),  then  we are really wicked.”</p>
+<p><strong>23:108</strong> — He  will  say,  “Abide  therein,  humiliated, and do not speak to Me.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>78:37</strong> — Göklerin ve yeryüzünün ve aralarındaki her şeyin Rabbi. En Lütufkâr. Hiç kimse O’nun kararlarını yürürlükten kaldıramaz.</p>
-<p><strong>74:48</strong> — Şefaatçilerin şefaati onlara asla fayda vermeyecek.</p>
-<p><strong>78:39</strong> — İşte o kaçınılmaz gün böyledir. İrade eden, Rabbine sığınsın.</p>
+<p><strong>78:37</strong> — Lord of the heavens and the earth, and everything between them. The Most Gracious. No one can abrogate His decisions.</p>
+<p><strong>74:48</strong> — The  intercession  of  the  intercessors will never help them.</p>
+<p><strong>78:39</strong> — Such is the inevitable day. Whoever wills let him take refuge in his Lord.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:70</strong> — Her bir nefse yaptığı ne varsa karşılığı ödenecektir, zira O, onların yaptığı her şeyin tamamen farkındadır.</p>
-<p><strong>39:71</strong> — İnkâr etmiş olanlar, yığınlar hâlinde Cehenneme sevk edilecekler. Oraya vardıklarında ve kapıları açıldığında, bekçileri diyecekler ki: “Size, aranızdan, Rabbinizin vahiylerini okuyan ve sizi bu günle karşılaşmanız hakkında uyaran elçiler gelmedi mi?” Şöyle cevap verecekler: “Gerçekten de öyle. Ancak ‘azap’ sözü inkâr etmiş olanların üzerlerine zaten damgalanmıştı.”</p>
-<p><strong>39:73</strong> — Rablerine derin saygı duyanlar yığınlar hâlinde Cennete sevk edilecekler. Oraya vardıklarında ve kapıları açıldığında, bekçileri diyecekler ki: “Esenlik üzerinize olsun; siz kazandınız. Bu nedenle, burada sonsuza dek kalırsınız.”</p>
-<p><strong>77:41</strong> — Doğrular gölgenin ve nehirlerin keyfini çıkaracaklar.</p>
-<p><strong>77:43</strong> — İşlerinizin karşılığında mutlulukla yiyin ve için.</p>
+<p><strong>39:70</strong> — Every  soul  will  be  paid  for  whatever it did, for He is fully aware of everything they have done.</p>
+<p><strong>39:71</strong> — Those  who  disbelieved  will  be  led  to Hell  in  throngs.  When  they  get  to  it, and its gates are opened, its guards will  say,  “Did  you  not  receive  messengers  from  among  you,  who recited  to  you  the  revelations  of your  Lord,  and  warned  you  about meeting  this  day?”  They  will  answer, “Yes  indeed.  But  the  word  ‘retribution’ was already stamped upon the disbelievers.”</p>
+<p><strong>39:73</strong> — Those  who  reverenced  their  Lord will  be  led  to  Paradise  in  throngs. When  they  get  to  it,  and  its  gates  are opened,  its  guards  will  say,  “Peace be  upon  you;  you  have  won.  Therefore, you abide herein forever.”</p>
+<p><strong>77:41</strong> — The  righteous  will  enjoy  shade  and springs.</p>
+<p><strong>77:43</strong> — Eat  and  drink  happily  in  return  for your works.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
-<p><strong>3:30</strong> — Her bir nefsin, yapmış olduğu bütün iyi işleri önüne konmuş bulacağı o gün gelecek. Kötü işlerine gelince, onların çok ama çok uzaklaştırılmış olmasını dileyecek. TANRI yalnızca O’na derin saygı duyun diye sizi ikaz ediyor. TANRI insanlara karşı Şefkatlidir.</p>
-<p><strong>57:21</strong> — Bu nedenle, Rabbinizden bağışlanmaya, genişliği göğü ve yeryüzünü kapsayan bir Cennete doğru yarışın. O, TANRI’ya ve elçilerine inanmış olanları bekliyor. İşte TANRI’nın lütfu böyledir ki onu irade ettiği kimseye ihsan eder. TANRI Sonsuz Lütuf Sahibidir.</p>
-<p><strong>2:281</strong> — TANRI’ya geri döndürüleceğiniz günden sakının, her nefse yapmış olduğu her şeyin karşılığı en ufak haksızlık yapılmadan ödenir.</p>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+<p><strong>3:30</strong> — The  day  will  come  when  each  soul will  find  all  the  good  works  it  had done  brought  forth.  As  for  the  evil works,  it  will  wish  that  they  were  far, far  removed.  GOD  alerts  you  that you  shall  reverence  Him  alone. GOD is Compassionate towards the people.</p>
+<p><strong>57:21</strong> — Therefore,  you  shall  race  towards forgiveness  from  your  Lord,  and  a Paradise  whose  width  encompasses the  heaven  and  the  earth.  It  awaits those  who  believed  in  GOD  and  His messengers.  Such  is  GOD’s  grace that  He  bestows  upon  whomever  He wills.  GOD  is  Possessor  of  Infinite Grace.</p>
+<p><strong>2:281</strong> — Beware of the day when you are returned to GOD, and every soul is paid for everything it had done, without the least injustice.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>59:18</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve her nefis yarın için önden göndermiş olduğunu bir gözden geçirsin. TANRI’ya derin saygı duyun; TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
-<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>77:48</strong> — Onlara “Rükû Edin” denildiğinde rükû etmezler.</p>
-<p><strong>77:50</strong> — Bundan başka hangi Hadis’e bağlı kalırlar?</p>
+<p><strong>59:18</strong> — O  you  who  believe,  you  shall  reverence  GOD,  and  let  every  soul  examine  what  it  has  sent  ahead  for tomorrow.  You  shall  reverence GOD;  GOD  is  fully  Cognizant  of everything you do.</p>
+<p><strong>16:90</strong> — GOD advocates justice, charity, and regarding the relatives. And He forbids evil, vice, and transgression. He enlightens you, that you may take heed.</p>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
+<p><strong>77:48</strong> — When  they  are  told,  “Bow  down,” they do not bow down.</p>
+<p><strong>77:50</strong> — Which  Hadith,  other  than  this,  do they uphold?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>78:40</strong> — Sizi yaklaşmakta olan bir azap konusunda yeterince uyardık. İşte o gün, herkes kendi ellerinin önden göndermiş olduğunu inceleyecek ve inkârcı diyecek ki: “Ah, keşke toprak olsaydım.”</p>
+<p><strong>78:40</strong> — We have sufficiently warned you about an imminent retribution. That is the day when everyone will examine what his hands have sent forth, and the disbeliever will say, “Oh, I wish I were dust.”</p>
 </blockquote>
 </section>
 </div>

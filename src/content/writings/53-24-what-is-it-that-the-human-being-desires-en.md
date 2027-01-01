@@ -94,27 +94,45 @@ I am not trying to make desire the enemy in this reflection. The verses do not t
 
 In earlier reflections I considered the impatient human being, the ego, true wealth, trust in GOD, and what it means to love GOD above all. Here I want to return to a simpler question standing among all of them: **What is it that the human being desires?**
 
-## Summary
-
-> **53:24**
->
-> أَمْ لِلْإِنسَٰنِ مَا تَمَنَّىٰ
->
-> What is it that the human being desires?
->
-> İnsanın arzuladığı şey nedir?
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **53:25** — To  GOD  belongs  both  the  Hereafter, and this world.
-
-> **53:39** — Every human being is responsible for his own works.
-
-> **53:40** — And  everyone’s  works  will  be shown.
-
-> **53:41** — Then they will be paid fully for such works.
-
-> **53:42** — To your Lord is the final destiny.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:24</strong></p>
+<p dir="rtl" lang="ar">أَمْ لِلْإِنسَٰنِ مَا تَمَنَّىٰ</p>
+<p lang="en">What is it that the human being desires?</p>
+<p lang="tr">İnsanın arzuladığı şey nedir?</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:25</strong> — To  GOD  belongs  both  the  Hereafter, and this world.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:39</strong> — Every human being is responsible for his own works.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:40</strong> — And  everyone’s  works  will  be shown.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:41</strong> — Then they will be paid fully for such works.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:42</strong> — To your Lord is the final destiny.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Facing Desire Itself: What Do I Really Want?
 

@@ -94,27 +94,45 @@ Some events remain with me because I lost something. Others remain because I rec
 
 In my earlier reflection <a href="https://berkkoksal.com/writings/loving-god-alone-en/" target="_blank" rel="noopener noreferrer">Loving GOD Alone</a>, I examined the danger of giving the things we love a place that belongs to GOD. In <a href="https://berkkoksal.com/writings/responding_to_evil_with_what_is_best_en/" target="_blank" rel="noopener noreferrer">Responding to Evil with What Is Best</a>, I explored how pain tests justice and conduct. Here those questions meet: Will I allow a loss to define my entire life? Will I allow an achievement to define me as someone above other people?
 
-## Summary
-
-> **57:23**
->
-> لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ
->
-> Thus,  you  should  not  grieve  over anything  you  miss,  nor  be  proud  of anything  He  has  bestowed  upon you. GOD does not love those who are boastful, proud.
->
-> Bu yüzden, kaçırdığınız hiçbir şeye üzülmemeli, O’nun size ihsan ettiği hiçbir şeyle de gururlanmamalısınız. TANRI, böbürlenen, gururlu kimseleri sevmez.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **57:22** — Anything  that  happens  on  earth,  or to  you,  has  already  been  recorded, even  before  the  creation.  This  is easy for GOD to do.
-
-> **12:84** — He turned away from them, saying, “I am  grieving over Joseph.” His eyes turned white from grieving so much; he was truly sad.
-
-> **10:58** — Say, “With GOD’s grace and with His mercy they shall rejoice.” This is far better than any wealth they can accumulate.
-
-> **27:40** — The one who possessed knowledge from the book said, “I can bring it to you in the blink of your eye.” When he saw it settled in front of him, he said, “This is a blessing from my Lord, whereby He tests me, to show whether I am appreciative or unappreciative. Whoever is appreciative is appreciative for his own good, and if one turns unappreciative, then my Lord is in no need for him, Most Honorable.”
-
-> **57:24** — They  are  stingy,  and  enjoin  the  people  to  be  stingy.  If  one  turns  away, then  GOD  is  the  Rich,  the  Praiseworthy.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:23</strong></p>
+<p dir="rtl" lang="ar">لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ</p>
+<p lang="en">Thus,  you  should  not  grieve  over anything  you  miss,  nor  be  proud  of anything  He  has  bestowed  upon you. GOD does not love those who are boastful, proud.</p>
+<p lang="tr">Bu yüzden, kaçırdığınız hiçbir şeye üzülmemeli, O’nun size ihsan ettiği hiçbir şeyle de gururlanmamalısınız. TANRI, böbürlenen, gururlu kimseleri sevmez.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:22</strong> — Anything  that  happens  on  earth,  or to  you,  has  already  been  recorded, even  before  the  creation.  This  is easy for GOD to do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>12:84</strong> — He turned away from them, saying, “I am  grieving over Joseph.” His eyes turned white from grieving so much; he was truly sad.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:58</strong> — Say, “With GOD’s grace and with His mercy they shall rejoice.” This is far better than any wealth they can accumulate.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:40</strong> — The one who possessed knowledge from the book said, “I can bring it to you in the blink of your eye.” When he saw it settled in front of him, he said, “This is a blessing from my Lord, whereby He tests me, to show whether I am appreciative or unappreciative. Whoever is appreciative is appreciative for his own good, and if one turns unappreciative, then my Lord is in no need for him, Most Honorable.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:24</strong> — They  are  stingy,  and  enjoin  the  people  to  be  stingy.  If  one  turns  away, then  GOD  is  the  Rich,  the  Praiseworthy.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. One Verse, Two Extremes: The Pain of Loss and the Pride of Gain
 

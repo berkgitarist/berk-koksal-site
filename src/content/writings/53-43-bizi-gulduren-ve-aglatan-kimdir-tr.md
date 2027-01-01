@@ -93,23 +93,27 @@ Demek ki mesele yalnız gülmek veya ağlamak değil. **Neden güldüğüm, nede
 
 Önceki tefekkürlerimde TANRI’ya güveni, gerçek zenginliği, şükrü ve derin saygıyı ayrı ayrı düşünmüştüm. 53:43 bunları insanın en mahrem alanlarından birinde tekrar bir araya getiriyor. Çünkü gülüş de gözyaşı da, insanın kendisini en az saklayabildiği anlardan biridir.
 
-## Özet
-
-> **53:43**
->
-> وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ
->
-> He is the One who makes you laugh or cry.
->
-> Sizi güldüren ya da ağlatan O’dur.
-
-> **53:42** — Son varış Rabbinedir.
->
-> **53:44** — Ölümü de hayatı da kontrol eden O’dur.
->
-> **53:48** — Sizi zengin ya da fakir yapan O’dur.
->
-> **53:49** — O, galaksilerin Rabbidir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:43</strong></p>
+<p dir="rtl" lang="ar">وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ</p>
+<p lang="en">He is the One who makes you laugh or cry.</p>
+<p lang="tr">Sizi güldüren ya da ağlatan O’dur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:42</strong> — Son varış Rabbinedir.</p>
+<p><strong>53:44</strong> — Ölümü de hayatı da kontrol eden O’dur.</p>
+<p><strong>53:48</strong> — Sizi zengin ya da fakir yapan O’dur.</p>
+<p><strong>53:49</strong> — O, galaksilerin Rabbidir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Bizi Güldüren ve Ağlatan Kimdir?
 

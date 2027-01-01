@@ -129,43 +129,85 @@ First I want to establish the limits of the analogy. I am not using the word con
 
 Even the first word of 22:75 seems sufficient to orient my thought: who chooses? That is where I begin my question.
 
-## Summary
-
-> **22:75**
->
-> ٱللَّهُ يَصْطَفِى مِنَ ٱلْمَلَٰٓئِكَةِ رُسُلًا وَمِنَ ٱلنَّاسِ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ
->
-> GOD  chooses  from  among  the  angels  messengers,  as  well  as  from among  the  people.  GOD  is  Hearer, Seer.
->
-> TANRI, melekler arasından da, insanlar arasından da elçiler seçer. TANRI İşitendir, Görendir.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **22:76** — He  knows  their  past  and  their  future.  To  GOD  belongs  the  ultimate control of all matters.
-
-> **42:11** — Initiator  of  the  heavens  and  the earth.  He  created  for  you  from among  yourselves  spouses—and also for the animals. He thus provides you with the means to multiply. There is nothing that equals Him. He is the Hearer, the Seer.
-
-> **35:1** — Praise be to GOD, Initiator of the heavens  and  the  earth,  and  appointer of the angels to be messengers  with  wings—two,  three,  and four (wings). He increases the creation  as  He  wills.  GOD  is  Omnipotent.
-
-> **42:51** — No human being can communicate with GOD except through inspiration, or from behind a barrier, or by sending a messenger through whom He reveals what He wills. He is the Most High, Most Wise.
-
-> **16:36** — We have sent a messenger to every community, saying, “You shall worship GOD, and avoid idolatry.” Subsequently,  some  were  guided by GOD, while others were committed to straying. Roam the earth and note the consequences for the rejectors.
-
-> **21:25** — We  did  not  send  any  messenger before  you  except  with  the  inspiration:  “There  is  no  god  except  Me; you shall worship Me alone.” 
-
-> **5:67** — O  you  messenger,  deliver  what  is revealed  to  you  from  your  Lord— until  you  do,  you  have  not  delivered His  message—and  GOD  will  protect  you  from  the  people.  GOD  does not guide the disbelieving people.
-
-> **5:99** — The sole duty of the messenger is to deliver  the  message,  and  GOD knows  everything  you  declare  and everything you conceal.
-
-> **4:80** — Whoever  obeys  the  messenger  is obeying  GOD.  As  for  those  who  turn away,  we  did  not  send  you  as  their guardian.
-
-> **4:165** — Messengers  to  deliver  good  news,  as well  as  warnings.  Thus,  the  people will  have  no  excuse  when  they  face GOD,  after  all  these  messengers have  come  to  them.  GOD  is  Almighty, Most Wise.
-
-> **2:186** — When  My  servants  ask  you  about Me, I am always near. I answer their prayers  when they pray  to Me. The people shall respond to Me and believe in Me, in order to be guided.
-
-> **22:78** — You  shall  strive  for  the  cause  of GOD  as  you  should  strive  for  His cause. He has chosen you and has placed no hardship on you in practicing  your  religion—the  religion  of your father Abraham. He is the one who named you “Submitters” originally.  Thus,  the  messenger  shall serve as a witness among you, and you shall serve as witnesses among the people. Therefore, you shall observe  the  Contact  Prayers  (Salat) and  give  the  obligatory  charity (Zakat), and hold fast to GOD; He is your Lord, the best Lord and the best Supporter.
-
-> **6:164** — Say,  “Shall  I  seek  other  than  GOD as a lord, when He is the Lord of all things?  No  soul  benefits  except from  its  own  works,  and  none  bears the  burden  of  another.  Ultimately, you  return  to  your  Lord,  then  He informs  you  regarding  all  your  disputes.”
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:75</strong></p>
+<p dir="rtl" lang="ar">ٱللَّهُ يَصْطَفِى مِنَ ٱلْمَلَٰٓئِكَةِ رُسُلًا وَمِنَ ٱلنَّاسِ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ</p>
+<p lang="en">GOD  chooses  from  among  the  angels  messengers,  as  well  as  from among  the  people.  GOD  is  Hearer, Seer.</p>
+<p lang="tr">TANRI, melekler arasından da, insanlar arasından da elçiler seçer. TANRI İşitendir, Görendir.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:76</strong> — He  knows  their  past  and  their  future.  To  GOD  belongs  the  ultimate control of all matters.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:11</strong> — Initiator  of  the  heavens  and  the earth.  He  created  for  you  from among  yourselves  spouses—and also for the animals. He thus provides you with the means to multiply. There is nothing that equals Him. He is the Hearer, the Seer.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:1</strong> — Praise be to GOD, Initiator of the heavens  and  the  earth,  and  appointer of the angels to be messengers  with  wings—two,  three,  and four (wings). He increases the creation  as  He  wills.  GOD  is  Omnipotent.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:51</strong> — No human being can communicate with GOD except through inspiration, or from behind a barrier, or by sending a messenger through whom He reveals what He wills. He is the Most High, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:36</strong> — We have sent a messenger to every community, saying, “You shall worship GOD, and avoid idolatry.” Subsequently,  some  were  guided by GOD, while others were committed to straying. Roam the earth and note the consequences for the rejectors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>21:25</strong> — We  did  not  send  any  messenger before  you  except  with  the  inspiration:  “There  is  no  god  except  Me; you shall worship Me alone.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:67</strong> — O  you  messenger,  deliver  what  is revealed  to  you  from  your  Lord— until  you  do,  you  have  not  delivered His  message—and  GOD  will  protect  you  from  the  people.  GOD  does not guide the disbelieving people.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:99</strong> — The sole duty of the messenger is to deliver  the  message,  and  GOD knows  everything  you  declare  and everything you conceal.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:80</strong> — Whoever  obeys  the  messenger  is obeying  GOD.  As  for  those  who  turn away,  we  did  not  send  you  as  their guardian.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:165</strong> — Messengers  to  deliver  good  news,  as well  as  warnings.  Thus,  the  people will  have  no  excuse  when  they  face GOD,  after  all  these  messengers have  come  to  them.  GOD  is  Almighty, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:186</strong> — When  My  servants  ask  you  about Me, I am always near. I answer their prayers  when they pray  to Me. The people shall respond to Me and believe in Me, in order to be guided.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:78</strong> — You  shall  strive  for  the  cause  of GOD  as  you  should  strive  for  His cause. He has chosen you and has placed no hardship on you in practicing  your  religion—the  religion  of your father Abraham. He is the one who named you “Submitters” originally.  Thus,  the  messenger  shall serve as a witness among you, and you shall serve as witnesses among the people. Therefore, you shall observe  the  Contact  Prayers  (Salat) and  give  the  obligatory  charity (Zakat), and hold fast to GOD; He is your Lord, the best Lord and the best Supporter.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:164</strong> — Say,  “Shall  I  seek  other  than  GOD as a lord, when He is the Lord of all things?  No  soul  benefits  except from  its  own  works,  and  none  bears the  burden  of  another.  Ultimately, you  return  to  your  Lord,  then  He informs  you  regarding  all  your  disputes.”</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. A Door, a Letter, and the One Who Sends
 

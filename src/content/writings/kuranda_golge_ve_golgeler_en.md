@@ -130,141 +130,141 @@ I am not claiming to possess every concealed meaning of shade. I want to underst
 <blockquote>
 <p><strong>77:30</strong></p>
 <p lang="ar" dir="rtl">ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّۢ ذِى ثَلَـٰثِ شُعَبٍۢ</p>
-<p><em>Go to a shade of three different densities.</em></p>
-<p>Üç farklı yoğunluktaki bir gölgeye gidin.</p>
-<p><strong>77:29</strong> — Vaktiyle inkâr ettiğiniz şeye gidin.</p>
-<p><strong>77:31</strong> — Yine de o ne serinlik sağlar, ne de sıcaktan koruma.</p>
+<p lang="en"><em>Go to a shade of three different densities.</em></p>
+<p lang="tr">Üç farklı yoğunluktaki bir gölgeye gidin.</p>
+<p><strong>77:29</strong> — Go  to  what  you  used  to  disbelieve in.</p>
+<p><strong>77:31</strong> — Yet, it provides neither coolness, nor protection from the heat.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:32</strong> — O, köşkler kadar büyük kıvılcımlar saçar.</p>
-<p><strong>77:33</strong> — Develerin rengi kadar sarıdır.</p>
-<p><strong>77:34</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:32</strong> — It throws sparks as big as mansions.</p>
+<p><strong>77:33</strong> — As yellow as the color of camels.</p>
+<p><strong>77:34</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:41</strong> — Doğrular gölgenin ve nehirlerin keyfini çıkaracaklar.</p>
-<p><strong>77:42</strong> — Ve arzuladıkları meyvelerin.</p>
-<p><strong>77:43</strong> — İşlerinizin karşılığında mutlulukla yiyin ve için.</p>
-<p><strong>77:44</strong> — Biz erdemlileri işte böyle ödüllendiririz.</p>
+<p><strong>77:41</strong> — The  righteous  will  enjoy  shade  and springs.</p>
+<p><strong>77:42</strong> — And fruits that they desire.</p>
+<p><strong>77:43</strong> — Eat  and  drink  happily  in  return  for your works.</p>
+<p><strong>77:44</strong> — We thus reward the virtuous.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>4:57</strong> — İnanan ve doğru bir hayat sürenlere gelince, biz onları akan nehirler bulunan bahçelere kabul edeceğiz; orada sonsuza dek kalırlar. Orada tertemiz eşleri olacaktır. Onları saadet dolu bir gölgeye kabul edeceğiz.</p>
+<p><strong>4:57</strong> — As  for  those  who  believe  and  lead  a righteous  life,  we  will  admit  them into  gardens  with  flowing  streams; they  abide  therein  forever.  They  will have  pure  spouses  therein.  We  will admit them into a blissful shade.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>13:35</strong> — Doğrular için söz verilen Cennetin alegorisi akan nehirler, tükenmez rızıklar ve serin gölgedir. İşte doğruluğu gözetenler için varış noktası böyledir, oysa inkârcılar için varış noktası Cehennemdir.</p>
+<p><strong>13:35</strong> — The  allegory  of  Heaven,  which  is promised  for  the  righteous,  is  flowing  streams,  inexhaustible  provisions,  and  cool  shade.  Such  is  the destiny  for  those  who  observe  righteousness,  while  the  destiny  for  the disbelievers is Hell.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>36:55</strong> — Cennet sakinleri, o gün, mutlu bir biçimde meşgul olacaklar.</p>
-<p><strong>36:56</strong> — Rahat mobilyaların keyfini çıkararak eşleriyle beraber güzel bir gölgede kalırlar.</p>
-<p><strong>36:57</strong> — Orada meyvelere sahip olacaklar; diledikleri her şeye sahip olacaklar.</p>
-<p><strong>36:58</strong> — En Merhametli bir Rabden esenlik selamları.</p>
+<p><strong>36:55</strong> — The dwellers of Paradise will be, on that day, happily busy.</p>
+<p><strong>36:56</strong> — They abide with their  spouses in beautiful  shade,  enjoying  comfortable furnishings.</p>
+<p><strong>36:57</strong> — They will have fruits therein; they will have anything they wish.</p>
+<p><strong>36:58</strong> — Greetings  of  peace  from  a  Most Merciful Lord.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>56:27</strong> — Sağ taraftakiler, sağ tarafta olacaklar.</p>
-<p><strong>56:28</strong> — Yemyeşil meyve bahçelerinde.</p>
-<p><strong>56:29</strong> — Hoş kokulu meyveler.</p>
-<p><strong>56:30</strong> — Yayılmış gölge.</p>
-<p><strong>56:31</strong> — Bol su.</p>
+<p><strong>56:27</strong> — Those of the right side, will be on the right side.</p>
+<p><strong>56:28</strong> — In lush orchards.</p>
+<p><strong>56:29</strong> — Fragrant fruits.</p>
+<p><strong>56:30</strong> — Extended shade.</p>
+<p><strong>56:31</strong> — Abundant water.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>76:11</strong> — Sonuç olarak, TANRI onları o günün kötülüklerinden korur, üstelik onları sevinç ve gönül ferahlığı ile ödüllendirir.</p>
-<p><strong>76:12</strong> — O onları metanetleri nedeniyle Cennetle ve ipekle ödüllendirir.</p>
-<p><strong>76:13</strong> — Onlar orada lüks mobilyalarda dinlenirler. Ne güneşin sıcağını çekerler, ne de bir soğuğu.</p>
-<p><strong>76:14</strong> — Orada gölge onların üzerini örter, meyveler de ulaşılabilir duruma getirilir.</p>
+<p><strong>76:11</strong> — Consequently,  GOD  protects  them from  the  evils  of  that  day,  and rewards  them  with  joy  and  contentment.</p>
+<p><strong>76:12</strong> — He  rewards  them  for  their  steadfastness with Paradise, and silk.</p>
+<p><strong>76:13</strong> — They  relax  therein  on  luxurious  furnishings.  They  suffer  neither  the heat of the sun, nor any cold.</p>
+<p><strong>76:14</strong> — The  shade  covers  them  therein,  and the fruits are brought within reach.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>56:41</strong> — Soldakiler ise solda olacaklar.</p>
-<p><strong>56:42</strong> — Sefalet ve inferno içinde.</p>
-<p><strong>56:43</strong> — Onların gölgeleri bile sıcaktır.</p>
-<p><strong>56:44</strong> — Asla serin değil, asla dayanılır değil.</p>
-<p><strong>56:45</strong> — Onlar vaktiyle zengindiler.</p>
-<p><strong>56:46</strong> — Büyük bir küfürde ısrar ettiler.</p>
+<p><strong>56:41</strong> — Those  of  the  left,  will  be  on  the left.</p>
+<p><strong>56:42</strong> — In misery and inferno.</p>
+<p><strong>56:43</strong> — Even their shade is hot.</p>
+<p><strong>56:44</strong> — Never cool, never tolerable.</p>
+<p><strong>56:45</strong> — They used to be rich.</p>
+<p><strong>56:46</strong> — They  insisted  on  the  great  blasphemy.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>35:19</strong> — Kör ile gören eşit değildir.</p>
-<p><strong>35:20</strong> — Karanlık ve aydınlık da değildir.</p>
-<p><strong>35:21</strong> — Gölgenin serinliği ile güneşin sıcaklığı da değildir.</p>
-<p><strong>35:22</strong> — Yaşayan ve ölü de değildir; TANRI irade ettiği kimsenin işitmesine yol açar. Sen kabirde olanları işiten kimseler yapamazsın.</p>
+<p><strong>35:19</strong> — The  blind  and  the  seer  are  not equal.</p>
+<p><strong>35:20</strong> — Nor are the darkness and the light.</p>
+<p><strong>35:21</strong> — Nor  are  the  coolness  of  the  shade and the heat of the sun.</p>
+<p><strong>35:22</strong> — Nor  are  the  living  and  the  dead; GOD  causes  whomever  He  wills  to hear.  You  cannot  make  hearers  out of those in the graves.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>25:45</strong> — Rabbinin gölgeyi nasıl tasarladığını görmedin mi? Eğer O irade etseydi, onu sabit kılabilirdi; o zaman biz güneşi buna göre tasarlardık.</p>
-<p><strong>25:46</strong> — Ancak onu yavaş hareket edecek şekilde tasarladık.</p>
+<p><strong>25:45</strong> — Have you not seen how your Lord designed the shadow? If He willed, He could have made it fixed, then we would have designed the sun accordingly.</p>
+<p><strong>25:46</strong> — But we designed it to move slowly.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>16:48</strong> — Onlar her şeyi TANRI’nın yarattığını görmediler mi? Gölgeleri TANRI’ya tam bir teslimiyet içinde ve isteyerek, onları sağdan ve soldan çevreler.</p>
-<p><strong>16:49</strong> — Göklerdeki her şey ve yeryüzündeki her şey—her yaratık— TANRI’ya secde eder ve melekler de öyle; en ufak bir kibir olmadan.*</p>
+<p><strong>16:48</strong> — Have they not seen all the things created  by GOD? Their shadows surround them right and left, in total submission to GOD, and willingly.</p>
+<p><strong>16:49</strong> — To GOD prostrates everything in the heavens and everything on earth —every  creature—and  so  do  the  angels; without the least arrogance.*</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>13:15</strong> — Göklerdeki ve yeryüzündeki herkes, isteyerek ya da istemeyerek, TANRI’ya secde eder; gölgeleri de sabahları ve akşamları öyle yapar.*</p>
-<p><strong>22:18</strong> — Göklerdeki ve yeryüzündeki herkesin, güneşin, ayın, yıldızların, dağların, ağaçların, hayvanların ve birçok insanın TANRI’ya secde ettiklerini fark etmiyor musun? İnsanlar arasından diğer birçoğu ise mahvolmaya bırakılmıştır. TANRI kimi küçük düşürürse, onu hiç kimse onurlandırmaz. Her şey TANRI’nın iradesine göredir.</p>
+<p><strong>13:15</strong> — To  GOD  prostrates  everyone  in  the heavens  and  the  earth,  willingly  or unwillingly,  and  so  do  their  shadows in the mornings and the evenings.*</p>
+<p><strong>22:18</strong> — Do  you  not  realize  that  to  GOD prostrates  everyone  in  the  heavens and  the  earth,  and  the  sun,  and  the moon,  and  the  stars,  and  the  mountains,  and  the  trees,  and  the  animals, and  many  people?  Many  others among  the  people  are  committed  to doom. Whomever GOD shames, none will honor him. Everything is in accordance with GOD’s will.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>16:81</strong> — Ve TANRI yarattığı şeyler aracılığıyla size gölge ile dağlarda size sığınaklar sağladı ve sıcaktan sizi koruyan elbiseler ile savaşlarda çarpıştığınızda koruyan giysiler sağladı. O böylece üzerinizdeki nimetlerini tamamlar ki teslim olasınız.</p>
+<p><strong>16:81</strong> — And GOD provided for you shade through things which He created, and provided for you shelters in the mountains,  and  provided for  you garments  that  protect  you  from heat,  and  garments  that  protect when you fight in wars. He thus perfects His blessings upon you, that you may submit.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:57</strong> — Sizi (Sina’da) bulutlarla gölgelendirdik ve size kudret helvası ve bıldırcınlar indirdik: “Size temin ettiğimiz iyi şeylerden yiyin.” Onlar (isyan ederek) bize zarar vermediler; onlar sadece kendi nefislerine zarar verdiler.</p>
-<p><strong>7:160</strong> — Onları on iki kabile topluluğuna ayırdık ve halkı ondan su istediğinde Musa’ya ilham ettik: “Asanla o kayaya vur,” bunun üzerine oradan on iki pınar fışkırdı. Böylece her topluluk kendi suyunu bildi. Onları bulutlarla gölgeledik ve onlara kudret helvası ve bıldırcınlar indirdik: “Size sağladığımız güzel şeylerden yiyin.” Haksızlık ettikleri biz değiliz; kendi nefislerine haksızlık edenler onlardı.</p>
+<p><strong>2:57</strong> — We  shaded  you  with  clouds  (in Sinai),  and  sent  down  to  you  manna and  quails:  “Eat  from  the  good things  we  provided  for  you.”  They did  not  hurt  us  (by  rebelling);  they only hurt their own souls.</p>
+<p><strong>7:160</strong> — We  divided  them  into  twelve  tribal communities,  and  we  inspired  Moses  when  his  people  asked  him  for water:  “Strike  the  rock  with  your staff,”  whereupon  twelve  springs gushed  out  therefrom.  Thus,  each community  knew  its  water.  And  we shaded  them  with  clouds,  and  sent down  to  them  manna  and  quails: “Eat  from  the  good  things  we  provided  for  you.”  It  is  not  us  that  they wronged;  it  is  they  who  wronged their own souls.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>28:23</strong> — Midyan suyuna ulaştığında, orada hayvan sulayan bir insan kalabalığı buldu ve yanda iki kadının beklediğini fark etti. Dedi ki: “İhtiyacınız olan nedir?” Dediler ki: “Kalabalık dağılıncaya kadar hayvan sulayamıyoruz ve babamız yaşlı bir adam.”</p>
-<p><strong>28:24</strong> — Onlar için hayvan suladı, ardından şunu diyerek gölgeye çekildi, “Rabbim, bana ne nimet gönderirsen gönder, ona aşırı muhtacım.”</p>
+<p><strong>28:23</strong> — When  he  reached  Midyan’s  water, he  found  a  crowd  of  people  watering,  and  noticed  two  women  waiting on  the  side.  He  said,  “What  is  it  that you  need?”  They  said,  “We  are  not able  to  water,  until  the  crowd  disperses,  and  our  father  is  an  old man.”</p>
+<p><strong>28:24</strong> — He  watered  for  them,  then  turned to  the  shade,  saying,  “My  Lord, whatever  provision  you  send  to  me, I am in dire need for it.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>26:176</strong> — Orman Halkı, elçileri inkâr etti.</p>
-<p><strong>26:177</strong> — Şuayb onlara dedi ki: “Doğru kimseler olmayacak mısınız?</p>
-<p><strong>26:178</strong> — “Ben size gönderilen güvenilir bir elçiyim.</p>
-<p><strong>26:181</strong> — “Ticaret yaparken tam ölçüyle verin; hile yapmayın.</p>
-<p><strong>26:182</strong> — “Adil bir teraziyle tartın.</p>
-<p><strong>26:183</strong> — “İnsanları aldatıp haklarından mahrum bırakmayın ve yeryüzünde bozgunculuk yaparak dolaşmayın.</p>
-<p><strong>26:188</strong> — Dedi ki: “Yaptığınız her şeyi bilen Rabbimdir.”</p>
-<p><strong>26:189</strong> — Onu inkâr ettiler ve sonuç olarak Gölgelik Günü’nün azabını üzerlerine çektiler. Bu, müthiş bir günün azabıydı.</p>
+<p><strong>26:176</strong> — The  People  of  the  Woods  disbelieved the messengers.</p>
+<p><strong>26:177</strong> — Shu‘aib  said  to  them,  “Would  you not be righteous?</p>
+<p><strong>26:178</strong> — “I am an honest messenger to you.</p>
+<p><strong>26:181</strong> — “You  shall  give  full  measure  when you trade; do not cheat.</p>
+<p><strong>26:182</strong> — “You  shall  weigh  with  an  equitable scale.</p>
+<p><strong>26:183</strong> — “Do  not  cheat  the  people  out  of their  rights,  and  do  not  roam  the earth corruptingly.</p>
+<p><strong>26:188</strong> — He  said,  “My  Lord  is  the  One  who knows everything you do.”</p>
+<p><strong>26:189</strong> — They  disbelieved  him  and,  consequently,  they  incurred  the  retribution of the Day of the Canopy. It was the retribution of an awesome day.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>3:7</strong> — O, anlaşılması kolay—kutsal yazının özünü oluşturan—ayetleri de, çok anlamlı veya alegorik ayetleri de içeren bu kutsal yazıyı sana indirdi. Kalplerinde şüphe barındıranlar, karışıklık meydana getirmek ve belirli bir anlamı çekip çıkarmak için çok anlamlı ayetlerin peşine düşerler. Bunların doğru anlamını, TANRI ve bilgide sağlam temelli olan kimselerin dışında hiç kimse bilmez. Onlar derler ki: “Biz buna inanıyoruz—hepsi Rabbimizden gelir.” Sadece akıl sahibi olanlar dikkate alacaklardır.</p>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
-<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+<p><strong>3:7</strong> — He sent down to you this scripture, containing  straightforward  verses —which constitute the essence of the scripture— as  well  as  multiplemeaning or allegorical verses. Those who harbor doubts in their hearts will pursue the multiplemeaning verses to create confusion, and to extricate a certain meaning. None knows the true meaning thereof except GOD and those well founded in knowledge. They say, “We believe in this—all of it comes from our Lord.” Only those who possess intelligence will take heed.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:30</strong> — Üç farklı yoğunluktaki bir gölgeye gidin.</p>
-<p><strong>77:31</strong> — Yine de o ne serinlik sağlar, ne de sıcaktan koruma.</p>
-<p><strong>77:41</strong> — Doğrular gölgenin ve nehirlerin keyfini çıkaracaklar.</p>
-<p><strong>16:81</strong> — Ve TANRI yarattığı şeyler aracılığıyla size gölge ile dağlarda size sığınaklar sağladı ve sıcaktan sizi koruyan elbiseler ile savaşlarda çarpıştığınızda koruyan giysiler sağladı. O böylece üzerinizdeki nimetlerini tamamlar ki teslim olasınız.</p>
-<p><strong>4:57</strong> — İnanan ve doğru bir hayat sürenlere gelince, biz onları akan nehirler bulunan bahçelere kabul edeceğiz; orada sonsuza dek kalırlar. Orada tertemiz eşleri olacaktır. Onları saadet dolu bir gölgeye kabul edeceğiz.</p>
+<p><strong>77:30</strong> — Go to a shade of three different densities.</p>
+<p><strong>77:31</strong> — Yet, it provides neither coolness, nor protection from the heat.</p>
+<p><strong>77:41</strong> — The  righteous  will  enjoy  shade  and springs.</p>
+<p><strong>16:81</strong> — And GOD provided for you shade through things which He created, and provided for you shelters in the mountains,  and  provided for  you garments  that  protect  you  from heat,  and  garments  that  protect when you fight in wars. He thus perfects His blessings upon you, that you may submit.</p>
+<p><strong>4:57</strong> — As  for  those  who  believe  and  lead  a righteous  life,  we  will  admit  them into  gardens  with  flowing  streams; they  abide  therein  forever.  They  will have  pure  spouses  therein.  We  will admit them into a blissful shade.</p>
 </blockquote>
 </section>
 </div>

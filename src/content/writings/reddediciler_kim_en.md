@@ -139,149 +139,149 @@ Perhaps this is the real starting point: **Can I recognize the possibility of re
 <blockquote>
 <p><strong>77:15</strong></p>
 <p lang="ar" dir="rtl">وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ</p>
-<p><em>Woe on that day to the rejectors.</em></p>
-<p>O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:13</strong> — Karar Günü’dür.</p>
-<p><strong>77:14</strong> — Ne Karar Günü ama!</p>
+<p lang="en"><em>Woe on that day to the rejectors.</em></p>
+<p lang="tr">O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:13</strong> — The Day of Decision.</p>
+<p><strong>77:14</strong> — What a Day of Decision!</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:16</strong> — Biz önceki nesilleri imha etmedik mi?</p>
-<p><strong>77:17</strong> — Sonra diğerlerinin onları takip etmesini sağlamadık mı?</p>
-<p><strong>77:18</strong> — Suçlulara yaptığımız budur.</p>
-<p><strong>77:19</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:16</strong> — Did we not annihilate the earlier generations?</p>
+<p><strong>77:17</strong> — Then   we   made   others   follow them?</p>
+<p><strong>77:18</strong> — This is what we do to the criminals.</p>
+<p><strong>77:19</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:20</strong> — Biz sizi basit bir sıvıdan yaratmadık mı?*</p>
-<p><strong>77:21</strong> — Sonra onu iyi korunmuş bir depoya yerleştirdik.</p>
-<p><strong>77:22</strong> — Spesifik bir süre için.</p>
-<p><strong>77:23</strong> — Onu tam olarak ölçtük.* Biz en iyi tasarımcılarız.</p>
-<p><strong>77:24</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:20</strong> — Did we not create you from a lowly liquid?*</p>
+<p><strong>77:21</strong> — Then we placed it in a well-protected repository.</p>
+<p><strong>77:22</strong> — For a specific period.</p>
+<p><strong>77:23</strong> — We measured it precisely.* We are the best designers.</p>
+<p><strong>77:24</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:25</strong> — Biz yeryüzünü bir mesken yapmadık mı?</p>
-<p><strong>77:26</strong> — Hem diriler için hem de ölüler için?</p>
-<p><strong>77:27</strong> — Onun üzerine yüksek dağlar yerleştirdik ve size içmeniz için tatlı su sağladık.</p>
-<p><strong>77:28</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:25</strong> — Did  we  not  make  the  earth  an abode?</p>
+<p><strong>77:26</strong> — For the living and the dead?</p>
+<p><strong>77:27</strong> — We placed on it high mountains, and provided you with fresh water to drink.</p>
+<p><strong>77:28</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:29</strong> — Vaktiyle inkâr ettiğiniz şeye gidin.</p>
-<p><strong>77:30</strong> — Üç farklı yoğunluktaki bir gölgeye gidin.</p>
-<p><strong>77:31</strong> — Yine de o ne serinlik sağlar, ne de sıcaktan koruma.</p>
-<p><strong>77:32</strong> — O, köşkler kadar büyük kıvılcımlar saçar.</p>
-<p><strong>77:33</strong> — Develerin rengi kadar sarıdır.</p>
-<p><strong>77:34</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:29</strong> — Go  to  what  you  used  to  disbelieve in.</p>
+<p><strong>77:30</strong> — Go to a shade of three different densities.</p>
+<p><strong>77:31</strong> — Yet, it provides neither coolness, nor protection from the heat.</p>
+<p><strong>77:32</strong> — It throws sparks as big as mansions.</p>
+<p><strong>77:33</strong> — As yellow as the color of camels.</p>
+<p><strong>77:34</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:35</strong> — İşte o gün konuşmazlar.</p>
-<p><strong>77:36</strong> — Özür dilemek için kendilerine izin de verilmez.</p>
-<p><strong>77:37</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:35</strong> — That is the day they do not speak.</p>
+<p><strong>77:36</strong> — Nor are they given permission to apologize.</p>
+<p><strong>77:37</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:38</strong> — Bu, Karar Günü’dür. Sizi de önceki nesilleri de topladık.</p>
-<p><strong>77:39</strong> — Eğer herhangi bir planınız varsa, haydi plan kurun.</p>
-<p><strong>77:40</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:38</strong> — This is the Day of Decision. We have summoned you and the previous generations.</p>
+<p><strong>77:39</strong> — If you have any schemes, go ahead and scheme.</p>
+<p><strong>77:40</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:41</strong> — Doğrular gölgenin ve nehirlerin keyfini çıkaracaklar.</p>
-<p><strong>77:42</strong> — Ve arzuladıkları meyvelerin.</p>
-<p><strong>77:43</strong> — İşlerinizin karşılığında mutlulukla yiyin ve için.</p>
-<p><strong>77:44</strong> — Biz erdemlileri işte böyle ödüllendiririz.</p>
-<p><strong>77:45</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:41</strong> — The  righteous  will  enjoy  shade  and springs.</p>
+<p><strong>77:42</strong> — And fruits that they desire.</p>
+<p><strong>77:43</strong> — Eat  and  drink  happily  in  return  for your works.</p>
+<p><strong>77:44</strong> — We thus reward the virtuous.</p>
+<p><strong>77:45</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:46</strong> — Yiyin ve geçici olarak keyfini çıkarın; siz suçlusunuz.</p>
-<p><strong>77:47</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:46</strong> — Eat  and  enjoy  temporarily;  you  are guilty.</p>
+<p><strong>77:47</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:48</strong> — Onlara “Rükû Edin” denildiğinde rükû etmezler.</p>
-<p><strong>77:49</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:50</strong> — Bundan başka hangi Hadis’e bağlı kalırlar?</p>
+<p><strong>77:48</strong> — When  they  are  told,  “Bow  down,” they do not bow down.</p>
+<p><strong>77:49</strong> — Woe on that day to the rejectors.</p>
+<p><strong>77:50</strong> — Which  Hadith,  other  than  this,  do they uphold?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>83:10</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>83:11</strong> — Yargı Günü’ne inanmazlar.</p>
-<p><strong>83:12</strong> — Haddi aşan, günahkâr kimse dışında hiç kimse onu inkâr etmez.</p>
-<p><strong>83:13</strong> — Vahiylerimiz ona okunduğunda der ki: “Geçmişin masalları!”</p>
-<p><strong>83:14</strong> — Doğrusu, onların kalpleri günahlarıyla örtülmüştür.</p>
+<p><strong>83:10</strong> — Woe on that day to the rejectors.</p>
+<p><strong>83:11</strong> — They do not believe in the Day of Judgment.</p>
+<p><strong>83:12</strong> — None disbelieves therein except the transgressor, the sinful.</p>
+<p><strong>83:13</strong> — When our revelations are recited to him, he says, “Tales from the past!”</p>
+<p><strong>83:14</strong> — Indeed, their hearts have become shielded by their sins.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>6:21</strong> — TANRI hakkında yalan uyduran veya O’nun vahiylerini reddedenden daha kötü kimdir? Haddi aşanlar asla başarılı olamazlar.</p>
-<p><strong>6:33</strong> — Söyledikleri şeyler yüzünden üzülebileceğini biliyoruz. Bilmelisin ki onların reddettikleri sen değilsin; kötülerin göz ardı ettiği TANRI’nın vahiyleridir.</p>
-<p><strong>6:34</strong> — Senden önceki elçiler de reddedilmişlerdir ve onlar reddedilme karşısında kararlılıkla sebat ettiler. Galibiyetimiz onlara ulaşıncaya dek zulme uğradılar. İşte asla değişmeyecek olan TANRI’nın sistemi böyledir. Elçilerimin tarihçesi böylece sana emsal teşkil etmektedir.</p>
+<p><strong>6:21</strong> — Who is more evil than one who lies about GOD, or rejects His revelations? The transgressors never succeed.</p>
+<p><strong>6:33</strong> — We know that you may be saddened by what they say. You should know that it is not you that they reject; it is GOD’s revelations that the wicked disregard.</p>
+<p><strong>6:34</strong> — Messengers before you have been rejected, and they steadfastly persevered in the face of rejection. They were persecuted until our victory came to them. Such is GOD’s system that will never change. The history of My messengers thus sets the precedents for you.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>10:39</strong> — Gerçekten de, onlar bunu irdelemeden, incelemeden ve anlamadan önce reddettiler. Onlardan öncekiler de böyle inkâr ettiler. Bu nedenle, haddi aşanların sonuçlarına dikkat et.</p>
-<p><strong>47:24</strong> — Neden Kuran’ı dikkatlice incelemiyorlar? Zihinleri üzerinde kilitler mi var?</p>
-<p><strong>39:18</strong> — Onlar tüm sözleri inceleyen, ardından en güzeline uyanlardır. Bunlar TANRI’nın rehberlik ettiği kimselerdir; bunlar akıl sahibi olanlardır.</p>
+<p><strong>10:39</strong> — Indeed,  they  have  rejected  this without  studying  and  examining  it, and  before  understanding  it.  Thus did  those  before  them  disbelieve. Therefore,  note  the  consequences for the transgressors.</p>
+<p><strong>47:24</strong> — Why do they not study the Quran carefully? Do they have locks on their minds?</p>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:8</strong> — Sonra inanan olmadıkları hâlde “Biz TANRI’ya ve Son Gün’e inanıyoruz” diyenler vardır.</p>
-<p><strong>2:9</strong> — Onlar TANRI’yı ve inananları aldatmaya çalışırken, farkında olmadan sadece kendilerini aldatırlar.</p>
-<p><strong>2:42</strong> — Bilerek, hakikate yalan karıştırmayın ve hakikati gizlemeyin.</p>
-<p><strong>2:44</strong> — Kutsal yazıyı okumanıza rağmen, kendinizi unutup insanları doğru kimseler olmaya mı teşvik ediyorsunuz? Anlamıyor musunuz?</p>
+<p><strong>2:8</strong> — Then there are those who say, “We believe in GOD and the Last Day,” while they are not believers.</p>
+<p><strong>2:9</strong> — In trying to deceive GOD and those who  believe,  they  only  deceive themselves without perceiving.</p>
+<p><strong>2:42</strong> — Do  not  confound  the  truth  with falsehood,  nor  shall  you  conceal  the truth, knowingly.</p>
+<p><strong>2:44</strong> — Do  you  exhort  the  people  to  be righteous,  while  forgetting  yourselves,  though  you  read  the  scripture? Do you not understand?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>45:7</strong> — Her suçlu uydurmacıya yazıklar olsun.*</p>
-<p><strong>45:8</strong> — TANRI’nın vahiyleri kendisine okunduğunda işitip de ardından sanki onları hiç işitmemiş gibi kendi yolunda kibirli bir şekilde ısrar eden kişi. İşte ona acı veren bir azabın sözünü ver.</p>
-<p><strong>39:45</strong> — TANRI TEK BAŞINA anıldığı zaman Ahirete inanmayanların kalpleri tiksintiyle daralır. Ancak O’nun yanında başkaları da anıldığı zaman, onlar tatmin olurlar.*</p>
+<p><strong>45:7</strong> — Woe to every fabricator, guilty.*</p>
+<p><strong>45:8</strong> — The  one  who  hears  GOD’s  revelations  recited  to  him,  then  insists  arrogantly  on  his  way,  as  if  he  never heard  them.  Promise  him  a  painful retribution.</p>
+<p><strong>39:45</strong> — When GOD ALONE is  mentioned, the  hearts  of  those  who  do  not believe in the Hereafter shrink with aversion. But when others are mentioned  beside  Him,  they  become satisfied.*</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:170</strong> — Onlara “TANRI’nın burada vahyettiğine uyun” denildiğinde, “Biz sadece ebeveynlerimizi yaparken bulduğumuz şeye uyarız” derler. Ya ebeveynleri anlamadılarsa ve rehberlik edilmemişlerse?</p>
-<p><strong>31:21</strong> — Onlara “TANRI’nın bu vahiylerine uyun” denildiğinde, “Hayır, biz sadece ebeveynlerimizi yaparken bulduğumuz şeye uyarız” derler. Ya şeytan onları Cehennemin şiddetli ızdırabına sürüklüyorsa?</p>
-<p><strong>9:31</strong> — Onlar TANRI’nın yerine kendi dinî liderlerini ve âlimlerini efendiler* edinmişlerdir. Başkaları da, Mesih Meryem’in oğlunu tanrılaştırdı. Onların hepsine, tek bir tanrıya tapmaları emredildi. O’ndan başka tanrı yoktur. O yüceltilsin, herhangi bir ortağa sahip olmanın çok üstünde.</p>
+<p><strong>2:170</strong> — When  they  are  told,  “Follow  what GOD  has  revealed  herein,”  they  say, “We  follow  only  what  we  found  our parents  doing.”  What  if  their  parents  did  not  understand,  and  were not guided?</p>
+<p><strong>31:21</strong> — When  they  are  told,  “Follow  these revelations  of  GOD,”  they  say,  “No, we  follow  only  what  we  found  our parents  doing.”  What  if  the  devil  is leading them to the agony of Hell?</p>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>17:36</strong> — Kendin için teyit etmediğin sürece, hiçbir bilgiyi kabul etme. Ben sana işitmeyi, görmeyi ve beyni verdim ve sen onları kullanmaktan sorumlusun.</p>
-<p><strong>49:6</strong> — Ey inananlar, eğer kötü bir kişi size herhangi bir haber getirirse öncelikle araştırın, yoksa cahillikten bazı insanlara adaletsizlik yaparsınız, sonra da yaptığınız şey için üzgün ve pişman olursunuz.</p>
-<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>53:32</strong> — Onlar, küçük suçlar dışında, büyük günahlardan ve ihlallerden kaçınırlar. Rabbinin bağışlaması engindir. Sizi yeryüzünden başlattığından beri ve annelerinizin karnında embriyo hâlindeyken bile O sizin tamamen farkınızdaydı. Bu nedenle, kendi kendinizi yükseltmeyin; O, doğruların tamamen farkındadır.</p>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+<p><strong>49:6</strong> — O you who believe, if a wicked person brings any news to you, you shall first investigate, lest you commit injustice towards some people, out of ignorance, then become sorry and remorseful for what you have done.</p>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
+<p><strong>53:32</strong> — They avoid gross sins and transgressions,  except  for  minor  offenses. Your Lord’s forgiveness is immense. He has been fully aware of you since He initiated you from the earth, and while you were embryos in your mothers’ bellies. Therefore, do not exalt yourselves; He is fully aware of the righteous.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>2:256</strong> — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.</p>
-<p><strong>10:99</strong> — Rabbin irade etmiş olsaydı, yeryüzündeki bütün insanlar inanmış olurlardı.* İnsanları inananlar olmaya zorlamak mı istiyorsun?</p>
-<p><strong>16:125</strong> — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.</p>
-<p><strong>6:108</strong> — Cehaletten TANRI’ya saygısızlık edip sövmesinler diye TANRI’nın yanında edindikleri putlara sövmeyin.  Biz her grubun işlerini kendi gözlerinde süsledik. En nihayetinde onlar Rablerine geri dönerler, sonra da O, yapmış oldukları her şeyi onlara haber verir.</p>
+<p><strong>2:256</strong> — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.</p>
+<p><strong>10:99</strong> — Had  your  Lord  willed,  all  the  people  on  earth  would  have  believed.* Do you  want to  force  the people  to become believers?</p>
+<p><strong>16:125</strong> — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.</p>
+<p><strong>6:108</strong> — Do not curse the idols they set up beside GOD, lest they blaspheme and curse GOD, out of ignorance. We have adorned the works of every group in their eyes. Ultimately, they return to their Lord, then He informs them of everything they had done.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
-<p><strong>6:54</strong> — Vahiylerimize inananlar sana geldiklerinde de ki: “Selamun Aleykum (Esenlik üzerinize olsun). Rabbiniz merhametin Kendi niteliği olduğunu hükme bağladı. Nitekim sizden her kim cehaletten dolayı bir suç işler ve ondan sonra tövbe edip kendini düzeltirse, o zaman O Bağışlayandır, En Merhametlidir.”</p>
-<p><strong>4:110</strong> — Kötülük işleyen veya nefsine haksızlık eden herkes, sonrasında bağışlanma için TANRI’ya yalvarırsa, TANRI’yı Bağışlayan, En Merhametli olarak bulacaktır.</p>
+<p><strong>39:53</strong> — Proclaim: “O My servants who exceeded the limits, never despair of GOD’s mercy. For GOD forgives all sins. He is the Forgiver, Most Merciful.”</p>
+<p><strong>6:54</strong> — When  those  who  believe  in  our revelations  come  to  you,  you  shall say,  “Salãmun  ‘Alaykum  (Peace  be upon  you).  Your  Lord  has  decreed that  mercy  is  His  attribute.  Thus, anyone  among  you  who  commits  a transgression  out  of  ignorance,  and repents  thereafter  and  reforms, then  He  is  Forgiving,  Most  Merciful.”</p>
+<p><strong>4:110</strong> — Anyone  who  commits  evil,  or wrongs  his  soul,  then  implores  GOD for  forgiveness,  will  find  GOD  Forgiving, Most Merciful.</p>
 </blockquote>
 </section>
 </div>

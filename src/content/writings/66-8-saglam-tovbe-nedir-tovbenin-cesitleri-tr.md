@@ -101,37 +101,86 @@ Tarih: 11.11.2026
 
 Yer: Mersin
 
-## Özet
-
-> **66:8** — Ey inananlar, TANRI’ya sağlam bir tövbe edin. Rabbiniz o zaman günahlarınızı örtecek ve sizi akan nehirler bulunan bahçelere kabul edecektir. O gün TANRI, peygamberi ve onunla birlikte inanmış olanları hayal kırıklığına uğratmayacaktır. Onların ışıkları, önlerine ve sağlarına doğru yayılacaktır. Diyecekler ki: “Rabbimiz, ışığımızı bizim için tamamla ve bizi bağışla; Sen Her Şeye Gücü Yetensin.”
-
-> **4:17** — Tövbe, TANRI tarafından, günaha cehaletten dolayı düşüp de ardından hemen tövbe eden kimselerden kabul edilir. TANRI onları kurtarır. TANRI Her Şeyi Bilendir, En Bilgedir.
-
-> **4:18** — Ölüm kendilerine gelinceye kadar günah işleyen, ardından da “Ben şimdi tövbe ediyorum” diyenlerin tövbesi kabul edilmez. İnkârcı olarak ölenlerden de kabul edilmez. Bunlar için biz acı veren bir azap hazırladık.
-
-> **39:53** — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”
-
-> **39:54** — Azap sizi yakalamadan önce Rabbinize itaat edin ve O’na tümüyle teslim olun; sonra size yardım edilemez.
-
-> **3:135** — Eğer günaha düşerlerse ya da nefislerine haksızlık ederlerse, TANRI’yı hatırlarlar ve günahları için bağışlanma dilerler—günahları TANRI’dan başka kim bağışlar ki—ve bilerek günahlarda ısrar etmezler.
-
-> **6:54** — Vahiylerimize inananlar sana geldiklerinde de ki: “Selamun Aleykum (Esenlik üzerinize olsun). Rabbiniz merhametin Kendi niteliği olduğunu hükme bağladı. Nitekim sizden her kim cehaletten dolayı bir suç işler ve ondan sonra tövbe edip kendini düzeltirse, o zaman O Bağışlayandır, En Merhametlidir.”
-
-> **2:160** — Tövbe eden, kendini düzelten ve ilan edenlere gelince, Ben onları kurtarırım. Ben Kurtarıcıyım, En Merhametliyim.
-
-> **25:70** — Muaf tutulanlar, tövbe eden, inanan ve doğru bir hayat süren kimselerdir. TANRI onların günahlarını sevaplara dönüştürür. TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **5:39** — Eğer biri bu suçu işledikten sonra tövbe edip kendini düzeltirse, TANRI onu kurtarır. TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **9:102** — Günahlarını itiraf etmiş olan başkaları da vardır; onlar iyi eylemleri kötü eylemlerle karıştırmışlardır. TANRI onları kurtarmayı irade eder, çünkü TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **9:118** — Geride kalan o üçü de (kurtarıldı). Geniş yeryüzü onlara o kadar dar gelmişti ki, neredeyse kendileri hakkındaki tüm ümitlerini keseceklerdi. Sonunda O’na kaçmak dışında, TANRI’dan kaçış olmadığının farkına vardılar. Sonra O, tövbe etsinler diye onları kurtardı. TANRI Kurtarıcıdır, En Merhametlidir.
-
-> **4:146** — Sadece tövbe edenler, kendilerini düzeltenler, TANRI’ya sımsıkı tutunanlar ve dinlerini mutlak şekilde yalnızca TANRI’ya adayanlar, inananlarla beraber sayılacaklardır. TANRI inananları büyük bir mükâfatla nimetlendirecektir.
-
-> **20:82** — Ben mutlaka tövbe eden, inanan, doğru bir hayat süren ve kararlılıkla hidayette kalanları Bağışlayanım.
-
-> **42:25** — O’nun kullarından tövbeyi kabul eden ve günahları örten O’dur. O, yaptığınız her şeyin tamamen farkındadır.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>66:8</strong> — Ey inananlar, TANRI’ya sağlam bir tövbe edin. Rabbiniz o zaman günahlarınızı örtecek ve sizi akan nehirler bulunan bahçelere kabul edecektir. O gün TANRI, peygamberi ve onunla birlikte inanmış olanları hayal kırıklığına uğratmayacaktır. Onların ışıkları, önlerine ve sağlarına doğru yayılacaktır. Diyecekler ki: “Rabbimiz, ışığımızı bizim için tamamla ve bizi bağışla; Sen Her Şeye Gücü Yetensin.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:17</strong> — Tövbe, TANRI tarafından, günaha cehaletten dolayı düşüp de ardından hemen tövbe eden kimselerden kabul edilir. TANRI onları kurtarır. TANRI Her Şeyi Bilendir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:18</strong> — Ölüm kendilerine gelinceye kadar günah işleyen, ardından da “Ben şimdi tövbe ediyorum” diyenlerin tövbesi kabul edilmez. İnkârcı olarak ölenlerden de kabul edilmez. Bunlar için biz acı veren bir azap hazırladık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:54</strong> — Azap sizi yakalamadan önce Rabbinize itaat edin ve O’na tümüyle teslim olun; sonra size yardım edilemez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:135</strong> — Eğer günaha düşerlerse ya da nefislerine haksızlık ederlerse, TANRI’yı hatırlarlar ve günahları için bağışlanma dilerler—günahları TANRI’dan başka kim bağışlar ki—ve bilerek günahlarda ısrar etmezler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:54</strong> — Vahiylerimize inananlar sana geldiklerinde de ki: “Selamun Aleykum (Esenlik üzerinize olsun). Rabbiniz merhametin Kendi niteliği olduğunu hükme bağladı. Nitekim sizden her kim cehaletten dolayı bir suç işler ve ondan sonra tövbe edip kendini düzeltirse, o zaman O Bağışlayandır, En Merhametlidir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:160</strong> — Tövbe eden, kendini düzelten ve ilan edenlere gelince, Ben onları kurtarırım. Ben Kurtarıcıyım, En Merhametliyim.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:70</strong> — Muaf tutulanlar, tövbe eden, inanan ve doğru bir hayat süren kimselerdir. TANRI onların günahlarını sevaplara dönüştürür. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:39</strong> — Eğer biri bu suçu işledikten sonra tövbe edip kendini düzeltirse, TANRI onu kurtarır. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:102</strong> — Günahlarını itiraf etmiş olan başkaları da vardır; onlar iyi eylemleri kötü eylemlerle karıştırmışlardır. TANRI onları kurtarmayı irade eder, çünkü TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:118</strong> — Geride kalan o üçü de (kurtarıldı). Geniş yeryüzü onlara o kadar dar gelmişti ki, neredeyse kendileri hakkındaki tüm ümitlerini keseceklerdi. Sonunda O’na kaçmak dışında, TANRI’dan kaçış olmadığının farkına vardılar. Sonra O, tövbe etsinler diye onları kurtardı. TANRI Kurtarıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:146</strong> — Sadece tövbe edenler, kendilerini düzeltenler, TANRI’ya sımsıkı tutunanlar ve dinlerini mutlak şekilde yalnızca TANRI’ya adayanlar, inananlarla beraber sayılacaklardır. TANRI inananları büyük bir mükâfatla nimetlendirecektir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>20:82</strong> — Ben mutlaka tövbe eden, inanan, doğru bir hayat süren ve kararlılıkla hidayette kalanları Bağışlayanım.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:25</strong> — O’nun kullarından tövbeyi kabul eden ve günahları örten O’dur. O, yaptığınız her şeyin tamamen farkındadır.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

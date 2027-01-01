@@ -79,9 +79,14 @@ topics:
 
 Makalenin temel amacı, ayetleri diğer ilgili ayetlerle birlikte düşünmek; TANRI’nın birliğine şahitliğin bilgi, adalet, doğruluk ve teslimiyet bakımından insan hayatında ne anlama geldiğini samimi ve derin bir dille ortaya koymaktır.
 
-## Özet
-
-29:53 üzerine bu tefekkür, hemen gelmeyen azabı başkalarının hesabını beklemekten önce kendi sorumluluğumla yüzleşme vesilesi olarak ele alıyor. 18:58 ve 35:45 ışığında mühletin değerini düşünürken, hayatın devamını bir masumiyet veya dokunulmazlık belgesi saymama ihtiyacı öne çıkıyor. Merhametten ümit kesmemek, tövbeyi ertelememek, yanlışı düzeltmek ve haksızlığa uğrayanın hakkını gözetmek aynı ahlaki sorumluluğun içinde buluşuyor. Bilgi, şahitlik ve dini otorite konuları da bu çerçevede ele alınıyor: TANRI’nın birliğine şahitlik ederken kendi yargımı mutlaklaştırmamak. Yazının merkezindeki kişisel soru şu: Bana verilen zamanı, değişmem gerekmediğinin güvencesi olarak mı, yoksa doğruya yönelmenin değerini hatırlayarak mı yaşıyorum?
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p>29:53 üzerine bu tefekkür, hemen gelmeyen azabı başkalarının hesabını beklemekten önce kendi sorumluluğumla yüzleşme vesilesi olarak ele alıyor. 18:58 ve 35:45 ışığında mühletin değerini düşünürken, hayatın devamını bir masumiyet veya dokunulmazlık belgesi saymama ihtiyacı öne çıkıyor. Merhametten ümit kesmemek, tövbeyi ertelememek, yanlışı düzeltmek ve haksızlığa uğrayanın hakkını gözetmek aynı ahlaki sorumluluğun içinde buluşuyor. Bilgi, şahitlik ve dini otorite konuları da bu çerçevede ele alınıyor: TANRI’nın birliğine şahitlik ederken kendi yargımı mutlaklaştırmamak. Yazının merkezindeki kişisel soru şu: Bana verilen zamanı, değişmem gerekmediğinin güvencesi olarak mı, yoksa doğruya yönelmenin değerini hatırlayarak mı yaşıyorum?</p>
+</section>
+</div>
+</details>
 
 ## Giriş
 

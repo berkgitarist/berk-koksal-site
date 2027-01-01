@@ -101,55 +101,131 @@ topics:
 
 **Yer:** Mersin
 
-## Özet
-
-> **67:11** — Böylece, onlar günahlarını itiraf ettiler. Cehennem sakinlerine yazıklar olsun.
-
-> **67:8** — Hiddetinden neredeyse patlar. Ne zaman içine bir grup atılsa, onun bekçileri onlara “Bir uyarıcı almadınız mı?” diye sorarlar.
-
-> **67:9** — Cevap verirler: “Evet öyle; bize bir uyarıcı gerçekten de geldi, ancak biz inkâr edip şöyle dedik: ‘TANRI hiçbir şey vahyetmedi. Siz tümüyle sapmışsınız.’ ”
-
-> **67:10** — Ayrıca derler ki, “Eğer işitmiş ya da anlamış olsaydık, Cehennem sakinleri arasında olmazdık!”
-
-> **9:102** — Günahlarını itiraf etmiş olan başkaları da vardır; onlar iyi eylemleri kötü eylemlerle karıştırmışlardır. TANRI onları kurtarmayı irade eder, çünkü TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **40:11** — Onlar diyecekler ki: “Rabbimiz, bizi iki kez ölüme koydun* ve bize iki hayat verdin; artık günahlarımızı itiraf ettik. Herhangi bir çıkış yolu var mı?”
-
-> **4:17** — Tövbe, TANRI tarafından, günaha cehaletten dolayı düşüp de ardından hemen tövbe eden kimselerden kabul edilir. TANRI onları kurtarır. TANRI Her Şeyi Bilendir, En Bilgedir.
-
-> **4:18** — Ölüm kendilerine gelinceye kadar günah işleyen, ardından da “Ben şimdi tövbe ediyorum” diyenlerin tövbesi kabul edilmez. İnkârcı olarak ölenlerden de kabul edilmez. Bunlar için biz acı veren bir azap hazırladık.
-
-> **6:27** — Onları cehennem ateşiyle yüzleştiklerinde bir görebilseydin! O zaman, “Yazıklar olsun bize. Ah, keşke geri dönebilsek ve Rabbimizin vahiylerini asla reddetmesek ve inananlara katılsak” derler.
-
-> **6:28** — Aslına bakılırsa, (onlar bunu sadece şu sebepten söylerler ki) onların sırları ifşa olmuştur. Eğer geri dönerlerse tam olarak aynı suçları işleyeceklerdir.* Onlar yalancıdır.
-
-> **23:106** — Diyecekler ki: “Rabbimiz, kötülüğümüz bizi alt etti ve biz sapmış halk idik.
-
-> **23:107** — “Rabbimiz, bizi buradan çıkar; (eski davranışımıza) geri dönersek, o zaman biz gerçekten kötü olanlarız.”
-
-> **35:37** — Onlar orada şöyle haykırırlar: “Rabbimiz, eğer bizi buradan çıkarırsan, vaktiyle yaptığımız işler yerine doğruluğa çalışacağız.” Biz size, dikkate alabilecekler için aralıksız hatırlatmalar ile bir ömür boyu şans vermedik mi? Uyarıcı almadınız mı? Öyleyse, (sonuçlarını) tadın. Haddi aşanların kendilerine yardım edecek hiç kimsesi olmayacaktır.
-
-> **33:67** — Ayrıca diyecekler ki: “Rabbimiz, sahiplerimize ve liderlerimize itaat ettik, ama onlar bizi saptırdılar.
-
-> **36:65** — O gün ağızlarını mühürleyeceğiz; elleri ve ayakları yapmış oldukları her şeye şahitlik edecek.
-
-> **18:49** — Kayıt gösterilecek ve suçluları onun içeriğinden korkar hâlde göreceksin. Diyecekler ki: “Yazıklar olsun bize. Bu defter nasıl oluyor da küçük ya da büyük hiçbir şeyi saymadan bırakmıyor?” Yapmış oldukları her şeyi ortaya konmuş bulacaklar. Rabbin hiç kimseye karşı asla adaletsiz değildir.
-
-> **74:42** — “Sizi bu azaba ne getirdi?”
-
-> **74:43** — Onlar da diyecekler ki: “Biz iletişim dualarını (Namazı) gözetmedik.
-
-> **74:44** — “Fakirleri doyurmadık.
-
-> **74:45** — “Bocalayanlarla beraber bocaladık.
-
-> **74:46** — “Yargı Günü’nü inkâr ettik.
-
-> **74:47** — “Ta ki kesinliğin bize şu anki gelişine dek.”
-
-> **39:53** — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”
-
-> **39:54** — Azap sizi yakalamadan önce Rabbinize itaat edin ve O’na tümüyle teslim olun; sonra size yardım edilemez.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:11</strong> — Böylece, onlar günahlarını itiraf ettiler. Cehennem sakinlerine yazıklar olsun.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:8</strong> — Hiddetinden neredeyse patlar. Ne zaman içine bir grup atılsa, onun bekçileri onlara “Bir uyarıcı almadınız mı?” diye sorarlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:9</strong> — Cevap verirler: “Evet öyle; bize bir uyarıcı gerçekten de geldi, ancak biz inkâr edip şöyle dedik: ‘TANRI hiçbir şey vahyetmedi. Siz tümüyle sapmışsınız.’ ”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:10</strong> — Ayrıca derler ki, “Eğer işitmiş ya da anlamış olsaydık, Cehennem sakinleri arasında olmazdık!”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:102</strong> — Günahlarını itiraf etmiş olan başkaları da vardır; onlar iyi eylemleri kötü eylemlerle karıştırmışlardır. TANRI onları kurtarmayı irade eder, çünkü TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>40:11</strong> — Onlar diyecekler ki: “Rabbimiz, bizi iki kez ölüme koydun* ve bize iki hayat verdin; artık günahlarımızı itiraf ettik. Herhangi bir çıkış yolu var mı?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:17</strong> — Tövbe, TANRI tarafından, günaha cehaletten dolayı düşüp de ardından hemen tövbe eden kimselerden kabul edilir. TANRI onları kurtarır. TANRI Her Şeyi Bilendir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:18</strong> — Ölüm kendilerine gelinceye kadar günah işleyen, ardından da “Ben şimdi tövbe ediyorum” diyenlerin tövbesi kabul edilmez. İnkârcı olarak ölenlerden de kabul edilmez. Bunlar için biz acı veren bir azap hazırladık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:27</strong> — Onları cehennem ateşiyle yüzleştiklerinde bir görebilseydin! O zaman, “Yazıklar olsun bize. Ah, keşke geri dönebilsek ve Rabbimizin vahiylerini asla reddetmesek ve inananlara katılsak” derler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:28</strong> — Aslına bakılırsa, (onlar bunu sadece şu sebepten söylerler ki) onların sırları ifşa olmuştur. Eğer geri dönerlerse tam olarak aynı suçları işleyeceklerdir.* Onlar yalancıdır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:106</strong> — Diyecekler ki: “Rabbimiz, kötülüğümüz bizi alt etti ve biz sapmış halk idik.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:107</strong> — “Rabbimiz, bizi buradan çıkar; (eski davranışımıza) geri dönersek, o zaman biz gerçekten kötü olanlarız.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:37</strong> — Onlar orada şöyle haykırırlar: “Rabbimiz, eğer bizi buradan çıkarırsan, vaktiyle yaptığımız işler yerine doğruluğa çalışacağız.” Biz size, dikkate alabilecekler için aralıksız hatırlatmalar ile bir ömür boyu şans vermedik mi? Uyarıcı almadınız mı? Öyleyse, (sonuçlarını) tadın. Haddi aşanların kendilerine yardım edecek hiç kimsesi olmayacaktır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>33:67</strong> — Ayrıca diyecekler ki: “Rabbimiz, sahiplerimize ve liderlerimize itaat ettik, ama onlar bizi saptırdılar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:65</strong> — O gün ağızlarını mühürleyeceğiz; elleri ve ayakları yapmış oldukları her şeye şahitlik edecek.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>18:49</strong> — Kayıt gösterilecek ve suçluları onun içeriğinden korkar hâlde göreceksin. Diyecekler ki: “Yazıklar olsun bize. Bu defter nasıl oluyor da küçük ya da büyük hiçbir şeyi saymadan bırakmıyor?” Yapmış oldukları her şeyi ortaya konmuş bulacaklar. Rabbin hiç kimseye karşı asla adaletsiz değildir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:42</strong> — “Sizi bu azaba ne getirdi?”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:43</strong> — Onlar da diyecekler ki: “Biz iletişim dualarını (Namazı) gözetmedik.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:44</strong> — “Fakirleri doyurmadık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:45</strong> — “Bocalayanlarla beraber bocaladık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:46</strong> — “Yargı Günü’nü inkâr ettik.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>74:47</strong> — “Ta ki kesinliğin bize şu anki gelişine dek.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:54</strong> — Azap sizi yakalamadan önce Rabbinize itaat edin ve O’na tümüyle teslim olun; sonra size yardım edilemez.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

@@ -89,27 +89,45 @@ The Quran confronts me with an extraordinary description: **believers are presen
 
 I want to avoid replacing one sentimental certainty with another. In my reflection on <a href="https://berkkoksal.com/writings/responding_to_evil_with_what_is_best_en/" target="_blank" rel="noopener noreferrer">Responding to Evil with What Is Best</a>, I considered the difficult relationship between justice and forgiveness. The same tension enters the home. Can love be used to excuse wrongdoing? Can loyalty to truth become a justification for cruelty toward someone I love? I want to think through these questions without calling an entire human relationship false and without turning it into an unquestionable source of authority.
 
-## Summary
-
-> **49:10**
->
-> إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ
->
-> The believers are members of one family; you shall keep the peace within your family and reverence GOD, that you may attain mercy.
->
-> İnananlar tek bir ailenin fertleridir; ailenizde barışı muhafaza edin ve TANRI’ya derin saygı duyun ki merhamete erişesiniz.
-
-Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **11:46** — He said, “O Noah, he is not of your family. It is unrighteous to ask Me for something you do not know.* I enlighten you, lest you be like the ignorant.”
-
-> **52:21** — For those who believed, and their children  also  followed  them  in belief, we will have their children join them. We never fail to reward them for any work. Every person is paid for what he did.
-
-> **13:23** — They  enter  the  gardens  of  Eden, together  with  the  righteous  among their  parents,  their  spouses,  and their  children.  The  angels  will  enter to them from every door.
-
-> **17:23** — Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.
-
-> **23:101** — When  the  horn  is  blown,  no  relations  among  them  will  exist  on  that day,  nor  will  they  care  about  one another.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:10</strong></p>
+<p dir="rtl" lang="ar">إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ</p>
+<p lang="en">The believers are members of one family; you shall keep the peace within your family and reverence GOD, that you may attain mercy.</p>
+<p lang="tr">İnananlar tek bir ailenin fertleridir; ailenizde barışı muhafaza edin ve TANRI’ya derin saygı duyun ki merhamete erişesiniz.</p>
+</blockquote>
+<p>Source: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>11:46</strong> — He said, “O Noah, he is not of your family. It is unrighteous to ask Me for something you do not know.* I enlighten you, lest you be like the ignorant.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>52:21</strong> — For those who believed, and their children  also  followed  them  in belief, we will have their children join them. We never fail to reward them for any work. Every person is paid for what he did.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>13:23</strong> — They  enter  the  gardens  of  Eden, together  with  the  righteous  among their  parents,  their  spouses,  and their  children.  The  angels  will  enter to them from every door.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:23</strong> — Your  Lord  has  decreed  that  you shall not worship except Him, and your parents shall be honored. As long as one or both of them live, you shall never say to them, “Uff” (the slightest gesture of annoyance), nor shall you shout at them; you shall treat them amicably.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>23:101</strong> — When  the  horn  is  blown,  no  relations  among  them  will  exist  on  that day,  nor  will  they  care  about  one another.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. The Family of Believers: What Makes It a Family?
 

@@ -94,27 +94,45 @@ Hayatta beni en çok etkileyen şeylerden bazıları elimden çıkanlar; bazıla
 
 <a href="https://berkkoksal.com/tr/writings/yalniz-tanriyi-sevmek-tr/" target="_blank" rel="noopener noreferrer">Yalnız TANRI'yı Sevmek</a> tefekkürümde sevdiğim şeylerin TANRI'nın yerini alması tehlikesini düşünmüştüm. <a href="https://berkkoksal.com/tr/writings/kotuluge_en_guzel_karsilik_tr/" target="_blank" rel="noopener noreferrer">Kötülüğe En Güzel Karşılık</a> yazısında ise bir acının adalet ve davranışla ilişkisini ele almıştım. Şimdi ikisi aynı soruda buluşuyor: Bir kaybın beni ne kadar yöneteceğine, bir başarının beni kim sanacağıma karar vermesine izin verecek miyim?
 
-## Özet
-
-> **57:23**
->
-> لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ
->
-> Thus,  you  should  not  grieve  over anything  you  miss,  nor  be  proud  of anything  He  has  bestowed  upon you. GOD does not love those who are boastful, proud.
->
-> Bu yüzden, kaçırdığınız hiçbir şeye üzülmemeli, O’nun size ihsan ettiği hiçbir şeyle de gururlanmamalısınız. TANRI, böbürlenen, gururlu kimseleri sevmez.
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-> **57:22** — Yeryüzünde ya da size olan her şey, yaratılıştan bile önce, zaten kaydedilmiştir. Bunu yapmak TANRI için kolaydır.
-
-> **12:84** — “Ben Yusuf’a üzülüyorum” diyerek onlardan yüz çevirdi. Gözleri çok fazla üzülmekten beyaza döndü; o hakikaten üzgündü.
-
-> **10:58** — De ki: “TANRI’nın lütfu ve merhametiyle sevinsinler.” Bu, biriktirebilecekleri herhangi bir servetten çok daha iyidir.
-
-> **27:40** — Kitaptan bilgi sahibi olanı dedi ki: “Sen göz açıp kapayıncaya kadar onu sana getirebilirim.” Önüne onun yerleştiğini gördüğünde dedi ki: “Bu, Rabbimden bir nimettir, benim minnettar mı yoksa nankör mü olduğumu göstermek için beni onunla test ediyor. Kim minnettar olursa kendi iyiliği için minnettar olur ve kim nankör olursa, zira Rabbim ona muhtaç değildir, En Şereflidir.”
-
-> **57:24** — Onlar cimridirler, insanlara da cimri olmayı tembih ederler. Eğer biri yüz çevirirse, o zaman TANRI Zengindir, Övgüye Layık Olandır.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:23</strong></p>
+<p dir="rtl" lang="ar">لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ</p>
+<p lang="en">Thus,  you  should  not  grieve  over anything  you  miss,  nor  be  proud  of anything  He  has  bestowed  upon you. GOD does not love those who are boastful, proud.</p>
+<p lang="tr">Bu yüzden, kaçırdığınız hiçbir şeye üzülmemeli, O’nun size ihsan ettiği hiçbir şeyle de gururlanmamalısınız. TANRI, böbürlenen, gururlu kimseleri sevmez.</p>
+</blockquote>
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:22</strong> — Yeryüzünde ya da size olan her şey, yaratılıştan bile önce, zaten kaydedilmiştir. Bunu yapmak TANRI için kolaydır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>12:84</strong> — “Ben Yusuf’a üzülüyorum” diyerek onlardan yüz çevirdi. Gözleri çok fazla üzülmekten beyaza döndü; o hakikaten üzgündü.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>10:58</strong> — De ki: “TANRI’nın lütfu ve merhametiyle sevinsinler.” Bu, biriktirebilecekleri herhangi bir servetten çok daha iyidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>27:40</strong> — Kitaptan bilgi sahibi olanı dedi ki: “Sen göz açıp kapayıncaya kadar onu sana getirebilirim.” Önüne onun yerleştiğini gördüğünde dedi ki: “Bu, Rabbimden bir nimettir, benim minnettar mı yoksa nankör mü olduğumu göstermek için beni onunla test ediyor. Kim minnettar olursa kendi iyiliği için minnettar olur ve kim nankör olursa, zira Rabbim ona muhtaç değildir, En Şereflidir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>57:24</strong> — Onlar cimridirler, insanlara da cimri olmayı tembih ederler. Eğer biri yüz çevirirse, o zaman TANRI Zengindir, Övgüye Layık Olandır.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Tek Ayette İki Uç: Kaybın Acısı ve Kazancın Gururu
 

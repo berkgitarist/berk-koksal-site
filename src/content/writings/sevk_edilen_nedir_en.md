@@ -139,155 +139,155 @@ So my question changes. It is not only who was dispatched, but **who dispatches,
 <blockquote>
 <p><strong>77:1</strong></p>
 <p lang="ar" dir="rtl">وَٱلْمُرْسَلَـٰتِ عُرْفًۭا</p>
-<p><em>(Angels) dispatched in succession.</em></p>
-<p>(Melekler) ardı ardına sevk edildiler.</p>
+<p lang="en"><em>(Angels) dispatched in succession.</em></p>
+<p lang="tr">(Melekler) ardı ardına sevk edildiler.</p>
 <p><small>Kaynak / Source: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a></small></p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:2</strong> — Rüzgârı sürmeye.</p>
-<p><strong>77:3</strong> — Bulutları harekete geçirmeye.</p>
+<p><strong>77:2</strong> — To drive the wind.</p>
+<p><strong>77:3</strong> — Stir up clouds.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:4</strong> — Rızıkları dağıtmaya.</p>
+<p><strong>77:4</strong> — Distribute the provisions.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:5</strong> — Mesajları iletmeye.</p>
-<p><strong>77:6</strong> — Müjdenin yanı sıra uyarıları da.</p>
+<p><strong>77:5</strong> — Deliver messages.</p>
+<p><strong>77:6</strong> — Good news, as well as warnings.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:7</strong> — Vadedilen şey gerçekleşecektir.</p>
+<p><strong>77:7</strong> — What  is  promised  will  come  to pass.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:8</strong> — Böylelikle, yıldızlar söndürüldüğünde.</p>
-<p><strong>77:9</strong> — Gökyüzü açıldığında.</p>
-<p><strong>77:10</strong> — Dağlar infilak ettirildiğinde.</p>
-<p><strong>77:11</strong> — Elçiler toplandığında.</p>
-<p><strong>77:12</strong> — İşte bu, belirlenmiş gündür.</p>
-<p><strong>77:13</strong> — Karar Günü’dür.</p>
+<p><strong>77:8</strong> — Thus, when the stars are put out.</p>
+<p><strong>77:9</strong> — The sky is opened up.</p>
+<p><strong>77:10</strong> — The mountains are blown up.</p>
+<p><strong>77:11</strong> — The messengers are summoned.</p>
+<p><strong>77:12</strong> — That is the appointed day.</p>
+<p><strong>77:13</strong> — The Day of Decision.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:14</strong> — Ne Karar Günü ama!</p>
-<p><strong>77:15</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:16</strong> — Biz önceki nesilleri imha etmedik mi?</p>
-<p><strong>77:17</strong> — Sonra diğerlerinin onları takip etmesini sağlamadık mı?</p>
-<p><strong>77:18</strong> — Suçlulara yaptığımız budur.</p>
-<p><strong>77:19</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:14</strong> — What a Day of Decision!</p>
+<p><strong>77:15</strong> — Woe on that day to the rejectors.</p>
+<p><strong>77:16</strong> — Did we not annihilate the earlier generations?</p>
+<p><strong>77:17</strong> — Then   we   made   others   follow them?</p>
+<p><strong>77:18</strong> — This is what we do to the criminals.</p>
+<p><strong>77:19</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:20</strong> — Biz sizi basit bir sıvıdan yaratmadık mı?*</p>
-<p><strong>77:21</strong> — Sonra onu iyi korunmuş bir depoya yerleştirdik.</p>
-<p><strong>77:22</strong> — Spesifik bir süre için.</p>
-<p><strong>77:23</strong> — Onu tam olarak ölçtük.* Biz en iyi tasarımcılarız.</p>
-<p><strong>77:24</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:20</strong> — Did we not create you from a lowly liquid?*</p>
+<p><strong>77:21</strong> — Then we placed it in a well-protected repository.</p>
+<p><strong>77:22</strong> — For a specific period.</p>
+<p><strong>77:23</strong> — We measured it precisely.* We are the best designers.</p>
+<p><strong>77:24</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:25</strong> — Biz yeryüzünü bir mesken yapmadık mı?</p>
-<p><strong>77:26</strong> — Hem diriler için hem de ölüler için?</p>
-<p><strong>77:27</strong> — Onun üzerine yüksek dağlar yerleştirdik ve size içmeniz için tatlı su sağladık.</p>
-<p><strong>77:28</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:25</strong> — Did  we  not  make  the  earth  an abode?</p>
+<p><strong>77:26</strong> — For the living and the dead?</p>
+<p><strong>77:27</strong> — We placed on it high mountains, and provided you with fresh water to drink.</p>
+<p><strong>77:28</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:29</strong> — Vaktiyle inkâr ettiğiniz şeye gidin.</p>
-<p><strong>77:30</strong> — Üç farklı yoğunluktaki bir gölgeye gidin.</p>
-<p><strong>77:31</strong> — Yine de o ne serinlik sağlar, ne de sıcaktan koruma.</p>
-<p><strong>77:32</strong> — O, köşkler kadar büyük kıvılcımlar saçar.</p>
-<p><strong>77:33</strong> — Develerin rengi kadar sarıdır.</p>
-<p><strong>77:34</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:29</strong> — Go  to  what  you  used  to  disbelieve in.</p>
+<p><strong>77:30</strong> — Go to a shade of three different densities.</p>
+<p><strong>77:31</strong> — Yet, it provides neither coolness, nor protection from the heat.</p>
+<p><strong>77:32</strong> — It throws sparks as big as mansions.</p>
+<p><strong>77:33</strong> — As yellow as the color of camels.</p>
+<p><strong>77:34</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:35</strong> — İşte o gün konuşmazlar.</p>
-<p><strong>77:36</strong> — Özür dilemek için kendilerine izin de verilmez.</p>
-<p><strong>77:37</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:38</strong> — Bu, Karar Günü’dür. Sizi de önceki nesilleri de topladık.</p>
-<p><strong>77:39</strong> — Eğer herhangi bir planınız varsa, haydi plan kurun.</p>
-<p><strong>77:40</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:35</strong> — That is the day they do not speak.</p>
+<p><strong>77:36</strong> — Nor are they given permission to apologize.</p>
+<p><strong>77:37</strong> — Woe on that day to the rejectors.</p>
+<p><strong>77:38</strong> — This is the Day of Decision. We have summoned you and the previous generations.</p>
+<p><strong>77:39</strong> — If you have any schemes, go ahead and scheme.</p>
+<p><strong>77:40</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:41</strong> — Doğrular gölgenin ve nehirlerin keyfini çıkaracaklar.</p>
-<p><strong>77:42</strong> — Ve arzuladıkları meyvelerin.</p>
-<p><strong>77:43</strong> — İşlerinizin karşılığında mutlulukla yiyin ve için.</p>
-<p><strong>77:44</strong> — Biz erdemlileri işte böyle ödüllendiririz.</p>
-<p><strong>77:45</strong> — O gün, reddedicilerin vay hâline.</p>
+<p><strong>77:41</strong> — The  righteous  will  enjoy  shade  and springs.</p>
+<p><strong>77:42</strong> — And fruits that they desire.</p>
+<p><strong>77:43</strong> — Eat  and  drink  happily  in  return  for your works.</p>
+<p><strong>77:44</strong> — We thus reward the virtuous.</p>
+<p><strong>77:45</strong> — Woe on that day to the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>77:46</strong> — Yiyin ve geçici olarak keyfini çıkarın; siz suçlusunuz.</p>
-<p><strong>77:47</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:48</strong> — Onlara “Rükû Edin” denildiğinde rükû etmezler.</p>
-<p><strong>77:49</strong> — O gün, reddedicilerin vay hâline.</p>
-<p><strong>77:50</strong> — Bundan başka hangi Hadis’e bağlı kalırlar?</p>
+<p><strong>77:46</strong> — Eat  and  enjoy  temporarily;  you  are guilty.</p>
+<p><strong>77:47</strong> — Woe on that day to the rejectors.</p>
+<p><strong>77:48</strong> — When  they  are  told,  “Bow  down,” they do not bow down.</p>
+<p><strong>77:49</strong> — Woe on that day to the rejectors.</p>
+<p><strong>77:50</strong> — Which  Hadith,  other  than  this,  do they uphold?</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>35:1</strong> — Gökleri ve yeryüzünü Başlatan, melekleri iki, üç ve dört kanatlı elçiler olmak üzere görevlendiren TANRI’ya övgüler olsun. O, yaratılışı irade ettiği gibi artırır. TANRI Her Şeye Gücü Yetendir.</p>
-<p><strong>22:75</strong> — TANRI, melekler arasından da, insanlar arasından da elçiler seçer. TANRI İşitendir, Görendir.</p>
+<p><strong>35:1</strong> — Praise be to GOD, Initiator of the heavens  and  the  earth,  and  appointer of the angels to be messengers  with  wings—two,  three,  and four (wings). He increases the creation  as  He  wills.  GOD  is  Omnipotent.</p>
+<p><strong>22:75</strong> — GOD  chooses  from  among  the  angels  messengers,  as  well  as  from among  the  people.  GOD  is  Hearer, Seer.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>21:25</strong> — Senden önce hiçbir elçi göndermedik ki, şu vahiyle göndermiş olmayalım: “Benden başka tanrı yok; yalnızca Bana tapın.”</p>
-<p><strong>16:36</strong> — Biz her topluluğa, “TANRI’ya tapın ve putperestlikten uzak durun” diyen bir elçi gönderdik. Devamında, bazılarına TANRI tarafından rehberlik edildi, oysa diğerleri sapmaya bırakıldı. Yeryüzünü dolaşın ve reddedenlerin akıbetlerine dikkat edin.</p>
+<p><strong>21:25</strong> — We  did  not  send  any  messenger before  you  except  with  the  inspiration:  “There  is  no  god  except  Me; you shall worship Me alone.”</p>
+<p><strong>16:36</strong> — We have sent a messenger to every community, saying, “You shall worship GOD, and avoid idolatry.” Subsequently,  some  were  guided by GOD, while others were committed to straying. Roam the earth and note the consequences for the rejectors.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>7:57</strong> — Rüzgârı, iyi alametle, O’nun ellerinden bir merhamet olarak gönderen O’dur. Onlar ağır bulutları bir araya getirdiklerinde, biz onları ölü topraklara süreriz ve her türden meyveyi üretmek için onlardan su indiririz. Biz ölüleri işte böyle diriltiriz ki dikkate alasınız.</p>
-<p><strong>35:9</strong> — Bulutları harekete geçirmek için rüzgârları gönderen TANRI’dır, sonra biz onları çorak topraklara doğru süreriz ve böylesi toprakları onlar öldükten sonra canlandırırız. Diriliş işte böyledir.</p>
+<p><strong>7:57</strong> — He is the One who sends the wind with good omen, as a mercy from His hands. Once they gather heavy clouds, we drive them to dead lands, and send down water therefrom, to produce with it all kinds of fruits. We thus resurrect the dead, that you may take heed.</p>
+<p><strong>35:9</strong> — GOD  is  the  One  who  sends  the winds  to  stir  up  clouds,  then  we drive  them  towards  barren  lands, and  revive  such  lands  after  they were dead.  Thus is the resurrection.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>39:68</strong> — Sur üflenecek, bunun üzerine TANRI tarafından esirgenenler hariç göklerde ve yeryüzünde bulunan herkes baygın düşecek. Sonra o bir kez daha üflenecek, bunun üzerine hepsi bakınır hâlde kalkacaklar.*</p>
-<p><strong>39:69</strong> — Sonra yeryüzü Rabbinin ışığıyla parlayacaktır. Kayıt ilan edilecektir ve peygamberler ile şahitler öne çıkarılacaktır. Sonra herkes en ufak bir haksızlık olmaksızın adil bir şekilde yargılanacaktır.</p>
-<p><strong>39:70</strong> — Her bir nefse yaptığı ne varsa karşılığı ödenecektir, zira O, onların yaptığı her şeyin tamamen farkındadır.</p>
-<p><strong>39:71</strong> — İnkâr etmiş olanlar, yığınlar hâlinde Cehenneme sevk edilecekler. Oraya vardıklarında ve kapıları açıldığında, bekçileri diyecekler ki: “Size, aranızdan, Rabbinizin vahiylerini okuyan ve sizi bu günle karşılaşmanız hakkında uyaran elçiler gelmedi mi?” Şöyle cevap verecekler: “Gerçekten de öyle. Ancak ‘azap’ sözü inkâr etmiş olanların üzerlerine zaten damgalanmıştı.”</p>
-<p><strong>39:72</strong> — Denilecek ki: “İçinde sonsuza dek kalacağınız Cehennemin kapılarından girin.” Kibirliler için ne sefil bir varış noktası.</p>
-<p><strong>39:73</strong> — Rablerine derin saygı duyanlar yığınlar hâlinde Cennete sevk edilecekler. Oraya vardıklarında ve kapıları açıldığında, bekçileri diyecekler ki: “Esenlik üzerinize olsun; siz kazandınız. Bu nedenle, burada sonsuza dek kalırsınız.”</p>
-<p><strong>39:74</strong> — Onlar diyecekler ki: “Bize verdiği sözünü yerine getiren, yeryüzünü miras almamızı ve Cennetin keyfini dilediğimiz gibi çıkarmamızı sağlayan TANRI’ya övgüler olsun.” Çalışanlar için ne güzel bir mükâfat!</p>
-<p><strong>39:75</strong> — Melekleri, Rablerini yücelterek ve överek tahtın etrafında süzülürken göreceksin. Herkes için adil hüküm verildiğinde ilan edilecektir: “Kâinatın Rabbi TANRI’ya övgüler olsun.”</p>
+<p><strong>39:68</strong> — The  horn  will  be  blown,  whereupon everyone  in  the  heavens  and  the earth  will  be  struck  unconscious,  except  those  who  will  be  spared  by GOD.  Then  it  will  be  blown  another time,  whereupon  they  will  all  rise up, looking.*</p>
+<p><strong>39:69</strong> — Then  the  earth  will  shine  with  the light  of  its  Lord.  The  record  will  be proclaimed,  and  the  prophets  and the  witnesses  will  be  brought  forth. Everyone  will  then  be  judged  equitably, without the least injustice.</p>
+<p><strong>39:70</strong> — Every  soul  will  be  paid  for  whatever it did, for He is fully aware of everything they have done.</p>
+<p><strong>39:71</strong> — Those  who  disbelieved  will  be  led  to Hell  in  throngs.  When  they  get  to  it, and its gates are opened, its guards will  say,  “Did  you  not  receive  messengers  from  among  you,  who recited  to  you  the  revelations  of your  Lord,  and  warned  you  about meeting  this  day?”  They  will  answer, “Yes  indeed.  But  the  word  ‘retribution’ was already stamped upon the disbelievers.”</p>
+<p><strong>39:72</strong> — It  will  be  said,  “Enter  the  gates  of Hell,  wherein  you  abide  forever.” What  a  miserable  destiny  for  the arrogant.</p>
+<p><strong>39:73</strong> — Those  who  reverenced  their  Lord will  be  led  to  Paradise  in  throngs. When  they  get  to  it,  and  its  gates  are opened,  its  guards  will  say,  “Peace be  upon  you;  you  have  won.  Therefore, you abide herein forever.”</p>
+<p><strong>39:74</strong> — They  will  say,  “Praise  be  to  GOD, who  fulfilled  His  promise  to  us,  and made  us  inherit  the  earth,  enjoying Paradise  as  we  please.”  What  a beautiful  recompense  for  the  workers!</p>
+<p><strong>39:75</strong> — You  will  see  the  angels  floating around  the  throne,  glorifying  and praising  their  Lord.  After  the  equitable  judgment  is  issued  to  all,  it  will be  proclaimed:  “Praise  be  to  GOD, Lord of the universe.”</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>50:20</strong> — Sur üflenir; işte bu, söz verilen gündür.</p>
-<p><strong>50:21</strong> — Her nefis bir güdücü ve şahit ile gelir.</p>
-<p><strong>50:22</strong> — Vaktiyle sen buna karşı gafletteydin. Artık senin perdeni kaldırıyoruz; bugün senin görme yetin çelik (kadar güçlüdür).</p>
-<p><strong>50:23</strong> — Yoldaş dedi ki: “İşte benim çetin şahitliğim.”*</p>
-<p><strong>41:20</strong> — Oraya vardıklarında, kendi işitmeleri, gözleri ve derileri yaptıkları her şeye şahitlik edecek.</p>
-<p><strong>41:21</strong> — Kendi derilerine diyecekler ki: “Neden aleyhimizde şahitlik ettiniz?” Onlar da şöyle cevaplayacaklar: “TANRI bizi konuşturdu; her şeyi konuşturan O’dur. Sizi ilk başta yaratan O’dur ve siz şimdi O’na geri döndürüldünüz.”</p>
-<p><strong>41:22</strong> — Kendi işitmenizden, gözlerinizden ya da derilerinizden saklanabilmenizin imkânı yok. Aslında siz yaptıklarınızın çoğundan TANRI’nın habersiz olduğunu sandınız.</p>
+<p><strong>50:20</strong> — The horn is blown; this is the promised day.</p>
+<p><strong>50:21</strong> — Every soul comes with a herder and a witness.</p>
+<p><strong>50:22</strong> — You used to be oblivious to this. We now remove your veil; today, your vision is (as strong as) steel.</p>
+<p><strong>50:23</strong> — The companion said, “Here is my formidable testimony.*”</p>
+<p><strong>41:20</strong> — Once they get there, their own hearing, eyes, and skins will bear witness to everything they had done.</p>
+<p><strong>41:21</strong> — They will say to their skins, “Why did you bear witness against us?” They  will  reply,  “GOD  made  us speak up; He is the One who causes everything to speak. He is the One who created you the first time, and now  you  have  been  returned  to Him.”</p>
+<p><strong>41:22</strong> — There is no way you can hide from your own hearing, your eyes, or your skins. In fact, you thought that GOD was unaware of much of what you do.</p>
 </blockquote>
 </section>
 <section class="article-summary__section">
 <blockquote>
-<p><strong>59:18</strong> — Ey inananlar, TANRI’ya derin saygı duyun ve her nefis yarın için önden göndermiş olduğunu bir gözden geçirsin. TANRI’ya derin saygı duyun; TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
-<p><strong>99:7</strong> — Kim bir atom ağırlığı kadar iyilik yaparsa onu görecektir.</p>
-<p><strong>99:8</strong> — Ve kim bir atom ağırlığı kadar kötülük yaparsa onu görecektir.</p>
-<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+<p><strong>59:18</strong> — O  you  who  believe,  you  shall  reverence  GOD,  and  let  every  soul  examine  what  it  has  sent  ahead  for tomorrow.  You  shall  reverence GOD;  GOD  is  fully  Cognizant  of everything you do.</p>
+<p><strong>99:7</strong> — Whoever does an atom’s weight of good will see it.</p>
+<p><strong>99:8</strong> — And whoever does an atom’s  weight of evil will see it.</p>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
 </section>
 </div>

@@ -74,21 +74,46 @@ In <a href="https://www.berkkoksal.com/writings/43-40-can-you-make-the-deaf-hear
 
 The purpose of this reflection is to consider 35:18 alongside its related verses, exploring what witnessing the oneness of GOD means in the daily practice of knowledge, justice, truthfulness, submission, and personal responsibility.
 
-## Summary
-
-> **35:18** — No soul can carry the sins of another soul. If a soul that is loaded with sins implores another to bear part of its load, no other soul can carry any part of it, even if they were related. The only people to heed your warnings are those who reverence their Lord, even when alone in their privacy, and observe the Contact Prayers (Salat). Whoever purifies his soul, does so for his own good. To GOD is the final destiny.
-
-> **36:11** — You will be heeded only by those who uphold this message, and reverence the Most Gracious—even when alone in their privacy. Give them good news of forgiveness and a generous recompense.
-
-> **35:23** — You are no more than a warner.
-
-> **39:18** — They are the ones who examine all words, then follow the best. These are the ones whom GOD has guided; these are the ones who possess intelligence.
-
-> **50:33** — They reverenced the Most Gracious, in their privacy, and came wholeheartedly.
-
-> **51:55** — And remind, for the reminder benefits the believers.
-
-> **6:48** — We do not send the messengers except as deliverers of good news, as well as warners. Those who believe and reform have nothing to fear, nor will they grieve.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:18</strong> — No soul can carry the sins of another soul. If a soul that is loaded with sins implores another to bear part of its load, no other soul can carry any part of it, even if they were related. The only people to heed your warnings are those who reverence their Lord, even when alone in their privacy, and observe the Contact Prayers (Salat). Whoever purifies his soul, does so for his own good. To GOD is the final destiny.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>36:11</strong> — You will be heeded only by those who uphold this message, and reverence the Most Gracious—even when alone in their privacy. Give them good news of forgiveness and a generous recompense.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>35:23</strong> — You are no more than a warner.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:18</strong> — They are the ones who examine all words, then follow the best. These are the ones whom GOD has guided; these are the ones who possess intelligence.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>50:33</strong> — They reverenced the Most Gracious, in their privacy, and came wholeheartedly.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>51:55</strong> — And remind, for the reminder benefits the believers.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:48</strong> — We do not send the messengers except as deliverers of good news, as well as warners. Those who believe and reform have nothing to fear, nor will they grieve.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. The Unexpected Measure of Heeding a Warning
 

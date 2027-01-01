@@ -99,49 +99,116 @@ In <a href="https://berkkoksal.com/writings/do-not-accept-without-verifying/" ta
 
 The primary purpose of this article is to consider the verses alongside other relevant verses and to ask, with intellectual and spiritual sincerity, what witnessing the oneness of GOD means for knowledge, justice, truthfulness, and submission in human life. I do not approach reflection as a guaranteed cure for distress or a way to rank the faith of other people. I want to keep the difference between a verse's actual wording and my personal response to it visible throughout.
 
-## Summary
-
-> **38:29** — This is a scripture that we sent down to you, that is sacred—perhaps they reflect on its verses. Those who possess intelligence will take heed.
-
-> **47:24** — Why do they not study the Quran carefully? Do they have locks on their minds?
-
-> **4:82** — Why  do  they  not  study  the  Quran carefully?  If  it  were  from  other  than GOD,  they  would  have  found  in  it numerous contradictions.*
-
-> **17:36** — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.
-
-> **39:18** — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.
-
-> **3:7** — He sent down to you this scripture, containing  straightforward  verses —which constitute the essence of the scripture— as  well  as  multiplemeaning or allegorical verses. Those who harbor doubts in their hearts will pursue the multiplemeaning verses to create confusion, and to extricate a certain meaning. None knows the true meaning thereof except GOD and those well founded in knowledge. They say, “We believe in this—all of it comes from our Lord.” Only those who possess intelligence will take heed.
-
-> **2:32** — They  said,  “Be  You  glorified,  we have  no  knowledge,  except  that which  You  have  taught  us.  You  are the Omniscient, Most Wise.”
-
-> **18:54** — We have cited in this Quran every kind of example,  but  the human being  is  the  most  argumentative creature.
-
-> **25:43** — Have you seen the one whose god is his own ego? Will you be his advocate?
-
-> **2:44** — Do  you  exhort  the  people  to  be righteous,  while  forgetting  yourselves,  though  you  read  the  scripture? Do you not understand?
-
-> **59:18** — O  you  who  believe,  you  shall  reverence  GOD,  and  let  every  soul  examine  what  it  has  sent  ahead  for tomorrow.  You  shall  reverence GOD;  GOD  is  fully  Cognizant  of everything you do.
-
-> **49:6** — O you who believe, if a wicked person brings any news to you, you shall first investigate, lest you commit injustice towards some people, out of ignorance, then become sorry and remorseful for what you have done.
-
-> **49:11** — O you who believe, no people shall ridicule other people, for they may be better than they. Nor shall any women ridicule other women, for they may be better than they. Nor shall you mock one another, or make fun of your names. Evil indeed is the reversion to wickedness after attaining faith. Anyone who does not repent after this, these are the transgressors.
-
-> **49:12** — O you who believe, you shall avoid any suspicion, for even a little bit of suspicion is sinful. You shall not spy on one another, nor shall you backbite one another; this is as abominable as eating the flesh of your dead brother.  You  certainly  abhor  this. You  shall  observe  GOD.  GOD  is Redeemer, Most Merciful.
-
-> **4:135** — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.
-
-> **16:125** — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.
-
-> **3:159** — It was mercy from GOD that you became  compassionate  towards them.  Had  you  been  harsh  and mean-hearted, they would have abandoned you. Therefore, you shall pardon them and ask forgiveness for them, and consult them. Once you make a decision, carry out your plan, and trust in GOD. GOD loves those who trust in Him.*
-
-> **9:31** — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.
-
-> **3:18** — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.
-
-> **61:2** — O you who believe, why do you say what you do not do?
-
-> **61:3** — Most  abominable  in  the  sight  of GOD is that you say what you do not do.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>38:29</strong> — This is a scripture that we sent down to you, that is sacred—perhaps they reflect on its verses. Those who possess intelligence will take heed.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>47:24</strong> — Why do they not study the Quran carefully? Do they have locks on their minds?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:82</strong> — Why  do  they  not  study  the  Quran carefully?  If  it  were  from  other  than GOD,  they  would  have  found  in  it numerous contradictions.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:18</strong> — They  are  the  ones  who  examine  all words,  then  follow  the  best.  These are  the  ones  whom  GOD  has  guided;  these  are  the  ones  who  possess intelligence.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:7</strong> — He sent down to you this scripture, containing  straightforward  verses —which constitute the essence of the scripture— as  well  as  multiplemeaning or allegorical verses. Those who harbor doubts in their hearts will pursue the multiplemeaning verses to create confusion, and to extricate a certain meaning. None knows the true meaning thereof except GOD and those well founded in knowledge. They say, “We believe in this—all of it comes from our Lord.” Only those who possess intelligence will take heed.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:32</strong> — They  said,  “Be  You  glorified,  we have  no  knowledge,  except  that which  You  have  taught  us.  You  are the Omniscient, Most Wise.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>18:54</strong> — We have cited in this Quran every kind of example,  but  the human being  is  the  most  argumentative creature.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:43</strong> — Have you seen the one whose god is his own ego? Will you be his advocate?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:44</strong> — Do  you  exhort  the  people  to  be righteous,  while  forgetting  yourselves,  though  you  read  the  scripture? Do you not understand?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>59:18</strong> — O  you  who  believe,  you  shall  reverence  GOD,  and  let  every  soul  examine  what  it  has  sent  ahead  for tomorrow.  You  shall  reverence GOD;  GOD  is  fully  Cognizant  of everything you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:6</strong> — O you who believe, if a wicked person brings any news to you, you shall first investigate, lest you commit injustice towards some people, out of ignorance, then become sorry and remorseful for what you have done.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:11</strong> — O you who believe, no people shall ridicule other people, for they may be better than they. Nor shall any women ridicule other women, for they may be better than they. Nor shall you mock one another, or make fun of your names. Evil indeed is the reversion to wickedness after attaining faith. Anyone who does not repent after this, these are the transgressors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:12</strong> — O you who believe, you shall avoid any suspicion, for even a little bit of suspicion is sinful. You shall not spy on one another, nor shall you backbite one another; this is as abominable as eating the flesh of your dead brother.  You  certainly  abhor  this. You  shall  observe  GOD.  GOD  is Redeemer, Most Merciful.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:159</strong> — It was mercy from GOD that you became  compassionate  towards them.  Had  you  been  harsh  and mean-hearted, they would have abandoned you. Therefore, you shall pardon them and ask forgiveness for them, and consult them. Once you make a decision, carry out your plan, and trust in GOD. GOD loves those who trust in Him.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>61:2</strong> — O you who believe, why do you say what you do not do?</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>61:3</strong> — Most  abominable  in  the  sight  of GOD is that you say what you do not do.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. Reading a Verse, or Standing Before It?
 

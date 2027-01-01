@@ -79,31 +79,71 @@ topics:
 
 **Yer:** Mersin
 
-## Özet
-
-> **4:116** — TANRI puta tapmayı (eğer ölene kadar devam ettirilirse) bağışlamaz* ve O, daha küçük suçları irade ettiği kimse için bağışlar. Her kim TANRI’nın yanında herhangi bir puta taparsa, uzak bir sapkınlıkla sapmıştır.
-
-> **2:16** — Rehberlik pahasına sapkınlığı satın alanlar onlardır. Asla ne böyle bir ticaret başarılı olur ne de onlar herhangi bir rehberlik alırlar.
-
-> **4:60** — Sana vahyedilene de senden önce vahyedilene de inandıklarını iddia edip, sonra putlarının haksız yasalarına bağlı kalanlara dikkat ettin mi? Onlar bu tür yasaları reddetmekle emrolundular. Doğrusu, onları uzak bir sapkınlığa sürüklemek şeytanın arzusudur.
-
-> **4:136** — Ey inananlar, siz TANRI’ya ve elçisine, elçisi aracılığıyla indirmiş olduğu kutsal yazıya ve bundan önce indirmiş olduğu kutsal yazıya inanın. TANRI’ya, meleklerine, kutsal yazılarına, elçilerine ve Son Gün’e inanmayı reddeden kimse gerçekten de uzak bir sapkınlıkla sapmıştır.
-
-> **4:167** — Şüphesiz, inkâr edenler ve TANRI’nın yolundan uzaklaştıranlar uzak bir sapkınlıkla sapmışlardır.
-
-> **22:12** — Kendisine zarar verme ya da kendisine fayda sağlama gücüne sahip olmayanları TANRI’nın yanında putlaştırır; işte gerçek sapma böyledir.
-
-> **67:29** — De ki: “O En Lütufkârdır; biz O’na inanır ve O’na güveniriz. Kimin gerçekten uzak bir sapkınlıkta olduğunu mutlaka öğreneceksiniz.”
-
-> **7:60** — Onun halkı arasındaki liderler dediler ki: “Biz görüyoruz ki sen çok uzak sapmışsın.”
-
-> **7:61** — Dedi ki: “Ey halkım, ben sapmış değilim; ben kâinatın Rabbinden bir elçiyim.
-
-> **7:149** — Nihayet, yaptıklarına pişman olup sapmış olduklarını fark ettiklerinde, “Rabbimiz merhameti ile bizi kurtarmadığı ve bağışlamadığı sürece biz kaybedenler olacağız” dediler.
-
-> **16:125** — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.
-
-> **39:53** — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:116</strong> — TANRI puta tapmayı (eğer ölene kadar devam ettirilirse) bağışlamaz* ve O, daha küçük suçları irade ettiği kimse için bağışlar. Her kim TANRI’nın yanında herhangi bir puta taparsa, uzak bir sapkınlıkla sapmıştır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:16</strong> — Rehberlik pahasına sapkınlığı satın alanlar onlardır. Asla ne böyle bir ticaret başarılı olur ne de onlar herhangi bir rehberlik alırlar.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:60</strong> — Sana vahyedilene de senden önce vahyedilene de inandıklarını iddia edip, sonra putlarının haksız yasalarına bağlı kalanlara dikkat ettin mi? Onlar bu tür yasaları reddetmekle emrolundular. Doğrusu, onları uzak bir sapkınlığa sürüklemek şeytanın arzusudur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:136</strong> — Ey inananlar, siz TANRI’ya ve elçisine, elçisi aracılığıyla indirmiş olduğu kutsal yazıya ve bundan önce indirmiş olduğu kutsal yazıya inanın. TANRI’ya, meleklerine, kutsal yazılarına, elçilerine ve Son Gün’e inanmayı reddeden kimse gerçekten de uzak bir sapkınlıkla sapmıştır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:167</strong> — Şüphesiz, inkâr edenler ve TANRI’nın yolundan uzaklaştıranlar uzak bir sapkınlıkla sapmışlardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>22:12</strong> — Kendisine zarar verme ya da kendisine fayda sağlama gücüne sahip olmayanları TANRI’nın yanında putlaştırır; işte gerçek sapma böyledir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>67:29</strong> — De ki: “O En Lütufkârdır; biz O’na inanır ve O’na güveniriz. Kimin gerçekten uzak bir sapkınlıkta olduğunu mutlaka öğreneceksiniz.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:60</strong> — Onun halkı arasındaki liderler dediler ki: “Biz görüyoruz ki sen çok uzak sapmışsın.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:61</strong> — Dedi ki: “Ey halkım, ben sapmış değilim; ben kâinatın Rabbinden bir elçiyim.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>7:149</strong> — Nihayet, yaptıklarına pişman olup sapmış olduklarını fark ettiklerinde, “Rabbimiz merhameti ile bizi kurtarmadığı ve bağışlamadığı sürece biz kaybedenler olacağız” dediler.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — Rabbinin yoluna bilgelikle ve nazik bir aydınlatma ile davet et ve onlarla mümkün olan en güzel biçimde tartış. Kimin O’nun yolundan sapmış olduğunu en iyi Rabbin bilir ve de kimlerin hidayete ermiş olduğunu en iyi O bilir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

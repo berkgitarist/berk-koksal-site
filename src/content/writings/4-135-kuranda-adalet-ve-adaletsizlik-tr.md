@@ -115,47 +115,42 @@ topics:
 **Tarih:** 25.12.2026  
 **Yer:** Mersin
 
-## Özet
-
-**4:135**
-
-<blockquote data-verse="4:135" data-language="ar">
-<p lang="ar" dir="rtl">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا</p>
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<p><strong>4:135</strong></p>
+<blockquote data-language="ar" data-verse="4:135">
+<p dir="rtl" lang="ar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا</p>
 </blockquote>
-
-<blockquote data-verse="4:135" data-language="en">
+<blockquote data-language="en" data-verse="4:135">
 <p lang="en">O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
 </blockquote>
-
-<blockquote data-verse="4:135" data-language="tr">
+<blockquote data-language="tr" data-verse="4:135">
 <p lang="tr">Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
 </blockquote>
-
-Kaynak: <a href="https://kuranteyit.com/" target="_blank" rel="noopener noreferrer">kuranteyit.com</a>
-
-<blockquote data-verse="5:8" data-language="tr">
+<p>Kaynak: <a href="https://kuranteyit.com/" rel="noopener noreferrer" target="_blank">kuranteyit.com</a></p>
+<blockquote data-language="tr" data-verse="5:8">
 <p lang="tr"><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
 </blockquote>
-
-<blockquote data-verse="16:90" data-language="tr">
+<blockquote data-language="tr" data-verse="16:90">
 <p lang="tr"><strong>16:90</strong> — TANRI adaleti, bağış yapmayı ve akrabaların haklarına riayet etmeyi savunur. Ve O, kötülüğü, ahlâksızlığı ve haddi aşmayı yasaklar. O sizi aydınlatıyor ki dikkate alasınız.</p>
 </blockquote>
-
-<blockquote data-verse="4:40" data-language="tr">
+<blockquote data-language="tr" data-verse="4:40">
 <p lang="tr"><strong>4:40</strong> — TANRI bir atom ağırlığı kadar dahi haksızlık yapmaz. Aksine O, doğru iş için ödülü katlayarak çoğaltır ve O’ndan büyük bir mükâfat bahşeder.</p>
 </blockquote>
-
-<blockquote data-verse="10:44" data-language="tr">
+<blockquote data-language="tr" data-verse="10:44">
 <p lang="tr"><strong>10:44</strong> — TANRI insanlara asla haksızlık etmez; kendi nefislerine haksızlık edenler insanlardır.</p>
 </blockquote>
-
-<blockquote data-verse="57:25" data-language="tr">
+<blockquote data-language="tr" data-verse="57:25">
 <p lang="tr"><strong>57:25</strong> — Biz apaçık kanıtlarla desteklenen elçilerimizi gönderdik ve onlara kutsal yazıyı ve yasayı indirdik ki, insanlar adaleti ayakta tutabilsinler. Demiri de biz indirdik; onun içinde güç ve insanlar için birçok fayda vardır. Bütün bunlar, kimlerin O’nu ve elçilerini imanla destekleyeceğini TANRI’nın ayırt etmesi içindir. TANRI Güçlü ve Kudretlidir.</p>
 </blockquote>
-
-<blockquote data-verse="21:47" data-language="tr">
+<blockquote data-language="tr" data-verse="21:47">
 <p lang="tr"><strong>21:47</strong> — Biz Diriliş Günü’nde adalet terazileri kuracağız. Hiçbir nefis en ufak haksızlığa uğramayacaktır. Bir hardal çekirdeğinin değeri bile hesaba katılacak. Biz en etkin hesap görenleriz.</p>
 </blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

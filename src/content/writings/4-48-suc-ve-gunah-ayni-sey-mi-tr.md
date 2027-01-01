@@ -76,41 +76,96 @@ topics:
 
 **Yer:** Mersin
 
-## Özet
-
-> **4:48** — TANRI putperestliği bağışlamaz,* fakat O irade ettiği kimse için daha küçük suçları bağışlar. TANRI’nın yanında put edinen kimse korkunç bir suç uydurmuş olur.
-
-> **4:111** — Kim bir günah kazanırsa, onu kendi nefsinin zararına kazanır. TANRI Her Şeyi Bilendir, En Bilgedir.
-
-> **4:112** — Kim bir günah kazanır sonrasında bununla masum bir kimseyi suçlarsa, bir küfür ve ağır bir suç işlemiştir.
-
-> **4:50** — TANRI hakkında nasıl yalanlar uydurduklarına dikkat et; bu ne ağır bir suçtur!
-
-> **4:116** — TANRI puta tapmayı (eğer ölene kadar devam ettirilirse) bağışlamaz* ve O, daha küçük suçları irade ettiği kimse için bağışlar. Her kim TANRI’nın yanında herhangi bir puta taparsa, uzak bir sapkınlıkla sapmıştır.
-
-> **4:31** — Size haram kılınan büyük günahları işlemekten kaçınırsanız, günahlarınızı örtecek ve sizi şerefli bir giriş hakkı ile kabul edeceğiz.
-
-> **53:32** — Onlar, küçük suçlar dışında, büyük günahlardan ve ihlallerden kaçınırlar. Rabbinin bağışlaması engindir. Sizi yeryüzünden başlattığından beri ve annelerinizin karnında embriyo hâlindeyken bile O sizin tamamen farkınızdaydı. Bu nedenle, kendi kendinizi yükseltmeyin; O, doğruların tamamen farkındadır.
-
-> **2:173** — O, size sadece (insan müdahalesi olmaksızın) kendiliğinden ölen hayvanları, kanı, domuzların etini ve TANRI’dan başkasına adanmış hayvanları yemeyi haram kılar. Eğer biri kötü niyetli ya da kasıtlı olmaksızın (bunları yemeye) zorlanırsa o, üzerine günah çekmez. TANRI Bağışlayıcıdır, En Merhametlidir.
-
-> **2:188** — Birbirinizin parasını gayrimeşru şekilde almayın; bilerek gayrimeşru şekilde haklarının bir kısmından başkalarını yoksun bırakmak için yetkililere rüşvet vermeyin.
-
-> **4:135** — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **5:8** — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.
-
-> **2:256** — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.
-
-> **39:53** — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”
-
-> **39:54** — Azap sizi yakalamadan önce Rabbinize itaat edin ve O’na tümüyle teslim olun; sonra size yardım edilemez.
-
-> **4:17** — Tövbe, TANRI tarafından, günaha cehaletten dolayı düşüp de ardından hemen tövbe eden kimselerden kabul edilir. TANRI onları kurtarır. TANRI Her Şeyi Bilendir, En Bilgedir.
-
-> **4:18** — Ölüm kendilerine gelinceye kadar günah işleyen, ardından da “Ben şimdi tövbe ediyorum” diyenlerin tövbesi kabul edilmez. İnkârcı olarak ölenlerden de kabul edilmez. Bunlar için biz acı veren bir azap hazırladık.
-
-> **25:70** — Muaf tutulanlar, tövbe eden, inanan ve doğru bir hayat süren kimselerdir. TANRI onların günahlarını sevaplara dönüştürür. TANRI Bağışlayıcıdır, En Merhametlidir.
+<details class="article-summary">
+<summary><strong>Özet:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:48</strong> — TANRI putperestliği bağışlamaz,* fakat O irade ettiği kimse için daha küçük suçları bağışlar. TANRI’nın yanında put edinen kimse korkunç bir suç uydurmuş olur.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:111</strong> — Kim bir günah kazanırsa, onu kendi nefsinin zararına kazanır. TANRI Her Şeyi Bilendir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:112</strong> — Kim bir günah kazanır sonrasında bununla masum bir kimseyi suçlarsa, bir küfür ve ağır bir suç işlemiştir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:50</strong> — TANRI hakkında nasıl yalanlar uydurduklarına dikkat et; bu ne ağır bir suçtur!</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:116</strong> — TANRI puta tapmayı (eğer ölene kadar devam ettirilirse) bağışlamaz* ve O, daha küçük suçları irade ettiği kimse için bağışlar. Her kim TANRI’nın yanında herhangi bir puta taparsa, uzak bir sapkınlıkla sapmıştır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:31</strong> — Size haram kılınan büyük günahları işlemekten kaçınırsanız, günahlarınızı örtecek ve sizi şerefli bir giriş hakkı ile kabul edeceğiz.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>53:32</strong> — Onlar, küçük suçlar dışında, büyük günahlardan ve ihlallerden kaçınırlar. Rabbinin bağışlaması engindir. Sizi yeryüzünden başlattığından beri ve annelerinizin karnında embriyo hâlindeyken bile O sizin tamamen farkınızdaydı. Bu nedenle, kendi kendinizi yükseltmeyin; O, doğruların tamamen farkındadır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:173</strong> — O, size sadece (insan müdahalesi olmaksızın) kendiliğinden ölen hayvanları, kanı, domuzların etini ve TANRI’dan başkasına adanmış hayvanları yemeyi haram kılar. Eğer biri kötü niyetli ya da kasıtlı olmaksızın (bunları yemeye) zorlanırsa o, üzerine günah çekmez. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:188</strong> — Birbirinizin parasını gayrimeşru şekilde almayın; bilerek gayrimeşru şekilde haklarının bir kısmından başkalarını yoksun bırakmak için yetkililere rüşvet vermeyin.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — Ey inananlar, şahitlik ettiğiniz zaman kendinizin veya ebeveynlerinizin ya da akrabalarınızın aleyhine bile olsa mutlak suretle adil olun ve TANRI’yı gözetin. Sanık ister zengin olsun ister fakir olsun, TANRI her ikisini de gözetmektedir. Bu nedenle, şahsi arzularınızın etkisiyle yanlı davranmayın. Eğer saparsanız veya (bu buyruğu) göz ardı ederseniz, TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:8</strong> — Ey inananlar, şahitlik ettiğiniz zaman tümüyle adil olun ve TANRI’yı gözetin. Bazı insanlarla olan çatışmalarınız sizi adaletsizlik yapmaya kışkırtmasın. Tümüyle adil olun, çünkü bu daha doğrudur. TANRI’yı gözetin. TANRI yaptığınız her şeyden tamamen Haberdardır.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:256</strong> — Dinde hiçbir zorlama yoktur: doğru yol artık yanlış yoldan ayrıdır. Şeytanı kınayan ve TANRI’ya inanan herkes en güçlü, asla kopmayan bağa tutunmuştur. TANRI İşitendir, Her Şeyi Bilendir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:53</strong> — İlan et: “Ey Benim sınırları aşmış olan kullarım, TANRI’nın merhametinden asla ümit kesmeyin. Zira TANRI bütün günahları bağışlar. O Bağışlayıcıdır, En Merhametlidir.”</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>39:54</strong> — Azap sizi yakalamadan önce Rabbinize itaat edin ve O’na tümüyle teslim olun; sonra size yardım edilemez.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:17</strong> — Tövbe, TANRI tarafından, günaha cehaletten dolayı düşüp de ardından hemen tövbe eden kimselerden kabul edilir. TANRI onları kurtarır. TANRI Her Şeyi Bilendir, En Bilgedir.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:18</strong> — Ölüm kendilerine gelinceye kadar günah işleyen, ardından da “Ben şimdi tövbe ediyorum” diyenlerin tövbesi kabul edilmez. İnkârcı olarak ölenlerden de kabul edilmez. Bunlar için biz acı veren bir azap hazırladık.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>25:70</strong> — Muaf tutulanlar, tövbe eden, inanan ve doğru bir hayat süren kimselerdir. TANRI onların günahlarını sevaplara dönüştürür. TANRI Bağışlayıcıdır, En Merhametlidir.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## Giriş
 

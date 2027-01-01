@@ -107,59 +107,141 @@ In <a href="https://berkkoksal.com/writings/responding_to_evil_with_what_is_best
 
 My purpose is to read these verses alongside relevant passages and consider what witnessing the oneness of GOD means for knowledge, truthfulness, justice, and submission. I am not searching for a doctrine of helplessness in the face of harm. But I do not wish to make contempt for others into a sign of spiritual strength. The demanding task is to stand firm where firmness is called for without dropping the measure of justice.
 
-## Summary
-
-> **5:54** — O  you  who  believe,  if  you  revert from  your  religion,  then  GOD  will substitute  in  your  place  people whom  He loves and who love Him. They  will  be  kind  with  the  believers, stern  with  the  disbelievers,  and  will strive  in  the  cause  of  GOD  without fear  of  any  blame.  Such  is  GOD’s blessing;  He  bestows  it  upon  whomever  He  wills.  GOD  is  Bounteous, Omniscient.
-
-> **17:36** — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.
-
-> **9:73** — O  you  prophet,  strive  against  the disbelievers and the hypocrites, and be stern in dealing with them. Their destiny  is  Hell;  what  a  miserable abode!
-
-> **66:9** — O prophet, struggle against the disbelievers and the hypocrites and be stern  with  them.  Their  abode  is Gehenna, and a miserable destiny. 
-
-> **9:123** — O  you  who  believe,  you  shall  fight the  disbelievers  who  attack  you  −  let them  find  you  stern  −  and  know  that GOD is with the righteous.
-
-> **2:190** — You may fight in the cause of GOD against those who attack you, but do not aggress. GOD does not love the aggressors.
-
-> **2:193** — You may also fight them to eliminate  oppression,  and  to  worship GOD freely. If they refrain, you shall not  aggress;  aggression  is permitted only against the aggressors.
-
-> **9:4** — If  the  idol  worshipers  sign  a  peace treaty  with  you,  and  do  not  violate it,  nor  band  together  with  others against  you,  you  shall  fulfill  your treaty  with  them,  until  the  expiration date. GOD loves the righteous.
-
-> **9:6** — If  one  of  the  idol  worshipers  sought safe  passage  with  you,  you  shall grant  him  safe  passage,  so  that  he can  hear  the  word  of  GOD,  then send  him  back  to  his  place  of  security.  That  is  because  they  are  people who do not know.
-
-> **48:29** — Muhammad—the  messenger  of GOD—and  those  with  him  are harsh and stern against the disbelievers, but kind and compassionate amongst themselves. You see them bowing and prostrating, as they seek GOD blessings and approval. Their marks are on their faces, because of prostrating. This is the same example as in the Torah. Their example in the Gospel is like plants that grow taller and stronger, and please the farmers. He thus enrages the disbelievers.  GOD  promises  those among them who believe and lead a righteous  life  forgiveness  and  a great recompense.
-
-> **66:6** — O you who believe, protect yourselves and your families from the Hellfire whose fuel is people and rocks. Guarding it are stern  and powerful angels who never disobey GOD; they do whatever they are commanded to do.
-
-> **60:8** — GOD  does  not  enjoin  you  from befriending  those  who  do  not  fight you  because  of  religion,  and  do  not evict  you  from  your  homes.  You  may befriend  them  and  be  equitable towards  them.  GOD  loves  the  equitable.
-
-> **60:9** — GOD  enjoins  you  only  from  befriending  those  who  fight  you  because  of  religion,  evict  you  from your  homes,  and  band  together  with others  to  banish  you.  You  shall  not befriend  them.  Those  who  befriend them are the transgressors.
-
-> **2:256** — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.
-
-> **3:159** — It was mercy from GOD that you became  compassionate  towards them.  Had  you  been  harsh  and mean-hearted, they would have abandoned you. Therefore, you shall pardon them and ask forgiveness for them, and consult them. Once you make a decision, carry out your plan, and trust in GOD. GOD loves those who trust in Him.*
-
-> **5:8** — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.
-
-> **4:135** — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.
-
-> **6:108** — Do not curse the idols they set up beside GOD, lest they blaspheme and curse GOD, out of ignorance. We have adorned the works of every group in their eyes. Ultimately, they return to their Lord, then He informs them of everything they had done.
-
-> **49:11** — O you who believe, no people shall ridicule other people, for they may be better than they. Nor shall any women ridicule other women, for they may be better than they. Nor shall you mock one another, or make fun of your names. Evil indeed is the reversion to wickedness after attaining faith. Anyone who does not repent after this, these are the transgressors.
-
-> **16:125** — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.
-
-> **16:126** — And if you punish, you shall inflict an equivalent punishment. But if you resort to patience (instead of revenge), it would be better for the patient ones.
-
-> **42:40** — Although  the  just  requital  for  an injustice  is  an  equivalent  retribution,  those  who  pardon  and  maintain  righteousness  are  rewarded  by GOD. He does not love the unjust.
-
-> **8:61** — If they resort to peace, so shall you, and put your trust in GOD. He is the Hearer, the Omniscient.
-
-> **41:34** — Not  equal  is  the  good  response  and the  bad  response.  You  shall  resort to  the  nicest  possible  response. Thus,  the  one  who  used  to  be  your enemy,  may  become  your  best friend.
-
-> **9:31** — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.
-
-> **3:18** — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.
+<details class="article-summary">
+<summary><strong>Summary:</strong></summary>
+<div class="article-summary__content">
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:54</strong> — O  you  who  believe,  if  you  revert from  your  religion,  then  GOD  will substitute  in  your  place  people whom  He loves and who love Him. They  will  be  kind  with  the  believers, stern  with  the  disbelievers,  and  will strive  in  the  cause  of  GOD  without fear  of  any  blame.  Such  is  GOD’s blessing;  He  bestows  it  upon  whomever  He  wills.  GOD  is  Bounteous, Omniscient.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>17:36</strong> — You  shall  not  accept  any  information,  unless  you  verify  it  for  yourself. I  have  given  you  the  hearing,  the eyesight,  and  the  brain,  and  you  are responsible for using them.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:73</strong> — O  you  prophet,  strive  against  the disbelievers and the hypocrites, and be stern in dealing with them. Their destiny  is  Hell;  what  a  miserable abode!</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>66:9</strong> — O prophet, struggle against the disbelievers and the hypocrites and be stern  with  them.  Their  abode  is Gehenna, and a miserable destiny.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:123</strong> — O  you  who  believe,  you  shall  fight the  disbelievers  who  attack  you  −  let them  find  you  stern  −  and  know  that GOD is with the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:190</strong> — You may fight in the cause of GOD against those who attack you, but do not aggress. GOD does not love the aggressors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:193</strong> — You may also fight them to eliminate  oppression,  and  to  worship GOD freely. If they refrain, you shall not  aggress;  aggression  is permitted only against the aggressors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:4</strong> — If  the  idol  worshipers  sign  a  peace treaty  with  you,  and  do  not  violate it,  nor  band  together  with  others against  you,  you  shall  fulfill  your treaty  with  them,  until  the  expiration date. GOD loves the righteous.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:6</strong> — If  one  of  the  idol  worshipers  sought safe  passage  with  you,  you  shall grant  him  safe  passage,  so  that  he can  hear  the  word  of  GOD,  then send  him  back  to  his  place  of  security.  That  is  because  they  are  people who do not know.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>48:29</strong> — Muhammad—the  messenger  of GOD—and  those  with  him  are harsh and stern against the disbelievers, but kind and compassionate amongst themselves. You see them bowing and prostrating, as they seek GOD blessings and approval. Their marks are on their faces, because of prostrating. This is the same example as in the Torah. Their example in the Gospel is like plants that grow taller and stronger, and please the farmers. He thus enrages the disbelievers.  GOD  promises  those among them who believe and lead a righteous  life  forgiveness  and  a great recompense.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>66:6</strong> — O you who believe, protect yourselves and your families from the Hellfire whose fuel is people and rocks. Guarding it are stern  and powerful angels who never disobey GOD; they do whatever they are commanded to do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:8</strong> — GOD  does  not  enjoin  you  from befriending  those  who  do  not  fight you  because  of  religion,  and  do  not evict  you  from  your  homes.  You  may befriend  them  and  be  equitable towards  them.  GOD  loves  the  equitable.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>60:9</strong> — GOD  enjoins  you  only  from  befriending  those  who  fight  you  because  of  religion,  evict  you  from your  homes,  and  band  together  with others  to  banish  you.  You  shall  not befriend  them.  Those  who  befriend them are the transgressors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>2:256</strong> — There shall be no compulsion in religion: the right way is now distinct from the wrong way. Anyone who denounces the devil and believes in GOD  has  grasped  the  strongest bond; one that never breaks. GOD is Hearer, Omniscient.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:159</strong> — It was mercy from GOD that you became  compassionate  towards them.  Had  you  been  harsh  and mean-hearted, they would have abandoned you. Therefore, you shall pardon them and ask forgiveness for them, and consult them. Once you make a decision, carry out your plan, and trust in GOD. GOD loves those who trust in Him.*</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>5:8</strong> — O  you  who  believe,  you  shall  be  absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses. Do  not  be  provoked  by  your  conflicts  with  some  people  into  committing  injustice.  You  shall  be  absolutely  equitable,  for  it  is  more  righteous. You  shall  observe  GOD.  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>4:135</strong> — O  you who  believe,  you  shall  be absolutely  equitable,  and  observe GOD,  when  you  serve  as  witnesses, even  against  yourselves,  or  your parents,  or  your  relatives.  Whether the  accused  is  rich  or  poor,  GOD takes  care  of  both.  Therefore,  do not  be  biased  by  your  personal wishes.  If  you  deviate  or  disregard (this  commandment),  then  GOD  is fully  Cognizant  of  everything  you do.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>6:108</strong> — Do not curse the idols they set up beside GOD, lest they blaspheme and curse GOD, out of ignorance. We have adorned the works of every group in their eyes. Ultimately, they return to their Lord, then He informs them of everything they had done.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>49:11</strong> — O you who believe, no people shall ridicule other people, for they may be better than they. Nor shall any women ridicule other women, for they may be better than they. Nor shall you mock one another, or make fun of your names. Evil indeed is the reversion to wickedness after attaining faith. Anyone who does not repent after this, these are the transgressors.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:125</strong> — You shall invite to the path of your Lord  with  wisdom  and  kind  enlightenment, and debate with them in the best possible manner. Your Lord knows best who has strayed from His path, and He knows best who are the guided ones.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>16:126</strong> — And if you punish, you shall inflict an equivalent punishment. But if you resort to patience (instead of revenge), it would be better for the patient ones.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>42:40</strong> — Although  the  just  requital  for  an injustice  is  an  equivalent  retribution,  those  who  pardon  and  maintain  righteousness  are  rewarded  by GOD. He does not love the unjust.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>8:61</strong> — If they resort to peace, so shall you, and put your trust in GOD. He is the Hearer, the Omniscient.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>41:34</strong> — Not  equal  is  the  good  response  and the  bad  response.  You  shall  resort to  the  nicest  possible  response. Thus,  the  one  who  used  to  be  your enemy,  may  become  your  best friend.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>9:31</strong> — They  have  set  up  their  religious leaders  and  scholars  as  lords,*  instead of GOD. Others deified the Messiah, son of Mary. They were all commanded  to  worship  only  one god. There is no god except He. Be He glorified, high above having any partners.</p>
+</blockquote>
+</section>
+<section class="article-summary__section">
+<blockquote>
+<p><strong>3:18</strong> — GOD  bears  witness  that  there  is  no god except He, and so do the angels and  those  who  possess  knowledge. Truthfully  and  equitably,  He  is  the absolute  god;  there  is  no  god  but He, the Almighty, Most Wise.</p>
+</blockquote>
+</section>
+</div>
+</details>
 
 ## 1. What Kind of Love Comes Before Sternness?
 
