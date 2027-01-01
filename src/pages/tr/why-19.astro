@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Nav from "../../components/nav.astro";
+import MiracleNineteen from "../../components/MiracleNineteen.astro";
 
 const pageTitle = "Neden 19? | Berk KÖKSAL";
 const pageDescription = "KURAN’da 19 sayısının yeri, 74:30–37 ayetleri ve Ek 1’de sunulan 19-tabanlı matematiksel sistem üzerine kısa bir giriş.";
@@ -247,7 +248,7 @@ const discoveryNote = "“19”un Kuran’ın ortak paydası olduğu yönündeki
 
   <section class="why19-shell py-10 md:py-28">
     <div class="mx-auto max-w-6xl space-y-10 md:space-y-24">
-      <header class="relative overflow-hidden rounded-[2rem] border border-accent/20 bg-accent/[0.045] px-6 py-14 shadow-2xl shadow-black/20 md:px-12 md:py-20 lg:px-16">
+      <header id="why-19-top" class="scroll-mt-28 relative overflow-hidden rounded-[2rem] border border-accent/20 bg-accent/[0.045] px-6 py-14 shadow-2xl shadow-black/20 md:px-12 md:py-20 lg:px-16">
         <div class="pointer-events-none absolute -right-8 -top-14 select-none font-heading text-[11rem] font-bold leading-none text-[#D4AF37]/[0.07] sm:text-[15rem] md:text-[22rem]" aria-hidden="true">XIX</div>
         <div class="pointer-events-none absolute inset-x-12 top-0 h-px xix-rule" aria-hidden="true"></div>
         <div class="relative z-10 max-w-4xl">
@@ -262,6 +263,7 @@ const discoveryNote = "“19”un Kuran’ın ortak paydası olduğu yönündeki
             <a href="#simple-facts" class="rounded-full border border-accent/25 bg-accent/5 px-4 py-2.5 text-accent transition hover:border-accent/55 hover:bg-accent/10">{copy.jump2}</a>
             <a href="#closer-look" class="rounded-full border border-accent/25 bg-accent/5 px-4 py-2.5 text-accent transition hover:border-accent/55 hover:bg-accent/10">{copy.jump3}</a>
             <a href="#why-i-use-it" class="rounded-full border border-accent/25 bg-accent/5 px-4 py-2.5 text-accent transition hover:border-accent/55 hover:bg-accent/10">{copy.jump4}</a>
+            <a href="#miracle-19" class="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/45 bg-[#D4AF37]/10 px-4 py-2.5 text-[#E7C966] transition hover:border-[#D4AF37] hover:bg-[#D4AF37]/20"><img src="/images/kuranteyit-cicek.webp" alt="" width="20" height="20" class="rounded-full" />19 Mucizesi</a>
           </div>
         </div>
       </header>
@@ -360,6 +362,8 @@ const discoveryNote = "“19”un Kuran’ın ortak paydası olduğu yönündeki
         <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row"><a href="https://qurantft.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full border border-accent/40 bg-accent/10 px-6 py-3 text-sm font-bold text-accent transition hover:-translate-y-0.5 hover:border-accent hover:bg-accent hover:text-background">{copy.quranBtn}</a><a href="https://kuranteyit.com/#appendices" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full border border-[#D4AF37]/35 bg-[#D4AF37]/[0.06] px-6 py-3 text-sm font-bold text-[#E7C966] transition hover:-translate-y-0.5 hover:border-[#D4AF37]/70 hover:bg-[#D4AF37]/10">{copy.evidenceBtn}</a></div>
         <p class="mx-auto mt-8 max-w-3xl text-xs leading-6 text-subtext/65">{copy.footer}</p>
       </section>
+
+      <MiracleNineteen lang={pageLang} />
     </div>
   </section>
 

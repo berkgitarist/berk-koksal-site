@@ -1,0 +1,149 @@
+---
+interface Props {
+  lang: 'tr' | 'en';
+}
+
+const { lang } = Astro.props;
+const tr = lang === 'tr';
+const originalUrl = 'https://miraclenineteen.com/';
+const researchUrl = `https://submittertech.github.io/miracleofquran/19/?lang=${lang}`;
+const methodUrl = `https://github.com/SubmitterTech/miracleofquran/blob/main/docs/MUSHAF${tr ? '.tr' : ''}.md`;
+const t = tr ? {
+  eyebrow: 'VI · ETKİLEŞİMLİ ARAŞTIRMA',
+  title: '19 Mucizesi',
+  subtitle: 'İncele. Say. Teyit et.',
+  description: 'Miracle Nineteen ile KURAN’daki başlangıç harflerini, harf sayımlarını ve 19 ile ilişkili sayısal örnekleri görsel ve etkileşimli olarak inceleyebilirsin.',
+  full: 'Tam ekran', exit: 'Tam ekrandan çık', open: 'Araştırmayı ayrı aç', method: 'Mushaf ve sayım yöntemi',
+  source: 'Orijinal kaynak', credit: 'Geliştiren: Yunusemre · SubmitterTech',
+  note: 'Bu araştırma aracı bağımsız bir harici kaynaktır. Sayım sonuçları, kullanılan Mushaf ve sayım yöntemine bağlıdır. Yukarıdaki yazının kaynak kapsamı ile bu aracın kaynakları ayrıdır. Harici içerik internet bağlantısı gerektirir; açılmazsa “Araştırmayı ayrı aç” bağlantısını kullanabilirsin.',
+  fullscreenError: 'Tam ekran bu tarayıcıda açılamadı. Araştırmayı ayrı açabilirsin.',
+  frameTitle: 'Miracle Nineteen — Türkçe etkileşimli 19 araştırması',
+  back: '↑ Neden 19? başına dön',
+} : {
+  eyebrow: 'VI · INTERACTIVE RESEARCH',
+  title: 'Miracle of 19',
+  subtitle: 'Explore. Count. Verify.',
+  description: 'Explore the Quranic initials, letter counts and numerical examples related to 19 with the visual and interactive Miracle Nineteen research tool.',
+  full: 'Full screen', exit: 'Exit full screen', open: 'Open research separately', method: 'Mushaf and counting method',
+  source: 'Original source', credit: 'Developed by Yunusemre · SubmitterTech',
+  note: 'This is an independent external research tool. Counting results depend on the mushaf and counting method used. Its sources are separate from the source scope of the article above. Internet access is required; if the embedded content does not open, use “Open research separately”.',
+  fullscreenError: 'Full screen could not be opened in this browser. You can open the research separately.',
+  frameTitle: 'Miracle Nineteen — English interactive research on 19',
+  back: '↑ Back to Why 19?',
+};
+---
+
+<section id="miracle-19" class="xix-research scroll-mt-28 rounded-[2rem] border border-[#D4AF37]/25 bg-[#D4AF37]/[0.035] p-3 md:p-7 lg:p-9" aria-labelledby="xix-research-title">
+  <div class="xix-research-intro">
+    <div class="xix-research-emblem">
+      <img src="/images/kuranteyit-cicek.webp" alt="" width="96" height="96" loading="lazy" decoding="async" />
+    </div>
+    <div class="min-w-0">
+      <p class="mb-2 text-xs font-bold uppercase tracking-[0.28em] text-[#D4AF37]">{t.eyebrow}</p>
+      <h2 id="xix-research-title" class="text-3xl font-heading font-bold leading-tight text-maintext md:text-5xl">{t.title}</h2>
+      <p class="mt-2 font-heading text-lg font-bold text-[#E7C966] md:text-xl">{t.subtitle}</p>
+    </div>
+  </div>
+  <p class="xix-research-description text-subtext">{t.description}</p>
+
+  <div class="xix-research-panel bg-background/90" data-xix-panel>
+    <div class="xix-research-toolbar" role="group" aria-label={t.title}>
+      <div class="xix-research-brand text-maintext"><span aria-hidden="true">XIX</span> Miracle Nineteen</div>
+      <div class="xix-research-actions">
+        <button class="xix-research-action xix-research-primary" type="button" hidden data-xix-fullscreen data-enter-label={t.full} data-exit-label={t.exit} aria-pressed="false">
+          <span aria-hidden="true">⛶</span> <span data-xix-fullscreen-label>{t.full}</span>
+        </button>
+        <a class="xix-research-action" href={researchUrl} target="_blank" rel="noopener noreferrer">{t.open} <span aria-hidden="true">↗</span></a>
+        <a class="xix-research-action" href={methodUrl} target="_blank" rel="noopener noreferrer">{t.method} <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <p class="xix-research-status text-subtext" data-xix-status role="status" hidden>{t.fullscreenError}</p>
+    <iframe
+      class="xix-research-frame"
+      src={researchUrl}
+      title={t.frameTitle}
+      loading="lazy"
+      referrerpolicy="no-referrer"
+      sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads"
+      allow="fullscreen"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <div class="xix-research-credit text-subtext">
+    <span>{t.credit}</span>
+    <span>{t.source}: <a href={originalUrl} target="_blank" rel="noopener noreferrer">miraclenineteen.com ↗</a></span>
+  </div>
+  <p class="xix-research-note text-subtext">{t.note}</p>
+  <a href="#why-19-top" class="xix-research-back text-[#E7C966]">{t.back}</a>
+</section>
+
+<script>
+  function initXixResearch() {
+    document.querySelectorAll<HTMLElement>('[data-xix-panel]').forEach((panel) => {
+      if (panel.dataset.xixReady === 'true') return;
+      panel.dataset.xixReady = 'true';
+      const button = panel.querySelector<HTMLButtonElement>('[data-xix-fullscreen]');
+      const label = panel.querySelector<HTMLElement>('[data-xix-fullscreen-label]');
+      const status = panel.querySelector<HTMLElement>('[data-xix-status]');
+      if (!button || !label || !document.fullscreenEnabled || typeof panel.requestFullscreen !== 'function') return;
+      button.hidden = false;
+      const sync = () => {
+        const active = document.fullscreenElement === panel;
+        label.textContent = (active ? button.dataset.exitLabel : button.dataset.enterLabel) || '';
+        button.setAttribute('aria-pressed', String(active));
+      };
+      panel.addEventListener('fullscreenchange', sync);
+      button.addEventListener('click', async () => {
+        if (status) status.hidden = true;
+        try {
+          if (document.fullscreenElement === panel) {
+            await document.exitFullscreen();
+          } else {
+            await panel.requestFullscreen();
+          }
+          sync();
+        } catch {
+          if (status) status.hidden = false;
+        }
+      });
+    });
+  }
+  initXixResearch();
+  document.addEventListener('astro:page-load', initXixResearch);
+</script>
+
+<style>
+  .xix-research { min-width: 0; }
+  .xix-research-intro { display: flex; align-items: center; gap: 1.15rem; padding: .25rem; }
+  .xix-research-emblem { flex: 0 0 auto; width: clamp(58px, 9vw, 96px); aspect-ratio: 1; padding: 4px; border: 1px solid #d4af3770; border-radius: 50%; background: #d4af3710; }
+  .xix-research-emblem img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: contain; }
+  .xix-research-description { margin: 1rem .25rem 1.5rem; max-width: 65rem; font-size: 1rem; line-height: 1.8; }
+  .xix-research-panel { min-width: 0; overflow: hidden; border: 1px solid #d4af3740; border-radius: 1.15rem; }
+  .xix-research-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; padding: .75rem; border-bottom: 1px solid #d4af3730; }
+  .xix-research-brand { display: flex; align-items: center; gap: .5rem; font-size: .86rem; font-weight: 700; }
+  .xix-research-brand span { color: #D4AF37; font-size: .85rem; letter-spacing: .12em; }
+  .xix-research-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; }
+  .xix-research-action { display: inline-flex; align-items: center; justify-content: center; gap: .3rem; min-height: 44px; border: 1px solid #d4af3750; border-radius: 999px; padding: .5rem .8rem; background: transparent; color: #E7C966; font: inherit; font-size: .78rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: background .2s, border-color .2s; }
+  .xix-research-action[hidden], .xix-research-status[hidden] { display: none; }
+  .xix-research-action:hover { background: #d4af371a; border-color: #d4af37; }
+  .xix-research-action:focus-visible, .xix-research-credit a:focus-visible, .xix-research-back:focus-visible { outline: 2px solid #E7C966; outline-offset: 3px; }
+  .xix-research-primary { background: #d4af371a; }
+  .xix-research-frame { display: block; border: 0; width: 100%; height: clamp(560px, 80vh, 940px); background: #f1f5fc; }
+  .xix-research-credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .45rem 1rem; padding: .9rem .25rem 0; font-size: .82rem; line-height: 1.5; }
+  .xix-research-credit a { color: #E7C966; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .xix-research-note { margin: .7rem .25rem 0; font-size: .8rem; line-height: 1.7; }
+  .xix-research-back { display: inline-block; margin: .8rem .25rem 0; font-size: .8rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .xix-research-status { padding: .5rem .8rem; font-size: .8rem; }
+  .xix-research-panel:fullscreen { display: flex; flex-direction: column; width: 100%; height: 100%; border: 0; border-radius: 0; background: #101319; }
+  .xix-research-panel:fullscreen .xix-research-toolbar { flex: 0 0 auto; }
+  .xix-research-panel:fullscreen .xix-research-frame { flex: 1 1 0; min-height: 0; height: auto; }
+  @media (max-width: 640px) {
+    .xix-research-intro { gap: .8rem; }
+    .xix-research-description { margin-bottom: 1rem; font-size: .92rem; }
+    .xix-research-toolbar { gap: .45rem; padding: .55rem; }
+    .xix-research-actions { width: 100%; gap: .35rem; }
+    .xix-research-action { font-size: .72rem; padding: .4rem .65rem; min-height: 44px; }
+    .xix-research-frame { height: clamp(500px, 78vh, 820px); height: clamp(500px, 78svh, 820px); }
+  }
+</style>
